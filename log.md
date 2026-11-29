@@ -10094,3 +10094,11 @@ No new injuries, status changes, or removals at the six tracked positions this r
 - Derrick Henry (RB, Ravens) — removed: "has cleared concussion protocol after practicing without limitations Thursday and Friday."
 
 **Reconciliation / snapshot health:** Snapshot fetched 2026-11-28T13:08:57Z (current, ~2h01min old at run start). Reviewed 54 active-status candidate rows; the 15 removals above carried unhedged clearance/return/full-strength language, while the remainder carried blank comments, stat recaps, or hedge/inference language, including the recurring playing-through-it case Quincy Williams, kept unchanged. Reviewed 44 new-candidate snapshot entries; the large majority were bare "questionable"/"inactive" entries with no injury description or non-injury matters (J.K. Dobbins' suspension, Jaishawn Barham's already-cleared status), all excluded; the 10 additions above carried real injury descriptions from Friday night's game and Saturday's official reports. WebSearch found no additional dated 2026 breaking news. Circuit breaker check: 15 removals against 507 prior rows (3.0%), well under the 25% threshold.
+
+
+## Nov 28, 2026, 8:10 PM ET
+
+**Removals:**
+- Raheim Sanders (RB, Browns) — removed: "now that he's off IR and cleared to play Sunday" against the Steelers.
+
+**Reconciliation / snapshot health:** Snapshot fetched 2026-11-28T21:45:59Z (current, ~22min old at run start). Reviewed 41 active-status candidate rows; the 1 removal above carried unhedged IR-activation/clearance language, while the remainder carried blank comments, stat recaps, or hedge/inference language, including the recurring playing-through-it case Quincy Williams, kept unchanged. Reviewed 36 new-candidate snapshot entries; all were bare "questionable"/"out"/"inactive" entries with no injury description or non-injury matters (J.K. Dobbins' suspension, Jaishawn Barham's and Dru Phillips' already-cleared statuses reiterated), all excluded — no additions this run. WebSearch found no additional dated 2026 breaking news. Aged off the NEW badge on 6 rows past the 24h window. Circuit breaker check: 1 removal against 502 prior rows (0.2%).
