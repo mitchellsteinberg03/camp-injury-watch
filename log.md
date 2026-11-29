@@ -10118,3 +10118,17 @@ No new injuries, status changes, or removals at the six tracked positions this r
 - Austen Pleasants (OT, 49ers) — removed: confirmed active, "will serve as the Niners' swing tackle moving forward" after Colton McKivitz's injury.
 
 **Reconciliation / snapshot health:** Snapshot fetched 2026-11-29T13:28:27Z (current, ~2h18min old at run start). Reviewed 39 active-status candidate rows; the 2 removals above carried unhedged clearance/active-status language, while the remainder carried blank comments, stat recaps, or hedge/inference language, including the recurring playing-through-it case Quincy Williams, kept unchanged. Reviewed 34 new-candidate snapshot entries; the large majority were bare "questionable"/"inactive" entries with no injury description or Jaishawn Barham's already-cleared status reiterated, all excluded; the 5 additions above carried real injury descriptions from Saturday night's games and Sunday morning reports. WebSearch found no additional dated 2026 breaking news. Circuit breaker check: 2 removals against 501 prior rows (0.4%).
+
+## Nov 29, 2026, 4:10 PM ET
+
+**New injuries (1 PM ET slate):**
+- Will Anderson Jr. (EDGE, Texans) — poked in the eye by Ravens OT Roger Rosengarten on the opening defensive series; ruled out for the remainder of Sunday's game against Baltimore. Severity: low.
+
+**Status and designation changes:**
+- Nnamdi Madubuike (DT, Ravens) — row's stale reference to "the Panthers" (last week's opponent) corrected; he is out for a second straight game (hamstring, injured Nov 17 vs. Chargers) for today's game against the Texans, with the Ravens' Week 13 bye pushing his next chance to play to Week 14 vs. the Buccaneers (Dec 13).
+
+**Removals:** None this run.
+
+**Reconciliation / snapshot health:** No fresh snapshot this run — data/espn-injuries-fetched-at.txt is still stamped 2026-11-29T13:28:27Z, the same snapshot already fully reconciled against during the 11:10 AM ET sweep (now ~7h40min old at run start, i.e. itself predating that 11:10 AM sweep's own publish time — the Actions fetch job does not appear to have refreshed in this window). No new row-by-row reconciliation was performed against it since it carries no information beyond what was already processed; relied on WebSearch for this window's news instead. Several WebSearch leads traced back to stale/recycled articles and were discarded after date-consistency checks: a claimed "Vega Ioane (G, Ravens) MCL sprain" turned out to be a healed late-October injury he already returned from; a claimed "Jarrian Jones (CB, Jaguars) knee injury" traced back to a 2025-season quadriceps story; a claimed Ernest Jones (LB, Seahawks) inactive status conflicted with his confirmed clearance in the Nov 28 sweep and also traced to 2025 coverage; Quenton Nelson's (G, Seahawks) current-week opponent/status could not be confirmed from any dated 2026 source, so his row was left unchanged. Circuit breaker check: 0 removals against 504 prior rows (0%).
+
+Aged off the NEW badge on 10 rows past the 24h window (all added in the Nov 28, 2026, 11:10 AM ET sweep): DeMarcco Hellams, Matthew Bergeron, Jackson Powers-Johnson, Austin Barber, Christian Darrisaw, Derek Barnett, Jack Sawyer, Christian Barmore, Shelby Harris, Reggie Gilliam. "Recently added (24h)" tile now reflects the 6 remaining NEW rows (Darrell Luter Jr., Elijah Campbell, Dru Phillips, Patrick Jones II, Blake Cashman, Will Anderson Jr.).
