@@ -10102,3 +10102,19 @@ No new injuries, status changes, or removals at the six tracked positions this r
 - Raheim Sanders (RB, Browns) — removed: "now that he's off IR and cleared to play Sunday" against the Steelers.
 
 **Reconciliation / snapshot health:** Snapshot fetched 2026-11-28T21:45:59Z (current, ~22min old at run start). Reviewed 41 active-status candidate rows; the 1 removal above carried unhedged IR-activation/clearance language, while the remainder carried blank comments, stat recaps, or hedge/inference language, including the recurring playing-through-it case Quincy Williams, kept unchanged. Reviewed 36 new-candidate snapshot entries; all were bare "questionable"/"out"/"inactive" entries with no injury description or non-injury matters (J.K. Dobbins' suspension, Jaishawn Barham's and Dru Phillips' already-cleared statuses reiterated), all excluded — no additions this run. WebSearch found no additional dated 2026 breaking news. Aged off the NEW badge on 6 rows past the 24h window. Circuit breaker check: 1 removal against 502 prior rows (0.2%).
+
+
+## Nov 29, 2026, 11:10 AM ET
+
+**New injuries (Saturday night's games and Sunday morning reports ahead of Week 12):**
+- Elijah Campbell (S, Giants) — hamstring; ruled out for Sunday's game against the Colts.
+- Dru Phillips (CB, Giants) — neck; downgraded to questionable for Sunday's game against the Colts (new injury, distinct from the illness cleared earlier this week).
+- Darrell Luter Jr. (CB, Raiders) — knee; ruled out for Sunday night's game against the Browns.
+- Patrick Jones II (LB, Panthers) — ankle; ruled out for Monday night's game against the Buccaneers.
+- Blake Cashman (LB, Vikings) — back; questionable for Sunday's game against the Falcons.
+
+**Removals:**
+- T'Vondre Sweat (DT, Jets) — removed: "has also been cleared to play Sunday after being listed as questionable."
+- Austen Pleasants (OT, 49ers) — removed: confirmed active, "will serve as the Niners' swing tackle moving forward" after Colton McKivitz's injury.
+
+**Reconciliation / snapshot health:** Snapshot fetched 2026-11-29T13:28:27Z (current, ~2h18min old at run start). Reviewed 39 active-status candidate rows; the 2 removals above carried unhedged clearance/active-status language, while the remainder carried blank comments, stat recaps, or hedge/inference language, including the recurring playing-through-it case Quincy Williams, kept unchanged. Reviewed 34 new-candidate snapshot entries; the large majority were bare "questionable"/"inactive" entries with no injury description or Jaishawn Barham's already-cleared status reiterated, all excluded; the 5 additions above carried real injury descriptions from Saturday night's games and Sunday morning reports. WebSearch found no additional dated 2026 breaking news. Circuit breaker check: 2 removals against 501 prior rows (0.4%).
