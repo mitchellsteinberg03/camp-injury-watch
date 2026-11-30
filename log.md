@@ -10158,6 +10158,30 @@ No new injuries, status changes, or removals at the six tracked positions this r
 
 **Reconciliation / snapshot health:** Snapshot fetched 2026-11-29T21:47:29Z (current, ~20min old at run start). Reviewed 46 active-status candidate rows; the 15 removals above carried unhedged clearance/activation/availability language, while the remainder carried blank comments, stat recaps, or hedge language. Reviewed 78 new-candidate snapshot entries; the large majority were bare "inactive"/"questionable" entries with no injury description or non-injury matters (Isas Waxter's personal reason, Emanuel Wilson's coach's-decision, Jaishawn Barham's already-cleared status), all excluded; the 15 additions above carried real injury descriptions from Sunday's games. Verified Delarrin Turner-Yell's team via WebSearch (confirmed Falcons, signed to the practice squad Nov 10) despite the snapshot's comment misattributing the quote to a coach's name associated with another team — treated as a source citation quirk, not a team-assignment error, since the game context (Falcons-Vikings) matches other same-game Falcons entries this run. Circuit breaker check: 15 removals against 505 prior rows (3.0%), well under the 25% threshold.
 
+
+## Nov 30, 2026, 11:10 AM ET
+
+**New injuries (Sunday's late-afternoon/evening games and Monday morning reports):**
+- Zaven Collins (LB, Cardinals) — groin; questionable to return to Sunday's game against the Commanders.
+- Cody Simon (LB, Cardinals) — shoulder; ruled out for the remainder of Sunday's game against the Commanders (new injury, distinct from the calf issue cleared Saturday).
+- Bam Knight (RB, Cardinals) — back; ruled out for the rest of Sunday's game against the Commanders.
+- Ale Kaho (LB, Commanders) — hamstring; suffered late in Sunday's win over the Cardinals, per head coach Dan Quinn.
+- Jermod McCoy (CB, Raiders) — knee; questionable to return to Sunday's game against the Browns.
+- JJ Pegues (DT, Raiders) — elbow; inactive for Sunday's game against the Browns.
+- Logan Taylor (G, Chargers) — concussion; ruled out for the rest of Sunday's game against the Patriots.
+- Kimani Vidal (RB, Chargers) — knee; questionable to return to Sunday's game against the Patriots.
+- Dominick Puni (G, 49ers) — knee; questionable to return to Sunday's game against the Seahawks.
+- Cam Skattebo (RB, Giants) — calf; tweaked it during Sunday's win at Indianapolis.
+
+**Removals:**
+- Max Melton (CB, Cardinals) — removed: "received enough treatment to return to Sunday's contest."
+- Tony Jefferson (S, Chargers) — removed: "returned to the game after just a one-drive break."
+- Patrick Johnson (DE, Raiders) — removed: "officially activated Saturday and is now cleared to return from a four-game absence."
+- Austin Barber (OT, Browns) — removed: "cleared to suit up Sunday night, dodging his first absence of the 2026 campaign."
+- Anthony Bradford (G, Seahawks) — removed: "returned to the Seahawks' offensive lineup to start the second half."
+
+**Reconciliation / snapshot health:** Snapshot fetched 2026-11-30T15:36:39Z (current, ~31min old at run start). Reviewed 34 active-status candidate rows; the 5 removals above carried unhedged confirmed-return/activation language, while the remainder carried blank comments, stat recaps, or hedge language. Reviewed 75 new-candidate snapshot entries; the large majority were bare "inactive"/"questionable" entries with no injury description or non-injury matters (Isas Waxter's personal reason, Emanuel Wilson's coach's-decision, Jaishawn Barham's already-cleared status), all excluded; the 10 additions above carried real injury descriptions from Sunday's later games and Monday morning reports. WebSearch found no additional dated 2026 breaking news. Circuit breaker check: 5 removals against 505 prior rows (1.0%).
+
 ## Nov 29, 2026, 4:10 PM ET
 
 **New injuries (1 PM ET slate):**
