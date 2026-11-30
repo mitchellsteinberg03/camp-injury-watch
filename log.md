@@ -10119,6 +10119,45 @@ No new injuries, status changes, or removals at the six tracked positions this r
 
 **Reconciliation / snapshot health:** Snapshot fetched 2026-11-29T13:28:27Z (current, ~2h18min old at run start). Reviewed 39 active-status candidate rows; the 2 removals above carried unhedged clearance/active-status language, while the remainder carried blank comments, stat recaps, or hedge/inference language, including the recurring playing-through-it case Quincy Williams, kept unchanged. Reviewed 34 new-candidate snapshot entries; the large majority were bare "questionable"/"inactive" entries with no injury description or Jaishawn Barham's already-cleared status reiterated, all excluded; the 5 additions above carried real injury descriptions from Saturday night's games and Sunday morning reports. WebSearch found no additional dated 2026 breaking news. Circuit breaker check: 2 removals against 501 prior rows (0.4%).
 
+
+## Nov 29, 2026, 8:10 PM ET
+
+**New injuries (Sunday afternoon's games):**
+- Delarrin Turner-Yell (S, Falcons) — wrist; dislocated, will require surgery, per head coach after the loss to the Vikings.
+- Mike Ford Jr. (CB, Falcons) — ribs/ankle; questionable to return to Sunday's game against the Vikings.
+- Ed Ingram (G, Texans) — shoulder; ruled out for the rest of Sunday's game against the Ravens.
+- Jake Hansen (LB, Texans) — back; ruled out for the remainder of Sunday's game against the Ravens.
+- Wade Woodaz (LB, Texans) — ankle; ruled out for the rest of Sunday's game against the Ravens.
+- Arden Key (DE, Colts) — calf; questionable to return to Sunday's game against the Giants.
+- Walker Little (OT, Jaguars) — knee; ruled out for the rest of Sunday's game against the Titans (new injury).
+- Wyatt Milum (G, Jaguars) — concussion; entered protocol, will not return to Sunday's game against the Titans.
+- Kaevon Merriweather (S, Jaguars) — foot; ruled out for the rest of Sunday's game against the Titans.
+- Tony Jefferson (S, Chargers) — head; questionable to return to Sunday's game against the Patriots.
+- Austin Jackson (OT, Dolphins) — knee; questionable to return to Sunday's game against the Jets.
+- Quincy Riley (CB, Saints) — back; ruled out for the remainder of Sunday's game against the Bengals.
+- David Bailey (LB, Jets) — knee; questionable to return to Sunday's game against the Dolphins.
+- Chandler Zavala (G, Titans) — hamstring; ruled out for the remainder of Sunday's game against the Jaguars.
+- Alontae Taylor (CB, Titans) — neck; ruled out for the rest of Sunday's game against the Jaguars.
+
+**Removals:**
+- Cam Taylor-Britt (CB, Colts) — removed: "activated from injured reserve Saturday... will be available for Sunday's contest."
+- Kendall Williamson (S, Chargers) — removed: "cleared by medical staff to play Sunday."
+- Harrison Smith (S, Vikings) — removed: "overcome the limiting injury in time for Sunday's game and is all set to suit up."
+- Dre'Mont Jones (DE, Patriots) — removed: "is set to suit up for Sunday's game after a full week of practice."
+- Dre Greenlaw (LB, 49ers) — removed: "overcome the injury in time to suit up for Sunday's contest."
+- Jake Hummel (LB, Texans) — removed: "has played in consecutive contests since returning from IR for Week 10."
+- Cody Simon (LB, Cardinals) — removed: "recovered from the issue and is all set to suit up for Sunday's contest."
+- Mike Green (LB, Ravens) — removed: "given the green light to return to Sunday's contest."
+- Tuli Tuipulotu (LB, Chargers) — removed: "set to suit up for Sunday's contest after overcoming his injury."
+- Dalvin Tomlinson (DT, Chargers) — removed: "given the green light to play Sunday."
+- Harrison Phillips (DT, Jets) — removed: "cleared by medical staff to play Sunday."
+- Christian Barmore (DT, Patriots) — removed: "cleared by medical staff to suit up for Sunday's contest."
+- Dan Moore Jr. (OT, Titans) — removed: "cleared by medical staff to play Sunday, and he will start at left tackle."
+- Alijah Vera-Tucker (G, Patriots) — removed: "activated from injured reserve Saturday and will suit up Sunday."
+- Reggie Gilliam (FB, Patriots) — removed: "will continue to" play through the injury Sunday.
+
+**Reconciliation / snapshot health:** Snapshot fetched 2026-11-29T21:47:29Z (current, ~20min old at run start). Reviewed 46 active-status candidate rows; the 15 removals above carried unhedged clearance/activation/availability language, while the remainder carried blank comments, stat recaps, or hedge language. Reviewed 78 new-candidate snapshot entries; the large majority were bare "inactive"/"questionable" entries with no injury description or non-injury matters (Isas Waxter's personal reason, Emanuel Wilson's coach's-decision, Jaishawn Barham's already-cleared status), all excluded; the 15 additions above carried real injury descriptions from Sunday's games. Verified Delarrin Turner-Yell's team via WebSearch (confirmed Falcons, signed to the practice squad Nov 10) despite the snapshot's comment misattributing the quote to a coach's name associated with another team — treated as a source citation quirk, not a team-assignment error, since the game context (Falcons-Vikings) matches other same-game Falcons entries this run. Circuit breaker check: 15 removals against 505 prior rows (3.0%), well under the 25% threshold.
+
 ## Nov 29, 2026, 4:10 PM ET
 
 **New injuries (1 PM ET slate):**
