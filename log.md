@@ -10182,6 +10182,11 @@ No new injuries, status changes, or removals at the six tracked positions this r
 
 **Reconciliation / snapshot health:** Snapshot fetched 2026-11-30T15:36:39Z (current, ~31min old at run start). Reviewed 34 active-status candidate rows; the 5 removals above carried unhedged confirmed-return/activation language, while the remainder carried blank comments, stat recaps, or hedge language. Reviewed 75 new-candidate snapshot entries; the large majority were bare "inactive"/"questionable" entries with no injury description or non-injury matters (Isas Waxter's personal reason, Emanuel Wilson's coach's-decision, Jaishawn Barham's already-cleared status), all excluded; the 10 additions above carried real injury descriptions from Sunday's later games and Monday morning reports. WebSearch found no additional dated 2026 breaking news. Circuit breaker check: 5 removals against 505 prior rows (1.0%).
 
+
+## Nov 30, 2026, 8:10 PM ET
+
+No new injuries, status changes, or removals at the six tracked positions this run. Snapshot fetched 2026-11-30T15:36:39Z — same snapshot already processed by the 11:10 AM ET sweep, ~9h34min old at run start (outside the normal 2-hour cadence but still inside the 6–24h usable-with-note window). Reviewed 29 active-status candidate rows; none carried unhedged clearance/return language, all blank, stat recaps, or hedge/inference phrasing. Reviewed 65 new-candidate snapshot entries; all were bare "inactive"/"questionable" entries with no injury description or non-injury matters (Isas Waxter's personal reason, Emanuel Wilson's coach's-decision, Jaishawn Barham's already-cleared status), all excluded. WebSearch for tonight's Panthers-Buccaneers Monday Night Football game turned up no dated results (likely still in progress or too recent for indexed coverage); no other breaking news found. Aged off the NEW badge on 6 rows past the 24h window. Circuit breaker check: 0 removals against 510 prior rows (0%).
+
 ## Nov 29, 2026, 4:10 PM ET
 
 **New injuries (1 PM ET slate):**
