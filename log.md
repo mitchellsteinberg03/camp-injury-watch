@@ -10187,6 +10187,23 @@ No new injuries, status changes, or removals at the six tracked positions this r
 
 No new injuries, status changes, or removals at the six tracked positions this run. Snapshot fetched 2026-11-30T15:36:39Z — same snapshot already processed by the 11:10 AM ET sweep, ~9h34min old at run start (outside the normal 2-hour cadence but still inside the 6–24h usable-with-note window). Reviewed 29 active-status candidate rows; none carried unhedged clearance/return language, all blank, stat recaps, or hedge/inference phrasing. Reviewed 65 new-candidate snapshot entries; all were bare "inactive"/"questionable" entries with no injury description or non-injury matters (Isas Waxter's personal reason, Emanuel Wilson's coach's-decision, Jaishawn Barham's already-cleared status), all excluded. WebSearch for tonight's Panthers-Buccaneers Monday Night Football game turned up no dated results (likely still in progress or too recent for indexed coverage); no other breaking news found. Aged off the NEW badge on 6 rows past the 24h window. Circuit breaker check: 0 removals against 510 prior rows (0%).
 
+
+## Dec 1, 2026, 11:10 AM ET
+
+**New injuries (Monday night's game and Monday's practice reports):**
+- T.J. Bass (G, Cowboys) — knee; did not practice Monday, could require surgery per report.
+- SirVocea Dennis (LB, Buccaneers) — back; inactive for Monday night's game against the Panthers.
+- Kenny Gainwell (RB, Buccaneers) — shoulder; questionable to return to Monday's game against the Panthers.
+- Kam Curl (S, Rams) — toe; limited participant in Monday's practice, continuing to play through it.
+- Kyren Williams (RB, Rams) — toe; limited participant in Monday's practice, continuing to manage a turf toe issue.
+
+**Removals:**
+- Christian Rozeboom (LB, Buccaneers) — removed: "activated... before Monday's contest," "finally ready to return to the team."
+- Thomas Incoom (LB, Panthers) — removed: "full practice Saturday was enough for the medical staff to clear" him from IR.
+- Elijah Simmons (DT, Buccaneers) — removed: "cleared the league's five-step concussion protocol" and "all set to suit up."
+
+**Reconciliation / snapshot health:** Snapshot fetched 2026-12-01T06:57:22Z (usable, ~9h10min old at run start — outside the normal 2-hour cadence but still inside the 6–24h usable-with-note window). Reviewed 36 active-status candidate rows; the 3 removals above carried unhedged activation/clearance language, while the remainder carried blank comments, stat recaps, or hedge language, including CJ Donaldson (whose comment actually confirms continued absence, not a return) and the recurring playing-through-it case Kenneth Walker III (hedge "puts him on track"), kept unchanged. Reviewed 13 new-candidate snapshot entries; bare "inactive"/"questionable" entries and Isas Waxter's personal/suspension matter were excluded, as was Francis Mauigoa (comment describes him as "fine," not a genuine current injury concern); the 5 additions above carried real injury descriptions. WebSearch found no additional dated 2026 breaking news. Circuit breaker check: 3 removals against 510 prior rows (0.6%).
+
 ## Nov 29, 2026, 4:10 PM ET
 
 **New injuries (1 PM ET slate):**
