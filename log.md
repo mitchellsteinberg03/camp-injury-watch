@@ -10204,6 +10204,11 @@ No new injuries, status changes, or removals at the six tracked positions this r
 
 **Reconciliation / snapshot health:** Snapshot fetched 2026-12-01T06:57:22Z (usable, ~9h10min old at run start — outside the normal 2-hour cadence but still inside the 6–24h usable-with-note window). Reviewed 36 active-status candidate rows; the 3 removals above carried unhedged activation/clearance language, while the remainder carried blank comments, stat recaps, or hedge language, including CJ Donaldson (whose comment actually confirms continued absence, not a return) and the recurring playing-through-it case Kenneth Walker III (hedge "puts him on track"), kept unchanged. Reviewed 13 new-candidate snapshot entries; bare "inactive"/"questionable" entries and Isas Waxter's personal/suspension matter were excluded, as was Francis Mauigoa (comment describes him as "fine," not a genuine current injury concern); the 5 additions above carried real injury descriptions. WebSearch found no additional dated 2026 breaking news. Circuit breaker check: 3 removals against 510 prior rows (0.6%).
 
+
+## Dec 1, 2026, 8:10 PM ET
+
+No new injuries, status changes, or removals at the six tracked positions this run. Snapshot fetched 2026-12-01T06:57:22Z — unchanged from the 11:10 AM ET sweep, now ~13h13min since its own fetch and ~18h10min old at this run's start, still inside the 6–24h usable-with-note window but a second consecutive sweep with no refresh at the normal 2-hour cadence. Reviewed 33 active-status candidate rows; none carried unhedged clearance/return language, all blank, stat recaps, or hedge/inference phrasing, including CJ Donaldson (comment confirms continued absence) and the recurring playing-through-it case Kenneth Walker III, kept unchanged. Reviewed 8 new-candidate snapshot entries; all were bare "inactive"/"questionable" entries with no injury description, Isas Waxter's personal/suspension matter, or Francis Mauigoa's non-issue ("fine") status, all excluded. WebSearch found no additional dated 2026 breaking news. Aged off the NEW badge on 10 rows past the 24h window. Circuit breaker check: 0 removals against 512 prior rows (0%). If the next sweep still finds no fresher snapshot, the fetch job may need the owner's attention (it opens its own GitHub issue on failure).
+
 ## Nov 29, 2026, 4:10 PM ET
 
 **New injuries (1 PM ET slate):**
