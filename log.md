@@ -10209,6 +10209,16 @@ No new injuries, status changes, or removals at the six tracked positions this r
 
 No new injuries, status changes, or removals at the six tracked positions this run. Snapshot fetched 2026-12-01T06:57:22Z — unchanged from the 11:10 AM ET sweep, now ~13h13min since its own fetch and ~18h10min old at this run's start, still inside the 6–24h usable-with-note window but a second consecutive sweep with no refresh at the normal 2-hour cadence. Reviewed 33 active-status candidate rows; none carried unhedged clearance/return language, all blank, stat recaps, or hedge/inference phrasing, including CJ Donaldson (comment confirms continued absence) and the recurring playing-through-it case Kenneth Walker III, kept unchanged. Reviewed 8 new-candidate snapshot entries; all were bare "inactive"/"questionable" entries with no injury description, Isas Waxter's personal/suspension matter, or Francis Mauigoa's non-issue ("fine") status, all excluded. WebSearch found no additional dated 2026 breaking news. Aged off the NEW badge on 10 rows past the 24h window. Circuit breaker check: 0 removals against 512 prior rows (0%). If the next sweep still finds no fresher snapshot, the fetch job may need the owner's attention (it opens its own GitHub issue on failure).
 
+
+## Dec 2, 2026, 11:10 AM ET
+
+**New injuries:**
+- Derrick Harmon (DT, Steelers) — foot; placed on injured reserve Tuesday, out at least four games (second IR stint of 2026).
+
+**Removals:** None this run — of 31 active-status candidate rows reviewed, none carried unhedged clearance/return language; all had blank comments, stat recaps, or hedge language, including CJ Donaldson (comment confirms continued absence) and the recurring playing-through-it case Kenneth Walker III.
+
+**Reconciliation / snapshot health:** Snapshot fetched 2026-12-02T05:51:46Z (current, ~5h19min old at run start) — the fetch job's normal 2-hour cadence has resumed after the gap flagged in the last two sweeps. Reviewed 5 new-candidate snapshot entries; 2 were bare "questionable" entries, Isas Waxter's entry is now explicitly labeled "Suspension" (confirming the non-injury exclusion), and Francis Mauigoa's "fine" status remained a non-issue, all excluded; the 1 addition above carried a real injury description. WebSearch found no additional dated 2026 breaking news. Circuit breaker check: 0 removals against 512 prior rows (0%).
+
 ## Nov 29, 2026, 4:10 PM ET
 
 **New injuries (1 PM ET slate):**
