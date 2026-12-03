@@ -10246,3 +10246,37 @@ Aged off the NEW badge on 10 rows past the 24h window (all added in the Nov 28, 
 ## Dec 2, 2026, 8:10 PM ET
 
 No new injuries, status changes, or removals at the six tracked positions this run. Snapshot fetched 2026-12-02T05:51:46Z — unchanged from the preceding two sweeps, now ~19h16min old at run start (still inside the 6–24h usable-with-note window, but a third consecutive sweep with no refresh at the normal 2-hour cadence — the fetch job's brief recovery at the noon sweep appears to have stalled again). Reviewed 30 active-status candidate rows; none carried unhedged clearance/return language beyond what the 6 PM sweep already caught (Devin Moore), all blank, stat recaps, or hedge/inference phrasing, including CJ Donaldson and the recurring playing-through-it case Kenneth Walker III, kept unchanged. Reviewed 4 new-candidate snapshot entries; all were the same previously-excluded bare/non-injury entries (Joshua Ezeudu, Peter Woods, Francis Mauigoa, Isas Waxter). WebSearch found no additional dated 2026 breaking news. Aged off the NEW badge on 0 rows (none past the 24h window yet). Circuit breaker check: 0 removals against 512 prior rows (0%). If the next sweep still finds no fresher snapshot (nearing 24h), that would cross into unusable territory per the standing threshold.
+
+## Dec 3, 2026, 11:15 AM ET
+
+**New injuries (Week 13 practice/injury reports, all dated Dec 2–3):**
+- DeShon Elliott, S, Steelers — knee, reinjured the same knee that previously sidelined him; set to undergo season-ending surgery. Season-threatening.
+- T.J. Sanders, DT, Bills — shoulder, limited Wednesday.
+- Mason Graham, DT, Browns — shoulder, limited Wednesday; likely injured in the Week 12 loss to the Raiders.
+- Grant Delpit, S, Browns — quadriceps, limited Wednesday; likely injured in the Week 12 loss to the Raiders.
+- Peter Woods, DT, Chiefs — ankle, questionable for Thursday night's game vs. the Rams.
+- Joshua Ezeudu, G, Chiefs — foot, questionable for Thursday night's game vs. the Rams.
+- Christian Barmore, DT, Patriots — knee, did not practice Wednesday.
+- Christian Elliss, LB, Patriots — foot, did not practice Wednesday; likely injured in the Week 12 win over the Chargers.
+- DeForest Buckner, DT, 49ers — neck (stinger), did not practice Wednesday.
+- Siran Neal, S, 49ers — knee, did not practice Wednesday; likely injured in the Week 12 win over the Seahawks.
+- Jason Marshall Jr., CB, Dolphins — shoulder, limited Wednesday.
+- Chris Johnson, CB, Dolphins — toe, limited Wednesday; likely injured in the Week 12 loss to the Jets.
+- Jacob Rodriguez, LB, Dolphins — hand, limited Wednesday; likely injured in the Week 12 loss to the Jets.
+- Ollie Gordon II, RB, Dolphins — ankle, limited Wednesday.
+- Tavierre Thomas, S, Giants — hamstring, did not practice Wednesday; likely injured in the Week 12 win over the Colts.
+- Abdul Carter, LB, Giants — neck, did not practice Wednesday.
+- Jevon Holland, S, Giants — groin, questionable for Sunday's game vs. the 49ers.
+- Malcolm Rodriguez, LB, Lions — ankle, did not practice Wednesday.
+- Tuli Tuipulotu, LB, Chargers — ankle, limited Wednesday; played through it in Week 12.
+- David Montgomery, RB, Texans — foot, limited Wednesday.
+- Will Shipley, RB, Eagles — foot, limited Wednesday; returning from a four-game IR stint (plantar fascia).
+- Austin Ekeler, RB, Commanders — knee/ankle, limited Wednesday; first injury-report appearance since Week 6.
+
+**Removals:**
+- Devin White, LB, Lions — activated from injured reserve.
+- Jonathon Brooks, RB, Panthers — activated from injured reserve.
+- Myles Garrett, DE, Rams — no longer carries an injury tag for Thursday's game.
+- Shelby Harris, DT, Giants — has recovered from the illness that sidelined him.
+
+**Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-03T07:39:31Z (~8.5h old at run start — usable, well within the 24h window; the multi-day staleness from Dec 1–2 has resolved). Full reconciliation ran against this snapshot. The fresh data surfaced a backlog of Week 13 practice-report designations that had accumulated during the stale stretch, hence the larger-than-usual batch of additions above. A large number of existing rows (349) had no matching entry in this snapshot; per standing practice this is treated as expected churn (the snapshot reflects only the current week's official designations, not full-season history) rather than a mass-recovery signal, so no bulk removals were made on absence alone — only the 4 removals above, each backed by explicit snapshot comment language. WebSearch for breaking news returned recycled/stale articles from prior seasons, including conflicting "recovered"-vs-"week-to-week" framing for one player (Sauce Gardner, Colts CB); kept his row unchanged rather than act on an ambiguous/possibly-recycled signal. Also declined to add several bare "questionable"-only snapshot entries with no injury description, and excluded Isas Waxter (Chargers, suspension — personal matter, not an injury) and Francis Mauigoa (Giants OT, "said he was fine" — non-issue). Circuit breaker check: 4 removals against 512 prior rows (0.8%) — no anomaly.
