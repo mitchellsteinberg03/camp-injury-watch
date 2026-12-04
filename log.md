@@ -10295,3 +10295,26 @@ No new injuries, status changes, or removals at the six tracked positions this r
 ## Dec 3, 2026, 9:10 PM ET
 
 No new injuries, status changes, or removals at the six tracked positions this run. Snapshot still stamped 2026-12-03T07:39:31Z — third consecutive sweep with no refresh (~17.5h old at run start; usable but aging, and a refresh would be due given the job's 2-hour cadence). If the next sweep (Fri noon ET) still finds no fresher snapshot, it will cross the 24h unusable threshold. WebSearch for breaking news around tonight's Chiefs–Rams TNF game and general Week 13 moves returned only recycled/stale or misdated articles (a "Bears activate Jaylon Johnson/Kyler Gordon off IR" hit traced to Nov 27, 2025; other IR-move hits traced to 2025 or earlier seasons); nothing corroborated as new and dated to this window. No changes made. Circuit breaker: not applicable (0 removals).
+
+## Dec 4, 2026, 11:10 AM ET
+
+**New injuries (Week 13/14 practice and in-game reports, Dec 2–4):**
+- Myles Garrett, DE, Rams — hurt both hamstrings at different points in Thursday night's Week 13 loss to the Chiefs; expects to be available Week 14 vs. San Francisco.
+- R. Mason Thomas, DE, Chiefs — ankle, ruled out for the remainder of Thursday night's game against the Rams after sustaining the injury in the first half.
+- Derrick Moore, DE, Lions — ankle, did not practice Thursday.
+- Micah Parsons, DE, Packers — knee, questionable ahead of Week 13.
+- Lukas Van Ness, DE, Packers — toe, questionable ahead of Week 13.
+- Francis Mauigoa, OT, Giants — neck, remained a limited practice participant Thursday.
+- Ji'Ayir Brown, S, 49ers — illness, missed a second straight practice to begin Week 13 prep.
+- Uchenna Nwosu, LB, Seahawks — ankle, limited participant Thursday.
+- DeMarcus Lawrence, LB, Seahawks — shoulder, limited participant Thursday.
+- Ernest Jones IV, LB, Seahawks — knee, limited participant Thursday.
+- James Cook III, RB, Bills — illness, did not practice Thursday.
+- Jadarian Price, RB, Seahawks — knee, limited participant Thursday.
+
+**Removals:**
+- SirVocea Dennis, LB, Buccaneers — cleared the back injury that had him inactive, "good to go" for Week 13.
+- Kenneth Walker III, RB, Chiefs — returned from his groin injury and played a significant role (TD, 18/15-yard catches) in Thursday's game.
+- Kyren Williams, RB, Rams — entered Thursday's game with no injury designation, no longer carrying the toe issue.
+
+**Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-04T06:51:00Z (~9h old at run start — usable, well within the 24h window). Full reconciliation ran against this snapshot plus WebSearch for Thursday night's Chiefs–Rams game. Kept several borderline/hedge-language rows unchanged (Sauce Gardner's "recovered" comment is dated Nov 26 — stale, not acted on; Zachary Carter's IR-activation-window language is ambiguous about whether he was actually activated by the Dec 3 deadline or reverted to season-ending IR — WebSearch found nothing to confirm either way, so left unchanged pending clearer news). Declined to add several bare "questionable"/"inactive"-only snapshot entries with no injury description (including three Rams DL/LB inactives for Thursday's game with no description), and excluded Isas Waxter (Chargers, suspension — non-injury) as before. Circuit breaker check: 3 removals against 530 prior rows (0.6%) — no anomaly.
