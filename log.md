@@ -10318,3 +10318,30 @@ No new injuries, status changes, or removals at the six tracked positions this r
 - Kyren Williams, RB, Rams — entered Thursday's game with no injury designation, no longer carrying the toe issue.
 
 **Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-04T06:51:00Z (~9h old at run start — usable, well within the 24h window). Full reconciliation ran against this snapshot plus WebSearch for Thursday night's Chiefs–Rams game. Kept several borderline/hedge-language rows unchanged (Sauce Gardner's "recovered" comment is dated Nov 26 — stale, not acted on; Zachary Carter's IR-activation-window language is ambiguous about whether he was actually activated by the Dec 3 deadline or reverted to season-ending IR — WebSearch found nothing to confirm either way, so left unchanged pending clearer news). Declined to add several bare "questionable"/"inactive"-only snapshot entries with no injury description (including three Rams DL/LB inactives for Thursday's game with no description), and excluded Isas Waxter (Chargers, suspension — non-injury) as before. Circuit breaker check: 3 removals against 530 prior rows (0.6%) — no anomaly.
+
+## Dec 4, 2026, 5:10 PM ET
+
+**New injuries:** None confirmed this run.
+
+**Status and designation changes:**
+- T.J. Bass, G, Cowboys — underwent arthroscopic knee surgery Dec 3; now likely to miss the rest of the regular season. Upgraded to high severity.
+- Jonathan Ford, DT, Packers — designated to return from injured reserve Dec 3, opening his 21-day practice window; not yet activated.
+- Jackson Slater, G, Titans — designated to return from injured reserve Dec 3, opening his 21-day practice window; not yet activated.
+- Caleb Ransaw, S, Jaguars — designated to return from injured reserve Dec 2, opening his 21-day practice window; not yet activated.
+- Korie Black, CB, Giants — logged a full practice session Dec 3 as he continues working back from his August IR stint; still not activated, row text and source updated off a stale Aug-dated description.
+- Isiah Pacheco, RB, Lions — a full practice participant Dec 2 as he works back from back surgery; per outside reporting (Oct 30 update) he's targeting a mid-to-late December return. Still on IR, not yet activated.
+- B.J. Green II, DE, Jaguars — reverted to injured reserve Dec 3 (forearm) after having been activated and played following his earlier elbow IR stint this season; row updated off a stale September description.
+- Josh Jacobs, RB, Packers — back from his Week 9 finger surgery and now a weekly game-time call (limited practice Thursday); downgraded to low severity, resolved "targeted return Nov 25" language removed.
+- B.J. Hill, DT, Bengals — continues managing his Week 1 Achilles injury as a weekly game-time decision, questionable again this week; downgraded to low severity, stale Sept description removed.
+- Omarr Norman-Lott, DT, Chiefs — ruled out for Thursday night's game vs. the Rams with an ankle injury; snapshot evidence indicates he was activated off the Reserve/PUP knee stint referenced in his prior row entry earlier this season. Downgraded to low severity.
+- Austin Jackson, OT, Dolphins — ruled out for this week's game (knee); stale "Sunday vs. the Jets" reference removed.
+
+**Removals:**
+- Jalen Davis, CB, Bengals — activated from injured reserve Thursday (Dec 3), per snapshot.
+- Zachary Carter, DT, Cardinals — snapshot now explicitly confirms he was activated from injured reserve Wednesday (Dec 3), resolving last run's ambiguity.
+- T.J. Tampa, CB, Ravens — stale IR row; snapshot shows he's been active and playing (11 tackles, two PBUs in the Dec 1 game) for some time.
+- Tyler Nubin, S, Giants — stale row (added Oct 11); not listed on the Giants' injury report Wednesday.
+- Colton Hood, CB, Giants — stale row (added Nov 11); not listed on Wednesday's injury report.
+- Cole Holcomb, LB, Steelers — stale row (added Nov 27); not listed on Wednesday's injury report, per the Steelers' official site.
+
+**Reconciliation/snapshot health:** Reconciliation ran against the fresh snapshot (fetched 2026-12-04T17:04:02Z, ~1h old at run start — fully current). WebSearch for Friday Dec 4 practice/game-status reports returned no corroborated results dated to this window — only stale/wrong-season articles (confirmed via date-checking); the final Friday injury report had evidently not yet posted by the time this sweep ran, so this update relies on the ESPN snapshot alone. A follow-up WebSearch targeted at four specific stale rows (Omarr Norman-Lott, B.J. Hill, Isiah Pacheco, Josh Jacobs) could not fully corroborate current status for three of the four from outside sources; those three updates lean on the ESPN snapshot's own current-dated entries as the primary evidence instead. Circuit breaker check: 6 removals against 539 prior rows (1.1%) — no anomaly.
