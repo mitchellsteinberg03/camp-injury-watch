@@ -10361,3 +10361,29 @@ No new injuries, status changes, or removals at the six tracked positions this r
 - Keaton Mitchell, RB, Chargers — set to return after missing one game.
 
 **Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-05T01:01:31Z (~6 minutes old at run start — fully current). Full reconciliation ran. Declined to add two "Out"-status snapshot entries with zero injury description (Jake Hummel, LB, Texans; Dan Moore Jr., OT, Titans — both shortComment/longComment literally just "out"); WebSearch on both returned only recycled articles from other seasons, nothing confirming the current designation, so left off the dashboard per the bare-status-word rule. Also declined several other bare "questionable"/"inactive" entries and excluded Isas Waxter (suspension, non-injury) as before. Kept Saquon Barkley (Eagles RB) unchanged despite "good to go for Sunday" language, since he also stated he's "continuing to play through injury" and won't be "100 percent" the rest of 2026 — still an active injury situation. Kept Sauce Gardner (Colts CB) unchanged again; his "recovered" comment remains dated Nov 26, stale. Circuit breaker check: 5 removals against 533 prior rows (0.9%) — no anomaly.
+
+## Dec 5, 2026, 11:10 AM ET
+
+**New injuries (final Friday injury reports ahead of Sunday's Week 13 games):**
+- Jake Hummel, LB, Texans — abdomen, out for Sunday night's game.
+- Dan Moore Jr., OT, Titans — biceps, ruled out for Sunday's game.
+- Rasheed Walker, OT, Panthers — groin, questionable for Sunday's game.
+- Monroe Freeling, OT, Panthers — knee, questionable for Sunday's game.
+- Darnell Wright, OT, Bears — calf, questionable for Sunday's game.
+- Tate Ratledge, G, Lions — knee, questionable for Sunday's game.
+- Kevin Zeitler, G, Packers — back, questionable for Sunday's game.
+- Lucas Patrick, G, Commanders — back, questionable for Sunday's game.
+- Javon Bullard, S, Packers — neck, questionable for Sunday's game.
+- Deonte Banks, CB, Giants — hamstring, questionable for Sunday's game.
+
+**Removals (cleared on Friday's final reports):**
+- Renardo Green, CB, 49ers — full practice participant Friday, avoided an injury tag.
+- Elijah Campbell, S, Giants — full practice participant Friday, avoided an injury tag.
+- Ji'Ayir Brown, S, 49ers — full practice participant Friday, avoided an injury tag.
+- Elijah Hicks, S, Bears — cleared concussion protocol.
+- Cooper DeJean, CB, Eagles — cleared concussion protocol by an independent neurologist.
+- Jacob Rodriguez, LB, Dolphins — full practice participant Friday, cleared by medical staff to play.
+- Arnold Ebiketie, LB, Eagles — ready to return from a one-game absence.
+- Taliese Fuaga, OT, Saints — in line to return Sunday from a three-game absence.
+
+**Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-05T10:50:51Z (~5h old at run start — current). Full reconciliation ran. Jake Hummel and Dan Moore Jr., both flagged as bare "out" entries with no description in last night's sweep, now carry full descriptions (abdomen / biceps respectively) in this fresher snapshot, so added this run. Declined to add remaining bare "questionable"/"inactive" entries and excluded Isas Waxter (suspension, non-injury) as before. Kept Sauce Gardner (Colts CB) and Micah Parsons (Packers DE) unchanged — Parsons' comment confirms he already played his season debut but is a pure stat recap with no explicit clearance language, so left per the stat-recap exclusion rule despite clearly being game-active. Circuit breaker check: 8 removals against 531 prior rows (1.5%) — no anomaly.
