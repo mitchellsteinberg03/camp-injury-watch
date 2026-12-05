@@ -10345,3 +10345,19 @@ No new injuries, status changes, or removals at the six tracked positions this r
 - Cole Holcomb, LB, Steelers — stale row (added Nov 27); not listed on Wednesday's injury report, per the Steelers' official site.
 
 **Reconciliation/snapshot health:** Reconciliation ran against the fresh snapshot (fetched 2026-12-04T17:04:02Z, ~1h old at run start — fully current). WebSearch for Friday Dec 4 practice/game-status reports returned no corroborated results dated to this window — only stale/wrong-season articles (confirmed via date-checking); the final Friday injury report had evidently not yet posted by the time this sweep ran, so this update relies on the ESPN snapshot alone. A follow-up WebSearch targeted at four specific stale rows (Omarr Norman-Lott, B.J. Hill, Isiah Pacheco, Josh Jacobs) could not fully corroborate current status for three of the four from outside sources; those three updates lean on the ESPN snapshot's own current-dated entries as the primary evidence instead. Circuit breaker check: 6 removals against 539 prior rows (1.1%) — no anomaly.
+
+## Dec 4, 2026, 9:10 PM ET
+
+**New injuries (Friday injury reports ahead of Sunday's games):**
+- Divine Deablo, LB, Falcons — hamstring, doubtful for Sunday's game.
+- Demetrius Knight Jr., LB, Bengals — knee, questionable for Sunday's game.
+- Zayne Anderson, S, Dolphins — neck, questionable for Sunday's game.
+
+**Removals (final Friday reports clearing players for Week 13):**
+- Jason Marshall Jr., CB, Dolphins — full participant Friday, avoided an injury tag ahead of Sunday.
+- Chris Johnson, CB, Dolphins — full session Friday shed his injury tag ahead of Sunday.
+- Austin Ekeler, RB, Commanders — full practice Friday, in the clear for Week 13 action.
+- Akheem Mesidor, LB, Chargers — set to return from a one-game absence.
+- Keaton Mitchell, RB, Chargers — set to return after missing one game.
+
+**Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-05T01:01:31Z (~6 minutes old at run start — fully current). Full reconciliation ran. Declined to add two "Out"-status snapshot entries with zero injury description (Jake Hummel, LB, Texans; Dan Moore Jr., OT, Titans — both shortComment/longComment literally just "out"); WebSearch on both returned only recycled articles from other seasons, nothing confirming the current designation, so left off the dashboard per the bare-status-word rule. Also declined several other bare "questionable"/"inactive" entries and excluded Isas Waxter (suspension, non-injury) as before. Kept Saquon Barkley (Eagles RB) unchanged despite "good to go for Sunday" language, since he also stated he's "continuing to play through injury" and won't be "100 percent" the rest of 2026 — still an active injury situation. Kept Sauce Gardner (Colts CB) unchanged again; his "recovered" comment remains dated Nov 26, stale. Circuit breaker check: 5 removals against 533 prior rows (0.9%) — no anomaly.
