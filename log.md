@@ -10408,3 +10408,26 @@ No new injuries, status changes, or removals at the six tracked positions this r
 - Ernest Jones IV, LB, Seahawks — cleared to face Dallas after a full practice Saturday.
 
 **Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-06T13:37:22Z (~2.5h old at run start — current). Full reconciliation ran. Declined to add remaining bare "questionable"/"inactive" entries and excluded Isas Waxter (suspension, non-injury) as before. Kept Sauce Gardner (Colts CB) and Micah Parsons (Packers DE) unchanged for the same reasons as prior sweeps. Circuit breaker check: 7 removals against 533 prior rows (1.3%) — no anomaly.
+
+## Dec 6, 2026, 4:10 PM ET
+
+Sunday 5 PM ET sweep — 1 PM ET slate inactives and in-game injuries.
+
+**New injuries:**
+- Penei Sewell, OT, Lions — carted off in the first quarter of Sunday's game at the Falcons with a right knee injury; ruled out for the rest of the game. Severity still being evaluated. Severity: mid.
+
+**Status and designation changes (final game-day statuses, 1 PM ET slate):**
+- Cam Skattebo, RB, Giants — ruled out for Sunday's game vs. the 49ers (calf, suffered in the Week 12 win at Indianapolis); next chance to play is Dec 13 at Seattle.
+- Tavierre Thomas, S, Giants — ruled out for Sunday's game vs. the 49ers (hamstring); next chance to play is Dec 13 vs. the Seahawks.
+- Tyrone Tracy Jr., RB, Giants — not activated from injured reserve for Sunday's game vs. the 49ers (hamstring); next chance to play is Dec 13 at Seattle. Upgraded to mid severity (remains on IR).
+- Korie Black, CB, Giants — ruled out for Sunday's game vs. the 49ers (groin) despite back-to-back full practices; remains on IR, next chance to play is Dec 13 vs. the Seahawks.
+- Abdul Carter, LB, Giants — inactive for Sunday's game vs. the 49ers (neck) after being listed as questionable.
+- Jake Hummel, LB, Texans — placed on injured reserve Dec 5 (abdomen); upgraded to mid severity.
+- Deonte Banks (CB, Giants), Javon Bullard (S, Packers), Rasheed Walker (OT, Panthers), Monroe Freeling (OT, Panthers), Darnell Wright (OT, Bears), Dan Moore Jr. (OT, Titans), Tate Ratledge (G, Lions), Kevin Zeitler (G, Packers), Lucas Patrick (G, Commanders) — statuses unchanged from Friday's reports (confirmed against the snapshot); NEW badges aged off, opponent/date specifics added to replace stale "Sunday's game" wording.
+
+**Removals:**
+- Siran Neal, S, 49ers — snapshot confirms no injury designation for Sunday's game vs. the Giants.
+- Will Anderson Jr., LB (EDGE), Texans — stale row from a Week 12 in-game eye injury; no longer carries any designation.
+- Mason Graham, DT, Browns — snapshot confirms no injury designation for Sunday's game vs. the Bengals.
+
+**Reconciliation/snapshot health:** Snapshot unchanged since this morning's sweep (still timestamped 2026-12-06T13:37:22Z, ~7.5h old at run start — usable for reconciliation but not fresher than what the 11:10 AM sweep already used). Cross-checked all tracked-position Out/Injured Reserve snapshot entries against the dashboard; all but three (bare "inactive" Rams entries with no injury description, excluded per the bare-status-word rule) were already present. WebSearch surfaced two additional in-game injury leads (Jahmyr Gibbs carted off vs. Falcons; Carson Schwesinger carted off vs. Bengals) that could not be corroborated on a specific-date basis — follow-up searches returned only recycled/stale articles from other seasons for both — so neither was added. Circuit breaker check: 3 removals against 528 prior rows (0.6%) — no anomaly.
