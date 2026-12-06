@@ -10391,3 +10391,20 @@ No new injuries, status changes, or removals at the six tracked positions this r
 ## Dec 5, 2026, 9:10 PM ET
 
 No new injuries, status changes, or removals at the six tracked positions this run. Snapshot refreshed to 2026-12-05T20:37:24Z (~4.5h old at run start — current), but its contents are unchanged from this morning's noon sweep (identical comment text across the board) — Saturday carries no new official practice/injury reports, as expected. Full reconciliation ran against it anyway; no row met the clearance-language bar and no previously-bare entry picked up a description. WebSearch for Saturday breaking news returned nothing dated to this window. Aged off the NEW badge on 11 rows (the remaining Dec 4 noon-sweep additions, now past 24h). Circuit breaker: not applicable (0 removals).
+
+## Dec 6, 2026, 11:10 AM ET
+
+**New injuries:**
+- Anthony Bradford, G, Seahawks — knee, will undergo season-ending surgery; reinjured the knee in Week 12 (was cleared to return that game before further testing revealed the severity).
+- LT Overton, DT, Cowboys — shoulder, ruled out for Monday night's game against the Seahawks.
+
+**Removals (ahead of Monday's Cowboys–Seahawks game and other IR/designation resolutions):**
+- Gennings Dunker, G, Steelers — no longer carries an injury designation per the NFL transaction report (activated off IR).
+- Fernando Carmona, G, Titans — given the green light to play in his first game back from IR.
+- P.J. Locke, S, Cowboys — cleared the concussion protocol Saturday, returning from a three-game absence.
+- Quinnen Williams, DT, Cowboys — full session Friday, avoided an injury tag for Monday Night Football.
+- Uchenna Nwosu, LB, Seahawks — set to suit up for Monday night's contest.
+- DeMarcus Lawrence, LB, Seahawks — full session Saturday, avoided an injury tag for Monday.
+- Ernest Jones IV, LB, Seahawks — cleared to face Dallas after a full practice Saturday.
+
+**Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-06T13:37:22Z (~2.5h old at run start — current). Full reconciliation ran. Declined to add remaining bare "questionable"/"inactive" entries and excluded Isas Waxter (suspension, non-injury) as before. Kept Sauce Gardner (Colts CB) and Micah Parsons (Packers DE) unchanged for the same reasons as prior sweeps. Circuit breaker check: 7 removals against 533 prior rows (1.3%) — no anomaly.
