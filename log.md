@@ -10474,3 +10474,20 @@ Sunday 9 PM ET sweep — covers in-game injuries and final statuses from the 1 P
 - DeMarcco Hellams, S, Falcons — started opposite Xavier Watts despite the foot injury.
 
 **Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-06T21:55:20Z (~3h old at run start — current). Full reconciliation ran, picking up the 1 PM ET slate's final inactive lists and in-game injury news. Declined to add the large batch of bare "inactive" backups/depth players with no injury description, and excluded two coach's-decision inactives (MarShawn Lloyd, Packers RB; Robert Henry Jr., Commanders RB) despite having descriptive comments, since both were explicitly labeled "coach's decision" rather than injury-related. Kept DeForest Buckner (49ers DT) and Saquon Barkley (Eagles RB) unchanged — both explicitly described as still playing through their injuries rather than cleared/healed. Circuit breaker check: 18 removals against 526 prior rows (3.4%) — no anomaly.
+
+## Dec 7, 2026, 11:10 AM ET
+
+**New injuries (remaining Sunday in-game injury reports):**
+- Jeremiah Trotter Jr., LB, Eagles — concussion, ruled out for the remainder of Sunday's game against the Cardinals.
+- Rico Dowdle, RB, Steelers — concussion, ruled out for the rest of Sunday's game against the Texans.
+- Aireontae Ersery, OT, Texans — groin, ruled out for the remainder of Sunday's game against the Steelers.
+- Rodney McGraw, DE, Dolphins — ankle, ruled out for the remainder of Sunday's game against the Broncos.
+- Andrew Van Ginkel, LB, Vikings — shoulder, questionable to return against the Panthers.
+- Terrel Bernard, LB, Bills — hip, probable to return against the Patriots.
+
+**Removals (confirmed playing through/past the injury in Sunday's games):**
+- Josh Jacobs, RB, Packers — made his return from a two-game absence and was the clear starting back.
+- David Montgomery, RB, Texans — cleared heading into the weekend after returning to full practice.
+- Ollie Gordon II, RB, Dolphins — briefly checked for an ankle injury but back on the field in short order.
+
+**Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-07T15:33:59Z (~33min old at run start — current). Full reconciliation ran. Declined to add the remaining large batch of bare "inactive" depth players with no injury description, and excluded two coach's-decision inactives (MarShawn Lloyd, Packers RB; Robert Henry Jr., Commanders RB) as before. Kept Saquon Barkley (Eagles RB) unchanged — still explicitly described as playing through a stinger. Circuit breaker check: 3 removals against 523 prior rows (0.6%) — no anomaly.
