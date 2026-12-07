@@ -10431,3 +10431,46 @@ Sunday 5 PM ET sweep — 1 PM ET slate inactives and in-game injuries.
 - Mason Graham, DT, Browns — snapshot confirms no injury designation for Sunday's game vs. the Bengals.
 
 **Reconciliation/snapshot health:** Snapshot unchanged since this morning's sweep (still timestamped 2026-12-06T13:37:22Z, ~7.5h old at run start — usable for reconciliation but not fresher than what the 11:10 AM sweep already used). Cross-checked all tracked-position Out/Injured Reserve snapshot entries against the dashboard; all but three (bare "inactive" Rams entries with no injury description, excluded per the bare-status-word rule) were already present. WebSearch surfaced two additional in-game injury leads (Jahmyr Gibbs carted off vs. Falcons; Carson Schwesinger carted off vs. Bengals) that could not be corroborated on a specific-date basis — follow-up searches returned only recycled/stale articles from other seasons for both — so neither was added. Circuit breaker check: 3 removals against 528 prior rows (0.6%) — no anomaly.
+
+## Dec 6, 2026, 9:10 PM ET
+
+Sunday 9 PM ET sweep — covers in-game injuries and final statuses from the 1 PM ET slate plus early Sunday-night reports.
+
+**New injuries:**
+- Carson Schwesinger, LB, Browns — carted off and taken to a local hospital after a severe ankle injury in Sunday's game against the Bengals; in jeopardy of missing significant time beyond Week 13. Severity: mid.
+- Malik Mustapha, S, 49ers — broke his right forearm in Sunday's win over the Giants; recovery timeline approximately four weeks. Severity: mid.
+- Jahmyr Gibbs, RB, Lions — ankle, exited Sunday's win over the Falcons with 12:05 left in the fourth quarter; kept out the rest of the game as a precaution.
+- C.J. West, DT, 49ers — carted off and ruled out for the remainder of Sunday's win over the Giants; injury undisclosed, possibly tied to the knee issue that previously held him on IR.
+- Colton Hood, CB, Giants — concussion, ruled out for the remainder of Sunday's game against the 49ers.
+- Toriano Pride Jr., CB, Browns — being evaluated for a possible concussion, questionable to return against the Bengals.
+- Jalen McLeod, LB, Jaguars — entered the concussion protocol during Sunday's game against the Bears.
+- Josh Blackwell, CB, Bears — ankle, ruled out for the remainder of Sunday's game against the Jaguars.
+- Cole Van Lanen, OT, Jaguars — knee, questionable to return against the Bears.
+- Truman Jones, DE, Titans — hamstring, questionable to return against the Commanders.
+- Aaron Banks, G, Packers — elbow, questionable to return against the Saints.
+- Sydney Brown, S, Falcons — calf, questionable to return against the Lions.
+- Max Melton, CB, Cardinals — foot, inactive for Sunday's game against the Eagles.
+- Eku Leota, LB, Cardinals — ribs, inactive for Sunday's game against the Eagles.
+- Bud Dupree, LB, Chargers — illness, inactive for Sunday's game against the Chiefs.
+
+**Removals (final pregame clearances and in-game returns, 1 PM ET slate):**
+- Patrick Mekari, G, Jaguars — activated from IR and cleared to make his regular-season debut Sunday.
+- RJ Harvey, RB, Broncos — Week 13 active status confirmed off IR.
+- Dru Phillips, CB, Giants — evaluated for a concussion, cleared to return, back on the field in the fourth quarter.
+- Tarheeb Still, CB, Chargers — cleared by medical staff to return from a two-game absence.
+- Bobby Okereke, LB, Panthers — cleared by medical staff to return from a four-game absence.
+- Christian Elliss, LB, Patriots — cleared to play after pregame warmups.
+- Zaven Collins, LB, Cardinals — cleared by medical staff to play and started.
+- Christian Darrisaw, OT, Vikings — overcame his shoulder injury to start.
+- Javon Bullard, S, Packers — overcame his neck injury in time for Sunday's game.
+- Rasheed Walker, OT, Panthers — cleared to play and started at left tackle.
+- Monroe Freeling, OT, Panthers — cleared by medical staff to play.
+- Darnell Wright, OT, Bears — set to start at right tackle.
+- Matthew Bergeron, G, Falcons — overcame his back injury to suit up.
+- Tate Ratledge, G, Lions — set to be back at right guard.
+- Lucas Patrick, G, Commanders — cleared to play and started at center.
+- Deonte Banks, CB, Giants — cleared by medical staff to play.
+- DJ Wonnum, LB, Lions — good to go for Sunday's game.
+- DeMarcco Hellams, S, Falcons — started opposite Xavier Watts despite the foot injury.
+
+**Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-06T21:55:20Z (~3h old at run start — current). Full reconciliation ran, picking up the 1 PM ET slate's final inactive lists and in-game injury news. Declined to add the large batch of bare "inactive" backups/depth players with no injury description, and excluded two coach's-decision inactives (MarShawn Lloyd, Packers RB; Robert Henry Jr., Commanders RB) despite having descriptive comments, since both were explicitly labeled "coach's decision" rather than injury-related. Kept DeForest Buckner (49ers DT) and Saquon Barkley (Eagles RB) unchanged — both explicitly described as still playing through their injuries rather than cleared/healed. Circuit breaker check: 18 removals against 526 prior rows (3.4%) — no anomaly.
