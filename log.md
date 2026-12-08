@@ -10506,3 +10506,22 @@ Monday 9 PM ET sweep — snapshot unchanged since this morning (still 2026-12-07
 - Quenton Nelson, G, Seahawks — confirmed back and active for Monday night's game against the Cowboys, ending his month-long absence.
 
 **Reconciliation/snapshot health:** Snapshot reconciliation found nothing new beyond what the noon sweep already covered (same bare "inactive" entries excluded as before). WebSearch surfaced the Price ACL/Bass IR news above via multiple independent, consistently-dated (Dec 5, 2026) sources. Also checked but did not add: DeMarvion Overshown, Cobie Durant, and Malik Hooker — all traced to injuries from much earlier in the season or prior years (classic recycled-article false leads, correctly excluded); Jonathan Mingo, KaVontae Turpin, and Jake Ferguson — out for tonight's game but not tracked positions (WR/TE). Circuit breaker: not applicable (1 removal).
+
+## Dec 8, 2026, 11:10 AM ET
+
+**New injuries:**
+- Matt Dickerson, DE, Jaguars — placed on injured reserve Dec 7 (undisclosed); out at least four games, earliest return Week 18.
+- Omar Speights, LB, Rams — Grade 3 MCL sprain in the knee; doubtful to practice during Week 14 prep.
+- Otito Ogbonnia, DT, Cowboys — ankle, was questionable to return to Monday night's game against the Seahawks.
+- Riq Woolen, CB, Eagles — soft-tissue injury suffered in Sunday's game against the Cardinals.
+- Marcus Jones, CB, Patriots — ankle, limited participant in Monday's walkthrough.
+- Christian Elliss, LB, Patriots — foot, limited participant in Monday's walkthrough (same injury that had cleared him to play Sunday; flared up again).
+- Kyren Williams, RB, Rams — toe injury has limited his overall workload per head coach Sean McVay.
+- Ollie Gordon II, RB, Dolphins — sore ankle tweaked in Sunday's game against the Broncos; day-to-day for Week 14.
+
+**Removals:**
+- Josh Hayes, CB, Buccaneers — activated off his IR return window, back in action on special teams.
+- Malachi Lawrence, LB, Cowboys — activated from injured reserve and officially cleared to return from a four-game absence.
+- Tyler Booker, G, Cowboys — given the green light by medical staff to return from a two-game absence.
+
+**Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-08T05:06:30Z (~11h old at run start — usable). Full reconciliation ran, covering Monday Night Football's postgame reports plus Tuesday's early Week 14 prep notes. Declined to add bare "inactive" entries with no injury description, and excluded one non-injury coach's-decision/personal-matter recurring name (Jaishawn Barham) as before. Kept Saquon Barkley (Eagles RB) and DeForest Buckner (49ers DT) unchanged — both still explicitly playing through their injuries rather than cleared. Circuit breaker check: 3 removals against 526 prior rows (0.6%) — no anomaly.
