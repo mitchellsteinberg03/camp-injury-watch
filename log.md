@@ -10491,3 +10491,18 @@ Sunday 9 PM ET sweep — covers in-game injuries and final statuses from the 1 P
 - Ollie Gordon II, RB, Dolphins — briefly checked for an ankle injury but back on the field in short order.
 
 **Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-07T15:33:59Z (~33min old at run start — current). Full reconciliation ran. Declined to add the remaining large batch of bare "inactive" depth players with no injury description, and excluded two coach's-decision inactives (MarShawn Lloyd, Packers RB; Robert Henry Jr., Commanders RB) as before. Kept Saquon Barkley (Eagles RB) unchanged — still explicitly described as playing through a stinger. Circuit breaker check: 3 removals against 523 prior rows (0.6%) — no anomaly.
+
+## Dec 7, 2026, 9:10 PM ET
+
+Monday 9 PM ET sweep — snapshot unchanged since this morning (still 2026-12-07T15:33:59Z, ~9.5h old at run start, usable); WebSearch was the primary source this run, covering tonight's Cowboys–Seahawks Monday Night Football game.
+
+**New injuries:**
+- T.J. Bass, G, Cowboys — placed on injured reserve Dec 5 with a knee injury suffered in the Week 12 loss to the Eagles; may require surgery.
+
+**Status and designation changes:**
+- Jadarian Price, RB, Seahawks — tore his ACL in practice Dec 4; out for the remainder of the 2026 season. Upgraded from low to high severity (previously tracked as a day-to-day knee issue before the full diagnosis emerged).
+
+**Removals:**
+- Quenton Nelson, G, Seahawks — confirmed back and active for Monday night's game against the Cowboys, ending his month-long absence.
+
+**Reconciliation/snapshot health:** Snapshot reconciliation found nothing new beyond what the noon sweep already covered (same bare "inactive" entries excluded as before). WebSearch surfaced the Price ACL/Bass IR news above via multiple independent, consistently-dated (Dec 5, 2026) sources. Also checked but did not add: DeMarvion Overshown, Cobie Durant, and Malik Hooker — all traced to injuries from much earlier in the season or prior years (classic recycled-article false leads, correctly excluded); Jonathan Mingo, KaVontae Turpin, and Jake Ferguson — out for tonight's game but not tracked positions (WR/TE). Circuit breaker: not applicable (1 removal).
