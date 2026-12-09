@@ -10540,3 +10540,48 @@ No new injuries, status changes, or removals at the six tracked positions this r
 - Marcus Jones, CB, Patriots — logged a full practice session Tuesday and is good to go for Thursday's game against the Vikings.
 
 **Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-09T04:50:19Z (~11h old at run start — usable). Full reconciliation ran. Kept David Onyemata (Jets DT) unchanged — his snapshot comment referenced a different player ("Bailey") entirely, an apparent data mismatch in the source feed, so no action taken without reliable information. Kept Saquon Barkley (Eagles RB) and DeForest Buckner (49ers DT) unchanged — both still explicitly playing through their injuries. Declined to add remaining bare "questionable" entries with no injury description. Circuit breaker: not applicable (1 removal).
+
+## Dec 9, 2026, 5:10 PM ET
+
+ANOMALY: A full name-by-name reconciliation of all 532 existing rows against the current league-wide snapshot (refreshed 2026-12-09T21:13:38Z, ~10 min old — current) found 198 non-high-severity rows (roughly 55% of all day-to-day/multi-week rows) with no matching entry anywhere in today's snapshot. That scale is far beyond anything a single practice-report window could plausibly explain and far exceeds the 25%-of-total-rows circuit breaker (133 of 532), so none of those absence-only candidates were removed this run — they are being left in place pending owner review of whether the ESPN snapshot's league-wide injuries feed simply doesn't retain older low-severity entries indefinitely (most plausible explanation) versus a data problem upstream. Full reconciliation against absence will need to be revisited rather than repeated wholesale.
+
+Separately, 16 rows had **explicit** positive evidence in today's snapshot — each listed with game status "Active" and a blank status comment, a direct signal rather than mere absence — and were removed on that basis (far under the circuit breaker on their own):
+- Christian Barmore, DT, Patriots — removed: listed Active, no injury comment, on today's snapshot.
+- Carlton Davis III, CB, Patriots — removed: listed Active, no injury comment.
+- Christian Elliss, LB, Patriots — removed: listed Active, no injury comment (foot issue had recurred Dec 8; now clear).
+- Tariq Castro-Fields, CB, Eagles — removed: listed Active, no injury comment; outside reporting corroborates his stint with Philadelphia has ended.
+- Jaylon Jones, CB, Titans — removed: listed Active, no injury comment.
+- Khalid Kareem, DE, 49ers — removed: listed Active, no injury comment.
+- Asim Richards, OT, Saints — removed: listed Active, no injury comment.
+- Karon Prunty, CB, Patriots — removed: listed Active, no injury comment.
+- Benjamin St-Juste, CB, Packers — removed: listed Active, no injury comment.
+- Taylor Rapp, S, Broncos — removed: listed Active, no injury comment.
+- Justin Jefferson, LB, Browns — removed: listed Active, no injury comment.
+- B.J. Hill, DT, Bengals — removed: listed Active, no injury comment (had been a recurring weekly Achilles game-time decision).
+- Jevon Holland, S, Giants — removed: listed Active, no injury comment.
+- Jarvis Brownlee Jr., CB, Jets — removed: listed Active, no injury comment.
+- Myles Hinton, OT, Bengals — removed: listed Active, no injury comment.
+- Greg Gaines, DT, Bills — removed: listed Active, no injury comment.
+
+**New injuries:**
+- David Montgomery, RB, Texans — placed on injured reserve Dec 9 with a season-ending foot injury, per Adam Schefter of ESPN.
+- Quinshon Judkins, RB, Browns — concussion; did not practice Wednesday and hasn't cleared protocol, status for Sunday's game vs. Atlanta uncertain.
+
+**Status/designation changes (Wednesday Week 14 practice report):**
+- C.J. West, DT, 49ers — officially placed on injured reserve Dec 9 (undisclosed injury) after being carted off Dec 7; upgraded from low to mid severity.
+- Antoine Winfield Jr., S, Buccaneers — head coach Todd Bowles said Dec 9 the team is uncertain he returns at all this season (ankle); upgraded from low to mid severity.
+- Samson Ebukam, DE, Falcons — designated to return from injured reserve Dec 9, practiced as a limited participant; upgraded from low to mid severity.
+- Ikem Ekwonu, OT, Panthers — designated to return from the Reserve/PUP list Dec 9, began practicing; downgraded from high to mid severity.
+- Laremy Tunsil, OT, Commanders — head coach Dan Quinn confirmed Dec 9 Tunsil is not expected to return for the rest of the season.
+- Jaycee Horn, CB, Panthers — not designated for return from IR this week per head coach Dave Canales, but called "really close."
+- Seth McGowan, RB, Colts — returned to practice in some capacity Wednesday (hamstring) after missing Nov 29 and the bye.
+- Cam Skattebo, RB, Giants — in uniform, working in the rehab area at Wednesday's practice (calf), an uptick from a full DNP in Week 13.
+- Jahmyr Gibbs, RB, Lions — held out of Wednesday's walkthrough as a maintenance day (ankle); still considered day-to-day for Sunday.
+- Kimani Vidal, RB, Chargers — not practicing this week (MCL sprain); expected to miss a second straight game Sunday at Las Vegas.
+- Greg Rousseau, LB, Bills — did not participate in Wednesday's practice (knee) ahead of Sunday night vs. the Packers.
+- Ollie Gordon II, RB, Dolphins — won't practice Wednesday (ankle); remains day-to-day for Sunday vs. the Bears. NEW badge aged off (added Dec 8).
+- Demetrius Knight Jr., LB, Bengals — did not participate in Wednesday's practice (knee) ahead of Week 14.
+
+NEW badges also aged off (>24h since data-added, no status change otherwise): Riq Woolen (Eagles), Matt Dickerson (Jaguars), Omar Speights (Rams), Otito Ogbonnia (Cowboys), Kyren Williams (Rams).
+
+**Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-09T21:13:38Z (~10 min old at run start — current). Full reconciliation ran as described above; see ANOMALY note for the absence-based portion that was deliberately not acted on. Excluded several bare game-day-status-only snapshot entries with no injury description (e.g., DeMarcco Hellams, Gervon Dexter Sr., LaCale London — Falcons; Trey Hendrickson — Ravens; Damien Lewis, Robert Hunt, Patrick Jones II — Panthers; Josh Blackwell — Bears; Aireontae Ersery — Texans) and one non-injury roster/depth-chart item (Woody Marks, RB, Texans — out of scope). Kept Brian Robinson Jr. (listed as Falcons RB on the dashboard) unchanged — today's snapshot comment for him referenced Browns coach Kevin Stefanski, an apparent data mismatch in the source feed, consistent with prior mismatches flagged in this log; no action taken without reliable information. Circuit breaker: triggered for the absence-based reconciliation (198 candidates vs. 133-row/25% threshold) — no absence-based removals applied; not triggered for the 16 explicit-evidence removals (3% of total rows).
