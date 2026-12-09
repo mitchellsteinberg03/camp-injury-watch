@@ -10529,3 +10529,14 @@ Monday 9 PM ET sweep — snapshot unchanged since this morning (still 2026-12-07
 ## Dec 8, 2026, 9:10 PM ET
 
 No new injuries, status changes, or removals at the six tracked positions this run. Snapshot refreshed to 2026-12-08T18:40:11Z (~6.5h old at run start — usable). Full reconciliation ran; no row met the clearance-language bar and no new candidate carried an injury description (same recurring bare "questionable" entries as before). WebSearch for Tuesday breaking news returned nothing dated to this window — one promising-looking lead (Raiders S Jeremy Chinn to IR) traced to a Dec 24, 2025 move, a year old, and was correctly excluded. Aged off the NEW badge on 6 rows past 24h. Circuit breaker: not applicable (0 removals).
+
+## Dec 9, 2026, 11:10 AM ET
+
+**New injuries:**
+- Chris Johnson, CB, Dolphins — placed on injured reserve Dec 8 with a shoulder injury suffered in Sunday's loss to Denver; will require season-ending surgery, expected ready for the start of 2027.
+- Javonte Williams, RB, Cowboys — ankle injury suffered in Monday's loss to the Seahawks; expected to be good to go for the Week 15 game vs. the Rams after Dallas' Week 14 bye.
+
+**Removals:**
+- Marcus Jones, CB, Patriots — logged a full practice session Tuesday and is good to go for Thursday's game against the Vikings.
+
+**Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-09T04:50:19Z (~11h old at run start — usable). Full reconciliation ran. Kept David Onyemata (Jets DT) unchanged — his snapshot comment referenced a different player ("Bailey") entirely, an apparent data mismatch in the source feed, so no action taken without reliable information. Kept Saquon Barkley (Eagles RB) and DeForest Buckner (49ers DT) unchanged — both still explicitly playing through their injuries. Declined to add remaining bare "questionable" entries with no injury description. Circuit breaker: not applicable (1 removal).
