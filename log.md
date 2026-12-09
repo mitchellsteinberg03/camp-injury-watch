@@ -10525,3 +10525,7 @@ Monday 9 PM ET sweep — snapshot unchanged since this morning (still 2026-12-07
 - Tyler Booker, G, Cowboys — given the green light by medical staff to return from a two-game absence.
 
 **Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-08T05:06:30Z (~11h old at run start — usable). Full reconciliation ran, covering Monday Night Football's postgame reports plus Tuesday's early Week 14 prep notes. Declined to add bare "inactive" entries with no injury description, and excluded one non-injury coach's-decision/personal-matter recurring name (Jaishawn Barham) as before. Kept Saquon Barkley (Eagles RB) and DeForest Buckner (49ers DT) unchanged — both still explicitly playing through their injuries rather than cleared. Circuit breaker check: 3 removals against 526 prior rows (0.6%) — no anomaly.
+
+## Dec 8, 2026, 9:10 PM ET
+
+No new injuries, status changes, or removals at the six tracked positions this run. Snapshot refreshed to 2026-12-08T18:40:11Z (~6.5h old at run start — usable). Full reconciliation ran; no row met the clearance-language bar and no new candidate carried an injury description (same recurring bare "questionable" entries as before). WebSearch for Tuesday breaking news returned nothing dated to this window — one promising-looking lead (Raiders S Jeremy Chinn to IR) traced to a Dec 24, 2025 move, a year old, and was correctly excluded. Aged off the NEW badge on 6 rows past 24h. Circuit breaker: not applicable (0 removals).
