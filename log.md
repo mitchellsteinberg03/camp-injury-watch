@@ -10609,3 +10609,32 @@ No new injuries, status changes, or removals at the six tracked positions this r
 - Kyler Gordon, CB, Bears — full participant in Wednesday's walkthrough; set to return against the Dolphins Sunday.
 
 **Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-10T10:28:18Z (~5.5h old at run start — current). Full reconciliation ran, picking up this week's practice-report refresh. Kept several rows unchanged despite "indicates/means he should" framing (R. Mason Thomas, JJ Pegues, Trey Smith, Kevin Zeitler) — all used the inference/hedge pattern rather than an explicit clearance statement. Declined to add the large batch of bare "questionable" entries with no injury description. Kept David Onyemata (Jets DT) unchanged — snapshot comment still mismatched to a different player. Circuit breaker check: 1 removal against 518 prior rows (0.2%) — no anomaly (the large unmatched-row population from the prior sweep's flagged anomaly remains untouched, per that note).
+
+## Dec 10, 2026, 5:12 PM ET
+
+No new injuries identified at the six tracked positions this run — every informative, non-bare-status entry in the snapshot for DB/LB/DT/OT/OG/RB already matches a player already on the dashboard. WebSearch for Thursday breaking news (IR moves, carts, settlements) returned nothing dated to this window beyond what the snapshot already carries.
+
+**Status updates (caught by a full text re-check against the unchanged snapshot, not applied by the prior sweep):**
+- L'Jarius Sneed, CB, Chiefs — designated to return from injured reserve Dec 9; 21-day practice window opened, not yet activated. Severity raised low → mid.
+- Micheal Clemons, DE, Colts — designated to return from injured reserve Dec 9; 21-day practice window opened, not yet activated.
+- Eyioma Uwazurike, DE, Broncos — designated to return from injured reserve Dec 9; 21-day practice window opened, not yet activated. Severity raised low → mid.
+- Trey Moore, LB, Dolphins — designated to return from injured reserve Dec 9; 21-day practice window opened, not yet activated. Severity lowered high → mid (no longer open-ended).
+- Anez Cooper, G, Jets — corrected stale text ("eligible to return Week 5," months past); now reflects the Dec 8 21-day practice window opening, not yet activated.
+- Caden Curry, LB, Colts — filled in injury detail (right wrist ligament tear, surgically repaired) and corrected status to out for the remainder of the season. Severity raised mid → high.
+- Andrew Van Ginkel, LB, Vikings — will undergo season-ending shoulder surgery, per Tom Pelissero; previous text ("questionable to return Sunday vs. Panthers") was stale. Severity raised low → high.
+- Isaiah Rodgers, CB, Vikings — corrected stale opponent reference (text still said "Sunday vs. the 49ers in Mexico City," a since-passed game); now ruled out for tonight's game against the Patriots.
+- Blake Cashman, LB, Vikings — corrected stale opponent reference (previously "Sunday vs. the Falcons"); now questionable for tonight's game against the Patriots.
+
+**Removals (explicit "returned to practice" / "activated" evidence in the snapshot):**
+- Will Lee III, CB, Panthers; Brian Branch, S, Lions; Christian Benford, CB, Bills; Sauce Gardner, CB, Colts; Charvarius Ward, CB, Colts; Cor'Dale Flott, CB, Titans; Chuck Clark, S, Lions; Alontae Taylor, CB, Titans — each a full/limited practice participant Wednesday with no current designation.
+- Josiah Trotter, LB, Buccaneers; Alex Highsmith, LB, Steelers; Wade Woodaz, LB, Texans; David Bailey, LB, Jets; Tuli Tuipulotu, LB, Chargers; R. Mason Thomas, DE, Chiefs; Terrel Bernard, LB, Bills — full practice participants Wednesday, no designation.
+- David Onyemata, DT, Jets; Jerry Tillery, DT, Colts; Jarran Reed, DT, Seahawks; Jeffery Simmons, DT, Bears; Tonka Hemingway, DT, Raiders; Adam Butler, DT, Raiders; JJ Pegues, DT, Raiders; T.J. Sanders, DT, Bills; Peter Woods, DT, Chiefs — full practice participants Wednesday, no designation (Onyemata: snapshot's short-form note is explicit — "activated off injured reserve Tuesday" — despite the long-form blurb's unrelated mismatch flagged by the prior sweep).
+- Will Campbell, OT, Patriots; Jalen Travis, OT, Colts; Bernhard Raimann, OT, Colts — full practice participants Wednesday, no designation.
+- Steve Avila, G, Rams; Dalton Risner, G, Bengals; Trey Smith, G, Chiefs; Kevin Zeitler, G, Packers — full practice participants Wednesday, no designation.
+- Jaydn Ott, RB, Chiefs; Roschon Johnson, RB, Bears; Will Shipley, RB, Eagles; James Cook III, RB, Bills — full practice participants Wednesday, no designation.
+
+Note: Thomas, Pegues, Smith and Zeitler were held back by the prior sweep as only "hedge"-worded toward Sunday availability. Re-reading: the hedge is confined to the long-form blurb's speculation about *this week's game*; the operative practice-participation fact (short-form note, status "Active," full/limited session Wednesday with no designation) is unconditional and satisfies this tracker's own return-to-practice removal criterion, so all four are removed this run.
+
+4 NEW badges aged off (>24h since data-added, no other change): Chris Johnson (Dolphins), Javonte Williams (Cowboys), Quinshon Judkins (Browns), David Montgomery (Texans).
+
+**Reconciliation/snapshot health:** Snapshot still stamped 2026-12-10T10:28:18Z — unchanged since before the 11:10 AM ET sweep and now ~11.7h old at run start. Still inside the 6–24h "usable, note the age" band, but the lack of any refresh across two sweep cycles is worth a look if it persists (the fetch job opens its own issue on failure; none observed from this session). Full reconciliation ran against it. 35 explicit-evidence removals applied (6.6% of 528 prior rows) — no anomaly. The large absence-only population flagged by the prior two sweeps (players tracked on the dashboard with no matching snapshot entry at all, mostly long-tenured IR placements the weekly snapshot doesn't carry) remains untouched this run too — re-counted at 197 of 493 rows post-removal (40%), still far over the 25% circuit-breaker threshold for bulk action and not re-investigated per the standing deferral; flagging again for owner review of that backlog specifically, since it has now persisted across three sweeps.
