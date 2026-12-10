@@ -10589,3 +10589,23 @@ NEW badges also aged off (>24h since data-added, no status change otherwise): Ri
 ## Dec 9, 2026, 9:10 PM ET
 
 No new injuries, status changes, or removals at the six tracked positions this run. Snapshot refreshed to 2026-12-09T21:13:38Z (~4h old at run start — current), but unchanged in content from the 5 PM ET sweep. Reconciliation found the same large population (356 rows) with no matching snapshot entry as the prior sweep's flagged anomaly; left unchanged pending owner review per that sweep's note, consistent with the circuit breaker. No new descriptive candidates and no sufficient clearance language on any active-row match. WebSearch for Wednesday evening breaking news returned nothing dated to this window. No NEW badges aged off this run. Circuit breaker: not applicable (0 removals).
+
+## Dec 10, 2026, 11:10 AM ET
+
+**New injuries (Wednesday Week 14 practice report):**
+- Trey Hendrickson, DE, Ravens — elbow, did not practice Wednesday.
+- Maxx Crosby, DE, Raiders — back soreness, did not practice Wednesday; expected back at practice Thursday.
+- Mason Graham, DT, Browns — shoulder, did not practice Wednesday.
+- Byron Young, DT, Eagles — knee, limited participant Wednesday.
+- Quinyon Mitchell, CB, Eagles — quadriceps, limited participant Wednesday.
+- Jamien Sherwood, LB, Jets — toe, limited participant Wednesday.
+- Ernest Jones IV, LB, Seahawks — knee, limited at Wednesday's walkthrough.
+- Frankie Luvu, LB, Commanders — illness, did not practice Wednesday.
+- D'Andre Swift, RB, Bears — knee, limited at Wednesday's walkthrough.
+- Josh Jacobs, RB, Packers — finger/ankle, limited at Wednesday's walkthrough.
+- Emanuel Wilson, RB, Seahawks — shoulder, did not practice Wednesday.
+
+**Removals:**
+- Kyler Gordon, CB, Bears — full participant in Wednesday's walkthrough; set to return against the Dolphins Sunday.
+
+**Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-10T10:28:18Z (~5.5h old at run start — current). Full reconciliation ran, picking up this week's practice-report refresh. Kept several rows unchanged despite "indicates/means he should" framing (R. Mason Thomas, JJ Pegues, Trey Smith, Kevin Zeitler) — all used the inference/hedge pattern rather than an explicit clearance statement. Declined to add the large batch of bare "questionable" entries with no injury description. Kept David Onyemata (Jets DT) unchanged — snapshot comment still mismatched to a different player. Circuit breaker check: 1 removal against 518 prior rows (0.2%) — no anomaly (the large unmatched-row population from the prior sweep's flagged anomaly remains untouched, per that note).
