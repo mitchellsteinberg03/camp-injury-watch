@@ -10647,3 +10647,21 @@ No new injuries identified at the six tracked positions from the snapshot this r
 - Donovan Jackson, G, Vikings — the Oct 4 knee injury (torn meniscus, surgically repaired) is now considered likely to end his regular season, per multiple independent reports; upgraded from mid to high severity.
 
 **Reconciliation/snapshot health:** Snapshot still stamped 2026-12-10T10:28:18Z — unchanged for a third consecutive sweep, now ~11h old at run start, still within the usable band but worth watching if it persists further. WebSearch for tonight's Vikings–Patriots Thursday Night Football matchup and general Thursday news returned mostly stale/old-dated results; one lead (Aireontae Ersery mislabeled as a Patriot) traced back to the Texans entry already correctly on the dashboard, so no action taken. The long-standing absence-only backlog (357 unmatched rows) remains untouched per the standing circuit-breaker deferral; not re-flagging again this run since nothing has changed since the last two notes. Circuit breaker: not applicable (0 removals).
+
+## Dec 11, 2026, 11:10 AM ET
+
+**New injuries (Thursday night Vikings-Patriots game and Thursday Week 14 practice reports):**
+- Caleb Lomu, OT, Patriots — knee, did not return to Thursday night's game against the Vikings.
+- Marcus Jones, CB, Patriots — chest, exited Thursday night's loss late in the fourth quarter; expected to be fine.
+- Trent Brown, OT, Texans — dislocated finger, underwent surgery; doubtful for Sunday vs. the Commanders, expected to return later this season.
+- Gervon Dexter Sr., DT, Falcons — knee, did not practice Thursday.
+- JJ Pegues, DT, Raiders — elbow, did not practice Thursday.
+- Jarran Reed, DT, Seahawks — toe, limited participant Thursday.
+- Antonio Johnson, S, Jaguars — shoulder, limited participant Thursday.
+- Cor'Dale Flott, CB, Titans — illness, did not participate in Thursday's practice.
+
+**Removals:**
+- Kam Curl, S, Rams — good to go for Sunday's game against the 49ers.
+- Wyatt Milum, G, Jaguars — Jaguars confirmed he cleared concussion protocol, on track to play Monday vs. Pittsburgh.
+
+**Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-11T05:56:17Z (~10h old at run start — usable). Full reconciliation ran. Excluded Kendal Daniels (Falcons LB) despite a "Questionable" status tag — his snapshot comment was a pure stat recap with no injury description at all. Declined to add the remaining bare "questionable"/"inactive" entries. Circuit breaker check: 2 removals against 493 prior rows (0.4%) — no anomaly. The long-standing absence-only backlog (356 unmatched rows) remains untouched per the standing deferral.
