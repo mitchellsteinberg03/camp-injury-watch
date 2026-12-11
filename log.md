@@ -10638,3 +10638,12 @@ Note: Thomas, Pegues, Smith and Zeitler were held back by the prior sweep as onl
 4 NEW badges aged off (>24h since data-added, no other change): Chris Johnson (Dolphins), Javonte Williams (Cowboys), Quinshon Judkins (Browns), David Montgomery (Texans).
 
 **Reconciliation/snapshot health:** Snapshot still stamped 2026-12-10T10:28:18Z — unchanged since before the 11:10 AM ET sweep and now ~11.7h old at run start. Still inside the 6–24h "usable, note the age" band, but the lack of any refresh across two sweep cycles is worth a look if it persists (the fetch job opens its own issue on failure; none observed from this session). Full reconciliation ran against it. 35 explicit-evidence removals applied (6.6% of 528 prior rows) — no anomaly. The large absence-only population flagged by the prior two sweeps (players tracked on the dashboard with no matching snapshot entry at all, mostly long-tenured IR placements the weekly snapshot doesn't carry) remains untouched this run too — re-counted at 197 of 493 rows post-removal (40%), still far over the 25% circuit-breaker threshold for bulk action and not re-investigated per the standing deferral; flagging again for owner review of that backlog specifically, since it has now persisted across three sweeps.
+
+## Dec 10, 2026, 9:10 PM ET
+
+No new injuries identified at the six tracked positions from the snapshot this run (still unchanged, same bare "questionable" entries excluded as before). No removals — the active-row reconciliation list was empty following the 6 PM sweep's cleanup.
+
+**Status update (via WebSearch):**
+- Donovan Jackson, G, Vikings — the Oct 4 knee injury (torn meniscus, surgically repaired) is now considered likely to end his regular season, per multiple independent reports; upgraded from mid to high severity.
+
+**Reconciliation/snapshot health:** Snapshot still stamped 2026-12-10T10:28:18Z — unchanged for a third consecutive sweep, now ~11h old at run start, still within the usable band but worth watching if it persists further. WebSearch for tonight's Vikings–Patriots Thursday Night Football matchup and general Thursday news returned mostly stale/old-dated results; one lead (Aireontae Ersery mislabeled as a Patriot) traced back to the Texans entry already correctly on the dashboard, so no action taken. The long-standing absence-only backlog (357 unmatched rows) remains untouched per the standing circuit-breaker deferral; not re-flagging again this run since nothing has changed since the last two notes. Circuit breaker: not applicable (0 removals).
