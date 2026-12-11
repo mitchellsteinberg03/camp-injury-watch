@@ -10665,3 +10665,16 @@ No new injuries identified at the six tracked positions from the snapshot this r
 - Wyatt Milum, G, Jaguars — Jaguars confirmed he cleared concussion protocol, on track to play Monday vs. Pittsburgh.
 
 **Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-11T05:56:17Z (~10h old at run start — usable). Full reconciliation ran. Excluded Kendal Daniels (Falcons LB) despite a "Questionable" status tag — his snapshot comment was a pure stat recap with no injury description at all. Declined to add the remaining bare "questionable"/"inactive" entries. Circuit breaker check: 2 removals against 493 prior rows (0.4%) — no anomaly. The long-standing absence-only backlog (356 unmatched rows) remains untouched per the standing deferral.
+
+## Dec 11, 2026, 5:10 PM ET
+
+No new injuries, status changes, or removals at the six tracked positions this run — the snapshot's `fetched-at` stamp is unchanged at 2026-12-11T05:56:15Z (same content already fully reconciled by the 11:10 AM ET sweep), now ~11h old at run start, still within the usable band. WebSearch for Friday afternoon practice-report and breaking injury news (several queries: Week 15 Friday injury report, carts/IR moves, injury settlements) returned nothing reliably dated to this window — results were consistently older-season Week 15 coverage or undated. One lead (a "Trent Brown torn patellar tendon, out for season" item referencing a game against the Commanders) was checked and discarded: that Texans–Commanders game is Sunday Dec. 14 and hasn't been played yet, so the article fails the internal-date-consistency check and is very likely a recycled piece from a prior season; Brown's row stands as the already-sourced dislocated-finger/doubtful status from this morning's sweep.
+
+**Status updates (caught re-reading the unchanged snapshot's Thursday-dated entries against rows still worded for Wednesday):**
+- Maxx Crosby, DE, Raiders — upgraded to limited participant in Thursday's practice (back) after missing Wednesday's session.
+- Mason Graham, DT, Browns — upgraded to limited participant in Thursday's practice (shoulder) after missing Wednesday's session.
+- D'Andre Swift, RB, Bears — remained a limited participant in Thursday's practice (knee); wording corrected from "Wednesday."
+- Josh Jacobs, RB, Packers — remained a limited participant in Thursday's practice (finger/ankle); wording corrected from "Wednesday."
+- Emanuel Wilson, RB, Seahawks — upgraded to limited participant in Thursday's practice (shoulder) after sitting out Wednesday.
+
+11 NEW badges aged off (>24h since data-added, added at the Dec 10 11:10 AM ET sweep): Quinyon Mitchell (Eagles), Trey Hendrickson (Ravens), Maxx Crosby (Raiders), Jamien Sherwood (Jets), Ernest Jones IV (Seahawks), Frankie Luvu (Commanders), Mason Graham (Browns), Byron Young (Eagles), D'Andre Swift (Bears), Josh Jacobs (Packers), Emanuel Wilson (Seahawks). "Recently added (24h)" tile now reflects the 8 remaining NEW rows from the 11:10 AM ET sweep. Circuit breaker: not applicable (0 removals).
