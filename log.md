@@ -10678,3 +10678,22 @@ No new injuries, status changes, or removals at the six tracked positions this r
 - Emanuel Wilson, RB, Seahawks — upgraded to limited participant in Thursday's practice (shoulder) after sitting out Wednesday.
 
 11 NEW badges aged off (>24h since data-added, added at the Dec 10 11:10 AM ET sweep): Quinyon Mitchell (Eagles), Trey Hendrickson (Ravens), Maxx Crosby (Raiders), Jamien Sherwood (Jets), Ernest Jones IV (Seahawks), Frankie Luvu (Commanders), Mason Graham (Browns), Byron Young (Eagles), D'Andre Swift (Bears), Josh Jacobs (Packers), Emanuel Wilson (Seahawks). "Recently added (24h)" tile now reflects the 8 remaining NEW rows from the 11:10 AM ET sweep. Circuit breaker: not applicable (0 removals).
+
+## Dec 11, 2026, 9:10 PM ET
+
+**New injuries (final Friday reports ahead of Sunday's Week 14 games):**
+- LaCale London, DE, Falcons — hip, ruled out for Sunday's game.
+- Carl Granderson, DE, Saints — hip, questionable for Sunday's game.
+- Dante Trader Jr., S, Dolphins — groin/quadriceps, questionable for Sunday's game.
+
+**Removals (cleared on Friday's final reports):**
+- JuJu Brents, CB, Dolphins — cleared by medical staff to return from a two-game absence.
+- Quincy Williams, LB, Browns — full session Friday faded his injury designation.
+- Danielle Hunter, DE, Texans — full participant Friday, avoided an injury tag.
+- Micah Parsons, DE, Packers — cleared to play Sunday.
+- Lukas Van Ness, DE, Packers — cleared by medical staff for Sunday night's game.
+- Nnamdi Madubuike, DT, Ravens — full practice Friday, avoided an injury tag.
+- Mason Graham, DT, Browns — full session Friday, avoided an injury tag.
+- Cam Skattebo, RB, Giants — head coach confirmed he'll play; status now confirmed for Sunday.
+
+**Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-11T23:40:00Z (~1.5h old at run start — current). Full reconciliation ran. Kept Kyren Williams (Rams RB) unchanged — still explicitly playing through a toe bone bruise rather than cleared. Declined to add the remaining bare "questionable"/"out" entries. Circuit breaker check: 8 removals against 499 prior rows (1.6%) — no anomaly. The long-standing absence-only backlog (358 unmatched rows) remains untouched per the standing deferral.
