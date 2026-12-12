@@ -10697,3 +10697,37 @@ No new injuries, status changes, or removals at the six tracked positions this r
 - Cam Skattebo, RB, Giants — head coach confirmed he'll play; status now confirmed for Sunday.
 
 **Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-11T23:40:00Z (~1.5h old at run start — current). Full reconciliation ran. Kept Kyren Williams (Rams RB) unchanged — still explicitly playing through a toe bone bruise rather than cleared. Declined to add the remaining bare "questionable"/"out" entries. Circuit breaker check: 8 removals against 499 prior rows (1.6%) — no anomaly. The long-standing absence-only backlog (358 unmatched rows) remains untouched per the standing deferral.
+
+## Dec 12, 2026, 11:10 AM ET
+
+**New injuries (Friday night/Saturday reports ahead of Sunday's Week 14 games):**
+- Tyler Lacy, DT, Lions — shoulder, ruled out for Sunday's game.
+- Joe Bachie, LB, Lions — knee, ruled out for Sunday's game.
+- Charles Omenihu, DE, Commanders — calf, ruled out for Sunday's game.
+- Justin Skule, OT, Buccaneers — calf, ruled out for Sunday's game.
+- Kelee Ringo, CB, Eagles — hamstring, ruled out for Sunday's game.
+- Nehemiah Pritchett, CB, Seahawks — hamstring, ruled out for Sunday's game.
+- Josh Wallace, CB, Rams — hamstring, doubtful for Sunday's game.
+- Mike Hall Jr., DT, Browns — ankle, questionable for Sunday's game.
+- Sean Rhyan, G, Packers — ankle, questionable for Sunday's game.
+- Quenton Nelson, G, Seahawks — knee, questionable for Sunday's game.
+- Malachi Moore, S, Jets — knee, questionable for Sunday's game.
+- Micah Robinson, CB, Titans — illness, questionable for Sunday's game.
+
+**Removals (cleared on final reports/practice participation):**
+- Marcus Epps, S, Eagles — officially cleared to return from a one-game absence.
+- Toriano Pride Jr., CB, Browns — cleared by an independent neurologist, concussion protocol complete.
+- Colton Hood, CB, Giants — cleared the league's concussion protocol.
+- Quinyon Mitchell, CB, Eagles — full session Friday, avoided a designation.
+- Cor'Dale Flott, CB, Titans — full participant Friday, avoided an injury tag.
+- Willie Gay Jr., LB, Dolphins — full participant all week, cleared to play Sunday.
+- Jihaad Campbell, LB, Eagles — full participant Friday, avoided an injury tag.
+- Abdul Carter, LB, Giants — progressed enough to head into the weekend without a designation.
+- Bud Dupree, LB, Chargers — healthy and all set to suit up Sunday.
+- Maxx Crosby, DE, Raiders — full practice Friday, avoided an injury tag.
+- Ernest Jones IV, LB, Seahawks — full practice Friday, avoided an injury tag.
+- Frankie Luvu, LB, Commanders — overcame his illness, set to suit up.
+- Byron Young, DT, Eagles — full session Friday, cleared to play Sunday.
+- Logan Taylor, G, Chargers — exited concussion protocol, set to reclaim starting spot.
+
+**Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-12T14:53:08Z (~1h old at run start — current). Full reconciliation ran. Kept Kyren Williams (Rams RB) unchanged — still explicitly playing through a toe bone bruise. Declined to add remaining bare entries. Circuit breaker check: 14 removals against 494 prior rows (2.8%) — no anomaly. The long-standing absence-only backlog (356 unmatched rows) remains untouched per the standing deferral.
