@@ -10731,3 +10731,7 @@ No new injuries, status changes, or removals at the six tracked positions this r
 - Logan Taylor, G, Chargers — exited concussion protocol, set to reclaim starting spot.
 
 **Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-12T14:53:08Z (~1h old at run start — current). Full reconciliation ran. Kept Kyren Williams (Rams RB) unchanged — still explicitly playing through a toe bone bruise. Declined to add remaining bare entries. Circuit breaker check: 14 removals against 494 prior rows (2.8%) — no anomaly. The long-standing absence-only backlog (356 unmatched rows) remains untouched per the standing deferral.
+
+## Dec 12, 2026, 9:10 PM ET
+
+No new injuries, status changes, or removals at the six tracked positions this run. Snapshot still stamped 2026-12-12T14:53:08Z (~10h old at run start — usable). Full reconciliation ran; same recurring bare "questionable"/"inactive" entries excluded as before, no sufficient clearance language on any active-row match. WebSearch for Saturday evening breaking news returned nothing dated to this window. Aged off the NEW badge on 7 rows past 24h. Circuit breaker: not applicable (0 removals).
