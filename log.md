@@ -10735,3 +10735,13 @@ No new injuries, status changes, or removals at the six tracked positions this r
 ## Dec 12, 2026, 9:10 PM ET
 
 No new injuries, status changes, or removals at the six tracked positions this run. Snapshot still stamped 2026-12-12T14:53:08Z (~10h old at run start — usable). Full reconciliation ran; same recurring bare "questionable"/"inactive" entries excluded as before, no sufficient clearance language on any active-row match. WebSearch for Saturday evening breaking news returned nothing dated to this window. Aged off the NEW badge on 7 rows past 24h. Circuit breaker: not applicable (0 removals).
+
+## Dec 13, 2026, 11:10 AM ET
+
+No new injuries at the six tracked positions this run.
+
+**Removals:**
+- Antonio Johnson, S, Jaguars — his shoulder issue won't impact his availability for Monday's game.
+- Cole Van Lanen, OT, Jaguars — return to all activity Saturday has him in the clear to resume at left tackle.
+
+**Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-13T06:28:14Z (~9.5h old at run start — usable). Full reconciliation ran. Declined to add remaining bare "questionable"/"inactive" entries. Kept Kyren Williams (Rams RB) unchanged — still playing through a toe bone bruise. Circuit breaker check: 2 removals against 492 prior rows (0.4%) — no anomaly. The long-standing absence-only backlog (356 unmatched rows) remains untouched per the standing deferral.
