@@ -10745,3 +10745,13 @@ No new injuries at the six tracked positions this run.
 - Cole Van Lanen, OT, Jaguars — return to all activity Saturday has him in the clear to resume at left tackle.
 
 **Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-13T06:28:14Z (~9.5h old at run start — usable). Full reconciliation ran. Declined to add remaining bare "questionable"/"inactive" entries. Kept Kyren Williams (Rams RB) unchanged — still playing through a toe bone bruise. Circuit breaker check: 2 removals against 492 prior rows (0.4%) — no anomaly. The long-standing absence-only backlog (356 unmatched rows) remains untouched per the standing deferral.
+
+## Dec 13, 2026, 4:06 PM ET
+
+No new injuries confirmed at the six tracked positions this run (several in-game-carted-off leads from WebSearch — Devin Bush/Cam Lewis of the Bears, Colts CB Sauce Gardner — did not survive date verification: Gardner's "Week 14 vs. Jaguars" item was a recycled Dec 2025 article since the 2026 Colts-Jaguars matchup is a Week 18 TBD game, and no dated source confirmed any Bears player carted off today; none added).
+
+**Status changes (1 PM ET slate, confirmed via official team sources):**
+- Quinshon Judkins, RB, Browns — officially ruled out for Week 14 vs. the Falcons; still has not cleared the concussion protocol (previously "must be monitored").
+- Greg Rousseau, LB, Bills — officially ruled out for Week 14's Sunday night game at Green Bay (knee, Week 13 injury); previously listed as a practice non-participant needing to work in by Friday.
+
+**Reconciliation/snapshot health:** Snapshot still stamped 2026-12-13T06:28:14Z — unchanged since the 11:10 AM run (~14.6h old at this run's start, usable but not refreshed in over 14 hours; flagging in case the fetch job has stalled). No new snapshot-driven removals this run since the underlying data didn't change from the last reconciliation. WebSearch could not confirm Seahawks trio (Abraham Lucas, Jarran Reed, Nehemiah Pritchett) status changes for today's late-afternoon Giants game — left unchanged. Aged off the NEW badge on all 12 rows past 24h (added at the Dec 12, 11:10 AM run); Recently-added tile now 0. Circuit breaker: not applicable (0 removals).
