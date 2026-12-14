@@ -10800,3 +10800,7 @@ This run covers both the missed Sunday 9 PM ET sweep and the Monday noon ET swee
 - Dante Trader Jr., S, Dolphins — overcame his groin injury in time to play.
 
 **Reconciliation/snapshot health:** Snapshot reflects the full Sunday slate plus early Monday reports (fetched 2026-12-14T14:21:48Z, current at run start). Full reconciliation ran. Excluded several bare "inactive" entries and coach's-decision/personal-matter non-injury designations (Taylor Rapp — personal; MarShawn Lloyd, Kahlil Benson, Bud Dupree, Jaleel McLaughlin, Robert Henry Jr. — all coach's decision). Kept Saquon Barkley, Kyren Williams, Josh Jacobs, and Emanuel Wilson (all RBs) unchanged — their latest recaps carry no explicit clearance language either way. Circuit breaker check: 13 removals against 490 prior rows (2.7%) — no anomaly. The long-standing absence-only backlog remains untouched per the standing deferral.
+
+## Dec 14, 2026, 11:15 AM ET
+
+A second scheduled trigger fired for essentially the same noon ET window just minutes after the catch-up sweep above completed (likely an artifact of the earlier session interruption). Re-checked the snapshot (still 2026-12-14T14:21:48Z, unchanged) and reconciliation list — identical to what the catch-up sweep already processed, with no new candidates and no additional sufficient clearance language. No changes applied. Circuit breaker: not applicable (0 removals).
