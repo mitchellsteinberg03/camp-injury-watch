@@ -10755,3 +10755,48 @@ No new injuries confirmed at the six tracked positions this run (several in-game
 - Greg Rousseau, LB, Bills — officially ruled out for Week 14's Sunday night game at Green Bay (knee, Week 13 injury); previously listed as a practice non-participant needing to work in by Friday.
 
 **Reconciliation/snapshot health:** Snapshot still stamped 2026-12-13T06:28:14Z — unchanged since the 11:10 AM run (~14.6h old at this run's start, usable but not refreshed in over 14 hours; flagging in case the fetch job has stalled). No new snapshot-driven removals this run since the underlying data didn't change from the last reconciliation. WebSearch could not confirm Seahawks trio (Abraham Lucas, Jarran Reed, Nehemiah Pritchett) status changes for today's late-afternoon Giants game — left unchanged. Aged off the NEW badge on all 12 rows past 24h (added at the Dec 12, 11:10 AM run); Recently-added tile now 0. Circuit breaker: not applicable (0 removals).
+
+## Dec 14, 2026, 11:10 AM ET
+
+This run covers both the missed Sunday 9 PM ET sweep and the Monday noon ET sweep in one pass (a session interruption delayed the Sunday evening run); the snapshot used reflects the full Sunday 1 PM/4:05/8:20 ET slate's in-game injuries and postgame reports.
+
+**New injuries:**
+- Devin Bush, LB, Bears — knee, carted off in Sunday's win over the Dolphins; left on crutches with a wrapped/braced knee, outlook uncertain. Severity: mid.
+- Sauce Gardner, CB, Colts — neck, ruled out for the remainder of Sunday's game.
+- Michael Carter II, CB, Eagles — ribs, ruled out for the remainder of Sunday's game.
+- Jalyx Hunt, LB, Eagles — hand, ruled out for the remainder of Sunday's game.
+- Devin Lloyd, LB, Panthers — groin, ruled out for the remainder of Sunday's game.
+- Cam Lewis, CB, Bears — ankle, ruled out for the remainder of Sunday's game.
+- Karl Brooks, DT, Packers — knee, ruled out for the remainder of Sunday's game.
+- Brandon Cisse, CB, Packers — ankle, ruled out for the rest of Sunday's game.
+- Dee Alford, CB, Bills — arm, ruled out for the rest of Sunday's game.
+- Chukwuebuka Godrick, OT, Dolphins — elbow, ruled out for the remainder of Sunday's game.
+- Ty Okada, S, Seahawks — knee, ruled out for the remainder of Sunday's game.
+- Chuma Edoga, OT, Ravens — knee, sustained during Sunday's game.
+- Keyon Martin, CB, Ravens — being evaluated for a concussion during Sunday's game.
+- Sione Vaki, RB, Lions — ribs; cleared concussion protocol, further tests on the rib injury scheduled Monday.
+- Blake Miller, OT, Lions — knee, injured in the first quarter of Sunday's game; further tests scheduled Monday.
+- Austin Booker, DE, Bears — oblique, questionable to return to Sunday's game.
+- Jonathon Cooper, LB, Broncos — ankle, questionable to return to Sunday's game.
+- Blake Fisher, OT, Texans — hamstring, questionable to return to Sunday's game.
+- Spencer Burford, G, Raiders — head, questionable to return to Sunday's game.
+- Tony Adams, S, Titans — hand, questionable to return to Sunday's game.
+- Dorian Mausi, LB, Titans — illness, inactive for Sunday's game.
+- Sam Cosmi, G, Commanders — ankle, seen in a walking boot after Sunday's overtime win; had returned to the game before being ruled out for the rest.
+
+**Removals (confirmed activations/returns/clearances):**
+- Isiah Pacheco, RB, Lions — made his season debut off IR, played a significant role in Sunday's game.
+- Tank Bigsby, RB, Eagles — made his return to action Sunday after an eight-game IR stint.
+- Tyrone Tracy Jr., RB, Giants — returned Sunday from a five-game IR absence.
+- Samson Ebukam, DE, Falcons — activated from injured reserve, played Sunday.
+- Eyioma Uwazurike, DE, Broncos — activated off injured reserve, played Sunday.
+- Jonathan Ford, DT, Packers — set to make his return from a seven-game absence.
+- Derrick Moore, DE, Lions — recovered enough to suit up and reclaim his starting role.
+- Myles Garrett, DE, Rams — availability confirmed for Sunday's game.
+- Jamien Sherwood, LB, Jets — overcame his injury in time to play.
+- Sean Rhyan, G, Packers — good to go for Week 14.
+- Quenton Nelson, G, Seahawks — made his second consecutive start.
+- Jaylinn Hawkins, S, Ravens — cleared of concussion symptoms, returned to Sunday's game.
+- Dante Trader Jr., S, Dolphins — overcame his groin injury in time to play.
+
+**Reconciliation/snapshot health:** Snapshot reflects the full Sunday slate plus early Monday reports (fetched 2026-12-14T14:21:48Z, current at run start). Full reconciliation ran. Excluded several bare "inactive" entries and coach's-decision/personal-matter non-injury designations (Taylor Rapp — personal; MarShawn Lloyd, Kahlil Benson, Bud Dupree, Jaleel McLaughlin, Robert Henry Jr. — all coach's decision). Kept Saquon Barkley, Kyren Williams, Josh Jacobs, and Emanuel Wilson (all RBs) unchanged — their latest recaps carry no explicit clearance language either way. Circuit breaker check: 13 removals against 490 prior rows (2.7%) — no anomaly. The long-standing absence-only backlog remains untouched per the standing deferral.
