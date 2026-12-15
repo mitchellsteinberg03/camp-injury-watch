@@ -10808,3 +10808,23 @@ A second scheduled trigger fired for essentially the same noon ET window just mi
 ## Dec 14, 2026, 9:10 PM ET
 
 No new injuries, status changes, or removals at the six tracked positions this run. Snapshot still stamped 2026-12-14T14:21:48Z (~10.75h old at run start — usable). Full reconciliation ran; same recurring bare "inactive"/"questionable" entries excluded, no sufficient clearance language on any active-row match. WebSearch for tonight's Jaguars–Steelers Monday Night Football game returned nothing dated to this window — kickoff (8:15 PM ET) had just started at run time, too early for postgame reports. No NEW badges due to age off yet. Circuit breaker: not applicable (0 removals).
+
+## Dec 15, 2026, 11:10 AM ET
+
+**New injuries (Monday Night Football and early Week 15 reports):**
+- Warren McClendon Jr., OT, Rams — ruptured his triceps in Sunday's loss to the 49ers; out for the remainder of the 2026 season.
+- Denzel Perryman, LB, Chargers — placed on injured reserve Dec 15, out for the remainder of the 2026 season.
+- Sean Murphy-Bunting, CB, Steelers — quadriceps, questionable to return to Monday night's game against the Jaguars.
+- Travis Homer, RB, Steelers — ankle, ruled out for the remainder of Monday night's game.
+- Dre Greenlaw, LB, 49ers — neck, limited participant Monday.
+- Jevon Holland, S, Giants — AC joint, working through the injury per his own comments.
+- Alex Anzalone, LB, Buccaneers — undisclosed, head coach said Monday he is sore.
+- Devin Cochran, OT, Lions — undisclosed, may not be ready for Week 15.
+
+**Removals:**
+- Caleb Ransaw, S, Jaguars — cleared all five steps of concussion protocol, removed from the injury report.
+- Jalen McLeod, LB, Jaguars — cleared all five steps of concussion protocol, removed from the injury report.
+- Bhayshul Tuten, RB, Jaguars — returned from a two-game absence and immediately took on a robust role.
+- Rico Dowdle, RB, Steelers — cleared concussion protocol after exiting the Week 13 game early.
+
+**Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-15T12:45:52Z (~3h old at run start — current). Full reconciliation ran. Excluded Chuck Clark (Lions S) — a one-game NFL suspension for unsportsmanlike conduct, non-injury. Declined to add remaining bare "questionable" entries. Kept Saquon Barkley, Kyren Williams, Josh Jacobs, and Emanuel Wilson unchanged — no injury language in their latest recaps either way. Circuit breaker check: 4 removals against 499 prior rows (0.8%) — no anomaly.
