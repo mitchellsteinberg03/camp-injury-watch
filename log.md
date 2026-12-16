@@ -10828,3 +10828,7 @@ No new injuries, status changes, or removals at the six tracked positions this r
 - Rico Dowdle, RB, Steelers — cleared concussion protocol after exiting the Week 13 game early.
 
 **Reconciliation/snapshot health:** Snapshot refreshed to 2026-12-15T12:45:52Z (~3h old at run start — current). Full reconciliation ran. Excluded Chuck Clark (Lions S) — a one-game NFL suspension for unsportsmanlike conduct, non-injury. Declined to add remaining bare "questionable" entries. Kept Saquon Barkley, Kyren Williams, Josh Jacobs, and Emanuel Wilson unchanged — no injury language in their latest recaps either way. Circuit breaker check: 4 removals against 499 prior rows (0.8%) — no anomaly.
+
+## Dec 15, 2026, 8:15 PM ET
+
+No new injuries, status changes, or removals this sweep. Snapshot unchanged since the noon sweep (fetched 2026-12-15T12:45:52Z, ~7.5h old, usable). All active_now candidates reviewed and kept unchanged (hedge/forward-looking language only — "all set to suit up," "appears," "expected to," stat recaps with no injury language, or blank comments). New snapshot candidates (Taylor Rapp, Travis Burke, Garret Wallow, Siran Neal, Luke Gifford) excluded as bare "Questionable" status words with no injury description; Chuck Clark excluded as a non-injury suspension. WebSearch found no breaking injury news for Tuesday evening. Circuit breaker: 0 removals, no anomaly.
