@@ -10846,3 +10846,48 @@ No new injuries, status changes, or removals this sweep. Snapshot unchanged sinc
 **Removals:** none.
 
 **Reconciliation:** snapshot fetched 2026-12-16T06:59:43Z (~4h old, current). All active_now candidates reviewed and kept unchanged — hedge/forward-looking language only ("all set to suit up," "appears," "expected to," "seems... good chance"), blank comments, or stat recaps with no injury language. Excluded bare "Questionable" status-word-only snapshot entries (Taylor Rapp, Ozzy Trapilo, Scott Matlock, Travis Burke, Garret Wallow, Siran Neal, Luke Gifford, Quenton Nelson) and non-injury Chuck Clark suspension. 30 NEW badges from the Dec 15 11:10 AM batch aged off (>24h). WebSearch found no additional breaking news beyond the snapshot. Circuit breaker: 0 removals, no anomaly.
+
+## Dec 16, 2026, 5:10 PM ET
+
+**New injuries (Wednesday practice report):**
+- Jared Verse, DE, Browns — illness, questionable for Sunday's game vs. the Giants.
+- Tytus Howard, OT, Browns — knee, questionable for Sunday's game vs. the Giants.
+- Maliek Collins, DT, Browns — elbow, questionable for Sunday's game vs. the Giants.
+
+**Status and designation changes:**
+- Sauce Gardner, CB, Colts — placed on injured reserve Dec 16 with the neck injury that ruled him out of the Dec 14 game; out for the remainder of the 2026 season. Severity raised low → high.
+- Omar Speights, LB, Rams — remains doubtful with the Grade 3 MCL knee sprain, now for the Week 15 game vs. the Cowboys (Dec 20).
+- Jahmyr Gibbs, RB, Lions — ankle; was inactive for the Dec 14 game vs. the Titans. Head coach Dan Campbell says the "early plan" is for him to be back for the Week 15 game vs. the Vikings (Dec 20).
+- Ollie Gordon II, RB, Dolphins — ankle; was inactive for the Dec 14 game vs. the Bears. Viewed as day-to-day ahead of the Week 15 game vs. the Packers (Dec 20).
+- Quinshon Judkins, RB, Browns — remained in concussion protocol as of Dec 15 and was not practicing Dec 16; status for the Week 15 game vs. the Giants (Dec 20) uncertain.
+
+**Removals (27 — cleared/returned to practice per the snapshot, none exceeding the 25% circuit-breaker threshold):**
+- Channing Canada, CB, Patriots — removed: no longer appears on injury reports; stale Oct. hamstring note, snapshot shows him active with no injury mention.
+- Amik Robertson, CB, Commanders — removed: cleared, "all set to suit up."
+- Terrell Burgess, S, Titans — removed: stale single-game designation, no injury language in current snapshot.
+- Kaevon Merriweather, S, Jaguars — removed: stale single-game designation, no injury language in current snapshot.
+- Quincy Riley, CB, Saints — removed: cleared to play, "ready to go again."
+- Jermod McCoy, CB, Raiders — removed: cleared to return to game action.
+- Tavierre Thomas, S, Giants — removed: stale single-game designation, no injury language in current snapshot.
+- Zayne Anderson, S, Dolphins — removed: stale single-game designation, no injury language in current snapshot.
+- Sydney Brown, S, Falcons — removed: cleared, "all set to suit up."
+- Malachi Moore, S, Jets — removed: cleared, "all set to suit up."
+- Micah Robinson, CB, Titans — removed: cleared illness, back in normal role.
+- Jackson Woodard, LB, Dolphins — removed: stale (2+ month-old) single-game designation, no injury language in current snapshot.
+- Landon Jackson, DE, Bills — removed: stale (2+ month-old) single-game designation, no injury language in current snapshot.
+- John Franklin-Myers, DE, Titans — removed: cleared, back as a starter.
+- Derek Barnett, DE, Browns — removed: cleared, back in rotational role.
+- Blake Cashman, LB, Vikings — removed: cleared, playing full workload.
+- Demetrius Knight Jr., LB, Bengals — removed: cleared, back in starting role.
+- Carl Granderson, DE, Saints — removed: cleared, "all set to suit up."
+- Thomas Booker IV, DT, Raiders — removed: stale (5+ week-old) single-game designation, no injury language in current snapshot.
+- Gervon Dexter Sr., DT, Falcons — removed: cleared to play.
+- Mike Hall Jr., DT, Browns — removed: cleared, back in rotational role.
+- Jermaine Eluemunor, OT, Giants — removed: stale (2+ month-old) single-game designation, no injury language in current snapshot.
+- Jaylon Moore, OT, Chiefs — removed: activated/returned from a four-game absence, back as a starter.
+- Jacob Monk, G, Packers — removed: activated off injured reserve, returned to practice.
+- Damien Lewis, G, Panthers — removed: stale (6+ week-old) single-game designation, no injury language in current snapshot.
+- Chandler Zavala, G, Titans — removed: cleared, reclaiming starting job.
+- Joshua Ezeudu, G, Chiefs — removed: cleared to return to action.
+
+**Reconciliation/snapshot health:** Reconciliation ran against the snapshot fetched 2026-12-16T18:58:23Z (~3h old at run start — current). Cross-checked all current-status ("Active") dashboard candidates found in the snapshot; removed those with explicit clearance/return/activation language or long-stale single-game designations with no current injury mention. Kept Saquon Barkley, Kyren Williams, D'Andre Swift, Josh Jacobs, and Emanuel Wilson (RBs) and Francis Mauigoa (OT, Giants) unchanged — their latest recaps carry only hedge/forward-looking language ("seems," "figures to," no explicit confirmation) or no injury language either way, consistent with prior sweeps' treatment of this same group. The long-standing absence-only backlog (players simply missing from this week's abbreviated per-team snapshot, not flagged as active/cleared) remains untouched per the standing deferral — attempting to clear it would far exceed the 25% circuit-breaker threshold. Circuit breaker check: 27 removals against 509 prior rows (5.3%) — no anomaly. WebSearch for the Sauce Gardner IR move and a Bucky Irving (RB, Buccaneers) ankle/personal-matter snapshot entry returned no current-dated corroboration; Gardner's IR move was applied on the strength of consistency with this tracker's own Dec 14 log entry, while the Irving entry was excluded this run as likely a non-injury personal matter (its snapshot comment closely echoes a recycled 2025 quote pattern) rather than confirmed injury news.
