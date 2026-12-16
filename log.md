@@ -10832,3 +10832,17 @@ No new injuries, status changes, or removals at the six tracked positions this r
 ## Dec 15, 2026, 8:15 PM ET
 
 No new injuries, status changes, or removals this sweep. Snapshot unchanged since the noon sweep (fetched 2026-12-15T12:45:52Z, ~7.5h old, usable). All active_now candidates reviewed and kept unchanged (hedge/forward-looking language only — "all set to suit up," "appears," "expected to," stat recaps with no injury language, or blank comments). New snapshot candidates (Taylor Rapp, Travis Burke, Garret Wallow, Siran Neal, Luke Gifford) excluded as bare "Questionable" status words with no injury description; Chuck Clark excluded as a non-injury suspension. WebSearch found no breaking injury news for Tuesday evening. Circuit breaker: 0 removals, no anomaly.
+
+## Dec 16, 2026, 11:15 AM ET
+
+**New injuries:**
+- Jonathan Greenard, LB, Eagles — ankle, placed on IR Dec 16; season-ending surgery scheduled. High.
+- Clark Phillips III, CB, Bears — knee, DNP Tuesday walkthrough; day-to-day for Saturday vs. Bills.
+- Jalen McLeod, LB, Jaguars — back in concussion protocol after Monday night's win over the Steelers.
+- Jihaad Campbell, LB, Eagles — knee, limited participant in Tuesday's walkthrough.
+- DeMarcus Lawrence, LB, Seahawks — shoulder, non-participant on Monday's practice report; playing through it.
+- Jalen Carter, DT, Eagles — neck, limited practice participant Tuesday; was cleared to return to Sunday's game.
+
+**Removals:** none.
+
+**Reconciliation:** snapshot fetched 2026-12-16T06:59:43Z (~4h old, current). All active_now candidates reviewed and kept unchanged — hedge/forward-looking language only ("all set to suit up," "appears," "expected to," "seems... good chance"), blank comments, or stat recaps with no injury language. Excluded bare "Questionable" status-word-only snapshot entries (Taylor Rapp, Ozzy Trapilo, Scott Matlock, Travis Burke, Garret Wallow, Siran Neal, Luke Gifford, Quenton Nelson) and non-injury Chuck Clark suspension. 30 NEW badges from the Dec 15 11:10 AM batch aged off (>24h). WebSearch found no additional breaking news beyond the snapshot. Circuit breaker: 0 removals, no anomaly.
