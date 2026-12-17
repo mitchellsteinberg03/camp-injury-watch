@@ -10922,9 +10922,9 @@ No new injuries or removals this sweep. Snapshot fetched 2026-12-16T18:58:23Z (~
 
 **Reconciliation:** snapshot fetched 2026-12-17T08:32:00Z (~2.5h old, current). Remaining active_now candidates (Upton Stout, Isaiah Rodgers, Michael Carter II, Otito Ogbonnia, JJ Pegues, Jarran Reed, Abraham Lucas, Austin Jackson, Olaivavega Ioane, Saquon Barkley, D'Andre Swift, Emanuel Wilson) kept unchanged — hedge/forward-looking language only ("appears," "should," "means he'll be back," "set to suit up") or stat recaps. New snapshot candidates excluded as bare "Questionable" status words with no injury description (C.J. Henderson, Gervon Dexter Sr., Brandon Dorlus, Damien Lewis, Derrick Brown, Ozzy Trapilo, B.J. Hill, Devon Key, Taylor Rapp, Naquan Jones, Logan Hall, Antonio Johnson, Dennis Gardeck, Travis Burke, Chop Robinson, Zayne Anderson, Quincy Riley, Kelvin Banks Jr., Isaiah Stalbird, Harrison Phillips, Cole Holcomb, Anthony Nelson, Lucas Patrick, Jordan Magee, K'Lavon Chaisson); Chuck Clark excluded (suspension upheld, non-injury). Circuit breaker: 2 removals / 485 prior rows = 0.4%, no anomaly.
 
-## Dec 17, 2026, 5:15 PM ET
+## Dec 17, 2026, 5:25 PM ET
 
-No genuinely new injuries at the tracked positions since the 11:15 AM ET sweep — the day's Wednesday Week 15 practice-report additions were already captured then. This run re-pulled a fresher snapshot (fetched 2026-12-17T16:39:26Z, under an hour old) and reconciled official Wednesday practice-participation/status language against it.
+Note: Dec 17, 2026 is a Thursday (this week's games include a Thursday-night matchup), not a Wednesday — the prior sweep's "Wednesday Week 15 practice report" label described Wednesday Dec 16's practice, reported Wednesday evening. This run first reconciled against a snapshot fetched 2026-12-17T16:39:26Z (Wednesday-practice language, under an hour old at the time), then a second, fresher snapshot landed mid-run (fetched 2026-12-17T22:11:54Z) carrying the actual Thursday Dec 17 practice-participation reports; both passes are folded into this single entry below.
 
 **Status and designation changes (Wednesday's official practice report, finalized language):**
 - Coby Bryant, S, Bears — designated to return from injured reserve Dec 17, opening a 21-day practice window. Severity downgraded high → mid.
@@ -10959,6 +10959,50 @@ No genuinely new injuries at the tracked positions since the 11:15 AM ET sweep �
 - Olaivavega Ioane, G, Ravens — removed: full participant at Wednesday's practice.
 - D'Andre Swift, RB, Bears — removed: full participant at Tuesday's practice walkthrough.
 
-**Reconciliation:** ran against snapshot fetched 2026-12-17T16:39:26Z (under 1h old at run start — current). 136 of 489 tracked players matched a current snapshot entry; the 10 removals above came from explicit full-participant/no-designation language. Saquon Barkley and Emanuel Wilson (RBs) kept unchanged — their latest snapshot entries are pure stat recaps with no injury language either way, consistent with prior sweeps' treatment of this pair. The long-standing absence-only backlog (players simply missing from this week's abbreviated per-team snapshot) remains untouched per the standing deferral. WebSearch for breaking news in the window (practice reports, carted-off players) surfaced nothing dated to this window beyond what the snapshot already reflects. Circuit breaker: 10 removals / 499 prior rows = 2.0%, no anomaly.
+**Reconciliation (pass 1, Wednesday-practice snapshot):** ran against snapshot fetched 2026-12-17T16:39:26Z (under 1h old at run start — current at the time). 136 of 489 tracked players matched a current snapshot entry; the 10 removals above came from explicit full-participant/no-designation language. Saquon Barkley and Emanuel Wilson (RBs) kept unchanged — their latest snapshot entries are pure stat recaps with no injury language either way, consistent with prior sweeps' treatment of this pair. The long-standing absence-only backlog (players simply missing from this week's abbreviated per-team snapshot) remains untouched per the standing deferral.
 
-6 NEW badges aged off (24h+ since being added): Clark Phillips III, Jalen McLeod, Jihaad Campbell, Jonathan Greenard, DeMarcus Lawrence, Jalen Carter. "Recently added (24h)" tile now reflects the 19 remaining NEW rows.
+**Thursday Dec 17 practice report (pass 2, fresh snapshot fetched 2026-12-17T22:11:54Z — current):**
+
+New injuries:
+- C.J. Henderson, CB, Falcons — knee, limited participant in Thursday's practice.
+- Kendal Daniels, LB, Falcons — Achilles, limited participant in Thursday's practice.
+- Mike Green, LB, Ravens — foot, did not practice Thursday.
+- Derrick Brown, DT, Panthers — calf, remained a limited participant in Thursday's practice.
+- Nnamdi Madubuike, DT, Ravens — hamstring, downgraded to a non-participant at Thursday's practice.
+- Ozzy Trapilo, OT, Bears — foot, ruled out for Saturday night's game (Dec 19) against the Bills.
+- Damien Lewis, G, Panthers — ankle, remained a non-participant at Thursday's practice, second straight missed day.
+- Samaje Perine, RB, Bengals — hip, limited participant at Thursday's practice.
+- Isiah Pacheco, RB, Lions — ankle, limited participant at Thursday's practice.
+- Rhamondre Stevenson, RB, Patriots — knee, limited participant in Thursday's practice.
+- Zach Charbonnet, RB, Seahawks — knee ("not-major"), questionable for Saturday's game (Dec 19) at Philadelphia, expected to play.
+
+Status and designation changes (Thursday practice-participation updates layered onto the pass-1 entries above, plus other current rows):
+- Coby Bryant, S, Bears — now listed questionable for Saturday's game (Dec 19) against the Bills, on top of Wednesday's designation-to-return news.
+- Derwin James Jr., S, Chargers — reinstated from injured reserve; remains questionable for Thursday night's game against the 49ers.
+- Clark Phillips III, CB, Bears / Cam Lewis, CB, Bears — both ruled out for Saturday's game (Dec 19) against the Bills.
+- Riq Woolen, CB, Eagles / Kelee Ringo, CB, Eagles — both ruled out for Saturday's game (Dec 19) against the Seahawks (date/opponent correction — Eagles play Saturday, not Sunday, this week).
+- Greg Rousseau, LB, Bills — now questionable for Saturday's game against the Bears.
+- Ikem Ekwonu, OT, Panthers — remained a limited practice participant Thursday.
+- Jevon Holland, S, Giants — remained limited in practice Thursday (shoulder, not AC joint).
+- TreVeyon Henderson, RB, Patriots — listed as a limited participant in Thursday's practice, a positive step after an extended absence.
+- Jahmyr Gibbs, RB, Lions — practiced on a limited basis Thursday.
+- Sione Vaki, RB, Lions — did not participate in Thursday's practice (concussion protocol).
+- Brian Robinson Jr., RB, Falcons — remained a limited participant in Thursday's practice.
+- Bhayshul Tuten, RB, Jaguars / Amik Robertson, CB, Commanders / Bucky Irving, RB, Buccaneers / Ollie Gordon II, RB, Dolphins — practice-participation updates refreshed with Thursday's report (Robertson upgraded to limited; Irving a second straight DNP).
+- Josh Jacobs, RB, Packers — now out of Thursday's practice with an illness, on top of the existing finger/ankle issue.
+- Quinshon Judkins, RB, Browns — still not participating in practice, concussion protocol ongoing.
+- Jeremiyah Love, RB, Cardinals — practiced in a limited fashion for a second straight day.
+
+Removals (8 — cleared/full practice per Thursday's report):
+- Jeremiah Trotter Jr., LB, Eagles — removed: no injury designation for Saturday's game.
+- Jihaad Campbell, LB, Eagles — removed: no injury designation for Saturday's game.
+- Jalen Carter, DT, Eagles — removed: no injury designation for Saturday's game.
+- Tony Pollard, RB, Titans — removed: full participant in Thursday's practice.
+- Rachaad White, RB, Commanders — removed: full participant in Thursday's practice.
+- Brandin Echols, CB, Steelers — removed: full participant in Thursday's practice (long-stale "targeting a return around Nov 1" entry).
+- Jaylin Simpson, S, Dolphins — removed: not on the injury report; stale Nov 21 entry.
+- Seth McGowan, RB, Colts — removed: logged a full practice Thursday.
+
+Circuit breaker (combined both passes): 18 removals / 499 prior rows = 3.6%, no anomaly.
+
+6 NEW badges were due to age off (24h+ since being added): Clark Phillips III, Jalen McLeod, Jihaad Campbell, Jonathan Greenard, DeMarcus Lawrence, Jalen Carter — but Jihaad Campbell and Jalen Carter were removed outright this run per the clearance news above, so only the other 4 badges were actually aged off. "Recently added (24h)" tile now reflects 28 NEW rows.
