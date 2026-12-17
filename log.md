@@ -10895,3 +10895,29 @@ No new injuries, status changes, or removals this sweep. Snapshot unchanged sinc
 ## Dec 16, 2026, 8:10 PM ET
 
 No new injuries or removals this sweep. Snapshot fetched 2026-12-16T18:58:23Z (~1h old, current). Remaining active_now candidates (Francis Mauigoa, Saquon Barkley, Kyren Williams, D'Andre Swift, Josh Jacobs, Emanuel Wilson) kept unchanged — hedge/forward-looking language only or stat recaps with no injury clearance language. New snapshot candidates excluded: bare "Questionable" status words with no injury description (Ozzy Trapilo, Taylor Rapp, Scott Matlock, Travis Burke, Garret Wallow, Siran Neal, Luke Gifford, Quenton Nelson); Chuck Clark (suspension, non-injury); Bucky Irving (Wednesday absence attributed to "personal reasons" per team statement, with only an unconfirmed "reportedly dealing with" ankle mention — excluded as a personal matter, not a confirmed injury fact). WebSearch found no additional breaking news. Circuit breaker: 0 removals, no anomaly.
+
+## Dec 17, 2026, 11:15 AM ET
+
+**New injuries (Wednesday Week 15 practice report):**
+- Melvin Smith Jr., CB, Chiefs — hand, placed on IR Dec 17. Mid.
+- Reed Blankenship, S, Texans — shoulder, limited participant Wednesday.
+- Trent McDuffie, CB, Rams — ankle, estimated non-participant Wednesday.
+- Dante Trader Jr., S, Dolphins — groin/quadriceps, did not participate Wednesday.
+- Amik Robertson, CB, Commanders — ankle, did not participate Wednesday.
+- Lukas Van Ness, DE, Packers — biceps/toe, non-participant at Wednesday's walkthrough.
+- Micah Parsons, DE, Packers — knee, limited participant at Wednesday's walkthrough.
+- Myles Garrett, DE, Rams — knee, nonparticipant on Wednesday's injury report.
+- Josh Uche, LB, Dolphins — hand, limited participant Wednesday.
+- Kaden Elliss, LB, Saints — hamstring, limited participant Wednesday.
+- John Franklin-Myers, DE, Titans — back/foot, did not practice Wednesday.
+- Quenton Nelson, G, Seahawks — knee, did not participate Wednesday.
+- Bhayshul Tuten, RB, Jaguars — ankle/foot, limited participant on Wednesday's injury report.
+- Tony Pollard, RB, Titans — ankle, did not practice Wednesday.
+- Rachaad White, RB, Commanders — illness, did not practice Wednesday.
+- Bucky Irving, RB, Buccaneers — ankle/personal, non-participant on Wednesday's injury report.
+
+**Removals:**
+- Dorian Mausi, LB, Titans — cleared to full practice, "in the clear" to play Sunday.
+- Javonte Williams, RB, Cowboys — confirmed not on the Wednesday injury report.
+
+**Reconciliation:** snapshot fetched 2026-12-17T08:32:00Z (~2.5h old, current). Remaining active_now candidates (Upton Stout, Isaiah Rodgers, Michael Carter II, Otito Ogbonnia, JJ Pegues, Jarran Reed, Abraham Lucas, Austin Jackson, Olaivavega Ioane, Saquon Barkley, D'Andre Swift, Emanuel Wilson) kept unchanged — hedge/forward-looking language only ("appears," "should," "means he'll be back," "set to suit up") or stat recaps. New snapshot candidates excluded as bare "Questionable" status words with no injury description (C.J. Henderson, Gervon Dexter Sr., Brandon Dorlus, Damien Lewis, Derrick Brown, Ozzy Trapilo, B.J. Hill, Devon Key, Taylor Rapp, Naquan Jones, Logan Hall, Antonio Johnson, Dennis Gardeck, Travis Burke, Chop Robinson, Zayne Anderson, Quincy Riley, Kelvin Banks Jr., Isaiah Stalbird, Harrison Phillips, Cole Holcomb, Anthony Nelson, Lucas Patrick, Jordan Magee, K'Lavon Chaisson); Chuck Clark excluded (suspension upheld, non-injury). Circuit breaker: 2 removals / 485 prior rows = 0.4%, no anomaly.
