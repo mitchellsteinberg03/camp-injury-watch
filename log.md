@@ -11006,3 +11006,7 @@ Removals (8 — cleared/full practice per Thursday's report):
 Circuit breaker (combined both passes): 18 removals / 499 prior rows = 3.6%, no anomaly.
 
 6 NEW badges were due to age off (24h+ since being added): Clark Phillips III, Jalen McLeod, Jihaad Campbell, Jonathan Greenard, DeMarcus Lawrence, Jalen Carter — but Jihaad Campbell and Jalen Carter were removed outright this run per the clearance news above, so only the other 4 badges were actually aged off. "Recently added (24h)" tile now reflects 28 NEW rows.
+
+## Dec 17, 2026, 8:10 PM ET
+
+No new injuries or removals this sweep. Snapshot fetched 2026-12-17T22:11:54Z (~2h old, current). Remaining active_now candidates (Tony Adams, Isaiah McGuire, Jared Verse, Josh Uche, John Franklin-Myers, Emanuel Wilson) kept unchanged — hedge language only ("good chance," "on track," forward-looking) or blank/stat-recap comments. All 34 new snapshot candidates excluded as bare "Questionable" status words with no injury description, except Chuck Clark (suspension, non-injury, excluded). WebSearch for tonight's Thursday Night Football found no confirmed in-game injuries yet. Circuit breaker: 0 removals, no anomaly.
