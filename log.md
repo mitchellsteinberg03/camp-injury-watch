@@ -11010,3 +11010,25 @@ Circuit breaker (combined both passes): 18 removals / 499 prior rows = 3.6%, no 
 ## Dec 17, 2026, 8:10 PM ET
 
 No new injuries or removals this sweep. Snapshot fetched 2026-12-17T22:11:54Z (~2h old, current). Remaining active_now candidates (Tony Adams, Isaiah McGuire, Jared Verse, Josh Uche, John Franklin-Myers, Emanuel Wilson) kept unchanged — hedge language only ("good chance," "on track," forward-looking) or blank/stat-recap comments. All 34 new snapshot candidates excluded as bare "Questionable" status words with no injury description, except Chuck Clark (suspension, non-injury, excluded). WebSearch for tonight's Thursday Night Football found no confirmed in-game injuries yet. Circuit breaker: 0 removals, no anomaly.
+
+## Dec 18, 2026, 11:15 AM ET
+
+**New injuries:**
+- Blake Freeland, OT, Jets — back, placed on IR Dec 16. Mid.
+- Donte Jackson, CB, Chargers — hamstring, questionable to return to Thursday's game (Dec 18) vs. the 49ers.
+- RJ Mickens, S, Chargers — fibula, questionable to return to Thursday's game vs. the 49ers.
+- Wydett Williams Jr., S, Cardinals — knee, limited participant at Thursday's practice.
+- Mike Hall Jr., DT, Browns — concussion, did not participate Thursday.
+- Henry To'oTo'o, LB, Texans — hand, limited in Thursday's practice.
+- Christian Barmore, DT, Texans — knee, limited participant Thursday.
+- Jeffrey Bassa, LB, Chiefs — ankle, limited in Thursday's practice.
+- Kelvin Banks Jr., OT, Saints — toe, limited participant Thursday.
+- Alvin Kamara, RB, Saints — illness, did not practice Thursday.
+- Jarran Reed, DT, Seahawks — toe, officially questionable for Saturday at Philadelphia.
+- Tykee Smith, S, Buccaneers — ankle, limited participation Thursday.
+
+**Removals:**
+- Derwin James Jr., S, Chargers — confirmed to return from his 10-game absence in Week 15.
+- Dominick Puni, G, 49ers — officially good to go for Thursday Night Football.
+
+**Reconciliation:** snapshot fetched 2026-12-18T08:24:09Z (~2.7h old, current). Remaining active_now candidates (Tony Adams, Reed Blankenship, Isaiah McGuire, Dre Greenlaw, Jared Verse, Josh Uche, John Franklin-Myers, Quenton Nelson, Kyren Williams, Emanuel Wilson) kept unchanged — hedge/forward-looking language only, still-managing-the-injury language, or blank/stat-recap comments. New snapshot candidates excluded: bare "Questionable"/"Out" status words with no injury description (Josh Woods, Cameron Thomas, DeMarcco Hellams, Zach Harrison, Sydney Brown, Gervon Dexter Sr., Brandon Dorlus, B.J. Hill, Taylor Rapp, Naquan Jones, Logan Hall, Antonio Johnson, Dennis Gardeck, Connor Heyward, Isas Waxter, Kyu Blu Kelly, Alex Harkey, Matt Pryor, Darius Muasau, Morgan Moses, Reggie Gilliam, Will Campbell, Cory Durden, Quincy Riley, Isaiah Stalbird, Jermaine Eluemunor, Harrison Phillips, Mac McWilliams, Khalid Kareem, Enrique Cruz Jr., Lucas Patrick, Jordan Magee, K'Lavon Chaisson); Chuck Clark excluded (suspension, non-injury). Circuit breaker: 2 removals / 492 prior rows = 0.4%, no anomaly.
