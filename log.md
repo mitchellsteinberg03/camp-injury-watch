@@ -11032,3 +11032,25 @@ No new injuries or removals this sweep. Snapshot fetched 2026-12-17T22:11:54Z (~
 - Dominick Puni, G, 49ers — officially good to go for Thursday Night Football.
 
 **Reconciliation:** snapshot fetched 2026-12-18T08:24:09Z (~2.7h old, current). Remaining active_now candidates (Tony Adams, Reed Blankenship, Isaiah McGuire, Dre Greenlaw, Jared Verse, Josh Uche, John Franklin-Myers, Quenton Nelson, Kyren Williams, Emanuel Wilson) kept unchanged — hedge/forward-looking language only, still-managing-the-injury language, or blank/stat-recap comments. New snapshot candidates excluded: bare "Questionable"/"Out" status words with no injury description (Josh Woods, Cameron Thomas, DeMarcco Hellams, Zach Harrison, Sydney Brown, Gervon Dexter Sr., Brandon Dorlus, B.J. Hill, Taylor Rapp, Naquan Jones, Logan Hall, Antonio Johnson, Dennis Gardeck, Connor Heyward, Isas Waxter, Kyu Blu Kelly, Alex Harkey, Matt Pryor, Darius Muasau, Morgan Moses, Reggie Gilliam, Will Campbell, Cory Durden, Quincy Riley, Isaiah Stalbird, Jermaine Eluemunor, Harrison Phillips, Mac McWilliams, Khalid Kareem, Enrique Cruz Jr., Lucas Patrick, Jordan Magee, K'Lavon Chaisson); Chuck Clark excluded (suspension, non-injury). Circuit breaker: 2 removals / 492 prior rows = 0.4%, no anomaly.
+
+## Dec 18, 2026, 5:15 PM ET
+
+ANOMALY: full cross-check of all 502 existing rows against the current snapshot found 188 non-high-severity rows (99 "low", 89 "mid") entirely absent from today's league-wide ESPN injuries feed — 37% of all tracked rows, well over the 25% circuit-breaker threshold. Rather than a mass same-day recovery, this looks like a backlog of older day-to-day/monitoring entries that fell off the weekly report over time without being pruned (prior sweeps checked only a narrow "active_now" candidate list, not the full dashboard). Per the circuit breaker, **no rows were deleted this run** — every existing row is kept as-is. Only additions and verified status updates were applied below. Flagging for owner review; a future run may need a one-time manual audit of the long tail of untouched "low"/"mid" rows rather than relying on the automatic per-sweep reconciliation.
+
+**New injuries:**
+- Josh Woods, LB, Falcons — back, listed questionable ahead of this week's game against the Commanders.
+- DeMarcco Hellams, S, Falcons — foot, listed questionable ahead of this week's game against the Commanders.
+
+**Status/designation changes:**
+- Travis Homer, RB, Steelers — placed on injured reserve Dec 16 (ankle, suffered in the Dec 15 loss to the Jaguars); out at least four games. Severity upgraded low → mid.
+- LaCale London, DE, Falcons — hip; now listed questionable for this week's game against the Commanders (previous "ruled out for Sunday's game" entry was stale and tied to an earlier week).
+- Myles Garrett, DE, Rams — knee; officially listed questionable for this week's game against the Cowboys, though expected to play (upgraded from Wednesday's estimated-nonparticipant note); NEW badge aged off.
+- Trey Hendrickson, DE, Ravens — elbow; did not participate in Friday's practice ahead of the game against the Steelers (practice-report refresh).
+- Keyon Martin, CB, Ravens — concussion; did not participate in Friday's practice ahead of the game against the Steelers (prior entry was a stale in-game evaluation note from an earlier Sunday).
+- Nate Wiggins, CB, Ravens — concussion; did not participate in Friday's practice ahead of the game against the Steelers (injury designation updated — prior entry listed an unrelated illness/Thursday-night designation from early November).
+
+**Removals:** none this run (see circuit breaker above).
+
+Also aged off NEW badges (24h+ since added, all from the Dec 17, 11:15 AM sweep): Reed Blankenship, Trent McDuffie, Dante Trader Jr., Amik Robertson, Melvin Smith Jr., Lukas Van Ness, Micah Parsons, Myles Garrett, Josh Uche, Kaden Elliss, John Franklin-Myers, Quenton Nelson, Bhayshul Tuten, Bucky Irving.
+
+Snapshot health: data/espn-injuries.json fetched 2026-12-18T16:19:14Z (~1h old at run time, current) — no entries postdate the prior sweep's 11:15 AM ET stamp, so it contributed no new information on its own this run. WebSearch surfaced the items above; several other promising-looking leads (a purported Ravens Trey Hendrickson elbow-IR move, a generic "Falcons injury report" result reused across seasons) could not be independently corroborated on a second search and were excluded as likely stale/recycled rather than risk a false entry.
