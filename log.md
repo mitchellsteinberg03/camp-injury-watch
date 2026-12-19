@@ -11065,3 +11065,28 @@ Snapshot health: initial pull of data/espn-injuries.json was fetched 2026-12-18T
 **No new injuries this sweep.**
 
 **Reconciliation:** snapshot fetched 2026-12-18T22:06:48Z (~2h old, current). Remaining active_now candidates (Marcus Jones, Tony Adams, Jevon Holland, Reed Blankenship, Trent McDuffie, Amik Robertson, C.J. Henderson, Tykee Smith, Isaiah McGuire, Dre Greenlaw, Jared Verse, Josh Uche, John Franklin-Myers, Kendal Daniels, Maliek Collins, Derrick Brown, Nnamdi Madubuike, Dan Moore Jr., Chuma Edoga, Tytus Howard, Kelvin Banks Jr., Quenton Nelson, Kyren Williams, Emanuel Wilson, Bhayshul Tuten, Alvin Kamara) kept unchanged — hedge/forward-looking language, still-managing-the-injury language, or blank/stat-recap comments with no explicit clearance. 19 new snapshot candidates excluded as bare "Questionable"/"Out" status words with no injury description, except Chuck Clark (suspension, non-injury, excluded). WebSearch found no additional Friday-evening breaking news. Note: the prior (5:15 PM) sweep's full-dashboard cross-check anomaly concerned the long-standing backlog of untouched low/mid rows absent from the weekly snapshot — unrelated to this run's normal active_now processing, which stayed well under the circuit-breaker threshold (3 removals / 504 prior rows = 0.6%).
+
+## Dec 19, 2026, 11:15 AM ET
+
+**New injuries:**
+- Justin Walley, CB, Colts — hip, listed questionable for Sunday's game against Tennessee.
+- Jaydn Ott, RB, Chiefs — illness, did not participate in Friday's practice.
+
+**Removals (Friday's final Week 15 injury report — cleared to play Saturday/Sunday):**
+- Max Melton, CB, Cardinals — set to return to action in Week 15.
+- Trent McDuffie, CB, Rams — cleared by medical staff to play Sunday.
+- Amik Robertson, CB, Commanders — full Friday practice was enough to avoid an injury tag.
+- C.J. Henderson, CB, Falcons — full Friday practice was enough to avoid an injury tag.
+- Tykee Smith, S, Buccaneers — full Friday practice was enough to avoid an injury tag.
+- Cody Simon, LB, Cardinals — set to return to game action in Week 15.
+- Eku Leota, LB, Cardinals — set to be back on the field in Week 15.
+- Lukas Van Ness, DE, Packers — cleared by medical staff for Sunday's contest.
+- Micah Parsons, DE, Packers — given the green light to play Sunday.
+- Kendal Daniels, LB, Falcons — cleared by medical staff to play Sunday.
+- Derrick Brown, DT, Panthers — cleared by medical staff to play Sunday.
+- Nnamdi Madubuike, DT, Ravens — cleared to play through his hamstring injury again.
+- Dan Moore Jr., OT, Titans — cleared to return Sunday.
+- Chuma Edoga, OT, Ravens — will suit up in Week 15.
+- Jon Gaines II, G, Cardinals — will finally be ready to suit up again in Week 15.
+
+**Reconciliation:** snapshot fetched 2026-12-19T14:16:05Z (~2h old, current). Remaining active_now candidates (Marcus Jones, Tony Adams, Jevon Holland, Reed Blankenship, Isaiah McGuire, Dre Greenlaw, Jared Verse, Josh Uche, John Franklin-Myers, DeForest Buckner, Maliek Collins, Tytus Howard, Kelvin Banks Jr., Spencer Burford, Quenton Nelson, Kyren Williams, Emanuel Wilson, Bhayshul Tuten, Alvin Kamara) kept unchanged — hedge/forward-looking/inference language only ("indicates," "appears," "on track," "looks like"), still-managing-the-injury language, or blank/stat-recap comments with no explicit clearance. 21 new snapshot candidates excluded: bare "Questionable"/"Out" status words with no injury description, except Chuck Clark (suspension, non-injury, excluded). Circuit breaker: 15 removals / 501 prior rows = 3.0%, no anomaly.
