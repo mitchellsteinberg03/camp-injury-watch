@@ -11054,3 +11054,14 @@ ANOMALY: full cross-check of all 502 existing rows against the current snapshot 
 Also aged off NEW badges (24h+ since added, all from the Dec 17, 11:15 AM sweep): Reed Blankenship, Trent McDuffie, Dante Trader Jr., Amik Robertson, Melvin Smith Jr., Lukas Van Ness, Micah Parsons, Myles Garrett, Josh Uche, Kaden Elliss, John Franklin-Myers, Quenton Nelson, Bhayshul Tuten, Bucky Irving.
 
 Snapshot health: initial pull of data/espn-injuries.json was fetched 2026-12-18T16:19:14Z and had no entries postdating the prior sweep's 11:15 AM ET stamp, so WebSearch carried this run. Before pushing, a newer Actions refresh landed (fetched 2026-12-18T22:06:48Z, ~9 min old) and was pulled in via rebase; it independently confirmed every WebSearch-sourced item above — including the Trey Hendrickson IR move, which a second WebSearch pass alone could not corroborate — so all of it was kept, with Hendrickson's text/source switched to the confirming ESPN snapshot data.
+
+## Dec 18, 2026, 8:15 PM ET
+
+**Removals:**
+- Bam Knight, RB, Cardinals — set for his first game action since Week 12 after a full practice Friday.
+- Jahmyr Gibbs, RB, Lions — "in the clear" for Sunday's game after three limited Week 15 practices.
+- Josh Jacobs, RB, Packers — Packers didn't tag him with an injury designation ahead of the weekend.
+
+**No new injuries this sweep.**
+
+**Reconciliation:** snapshot fetched 2026-12-18T22:06:48Z (~2h old, current). Remaining active_now candidates (Marcus Jones, Tony Adams, Jevon Holland, Reed Blankenship, Trent McDuffie, Amik Robertson, C.J. Henderson, Tykee Smith, Isaiah McGuire, Dre Greenlaw, Jared Verse, Josh Uche, John Franklin-Myers, Kendal Daniels, Maliek Collins, Derrick Brown, Nnamdi Madubuike, Dan Moore Jr., Chuma Edoga, Tytus Howard, Kelvin Banks Jr., Quenton Nelson, Kyren Williams, Emanuel Wilson, Bhayshul Tuten, Alvin Kamara) kept unchanged — hedge/forward-looking language, still-managing-the-injury language, or blank/stat-recap comments with no explicit clearance. 19 new snapshot candidates excluded as bare "Questionable"/"Out" status words with no injury description, except Chuck Clark (suspension, non-injury, excluded). WebSearch found no additional Friday-evening breaking news. Note: the prior (5:15 PM) sweep's full-dashboard cross-check anomaly concerned the long-standing backlog of untouched low/mid rows absent from the weekly snapshot — unrelated to this run's normal active_now processing, which stayed well under the circuit-breaker threshold (3 removals / 504 prior rows = 0.6%).
