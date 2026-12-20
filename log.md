@@ -11105,3 +11105,22 @@ Snapshot health: initial pull of data/espn-injuries.json was fetched 2026-12-18T
 - Zach Charbonnet, RB, Seahawks — expected to play despite the knee issue, now confirmed.
 
 **Reconciliation:** snapshot fetched 2026-12-19T23:07:49Z (~1h old, current). Remaining active_now candidates (Marcus Jones, Tony Adams, Jevon Holland, Reed Blankenship, Micheal Clemons, Adisa Isaac, Isaiah McGuire, Dre Greenlaw, Jared Verse, Josh Uche, John Franklin-Myers, DeForest Buckner, Maliek Collins, Tytus Howard, Kelvin Banks Jr., Spencer Burford, Quenton Nelson, Kyren Williams, Emanuel Wilson, Bhayshul Tuten, Alvin Kamara, Jaydn Ott) kept unchanged — hedge/forward-looking/inference language only, still-managing-the-injury language, or blank/stat-recap comments with no explicit clearance. 19 new snapshot candidates excluded: bare "Questionable"/"Out" status words with no injury description, except Chuck Clark (suspension, non-injury, excluded). WebSearch for today's Saturday Week 15 games found no additional confirmed injuries beyond the snapshot. Circuit breaker: 6 removals / 488 prior rows = 1.2%, no anomaly.
+
+## Dec 20, 2026, 11:15 AM ET
+
+**New injuries (Saturday Week 15 games):**
+- Landon Jackson, DE, Bills — concussion, ruled out for the rest of Saturday's (Dec 20) game against the Bears.
+- Elijah Hicks, S, Bears — toe, questionable to return to Saturday's game against the Bills.
+- Dillon Thieneman, S, Bears — concussion, ruled out for the rest of Saturday's game against the Bills.
+- Kyler Gordon, CB, Bears — hamstring, ruled out for Saturday's game against the Bills.
+- Jaylon Moore, OT, Chiefs — ankle, listed as questionable for Monday's game against the Patriots.
+- Jeremy Chinn, S, Raiders — back/illness, added to the injury report Saturday; questionable to play Sunday against Denver.
+- Will Shipley, RB, Eagles — oblique, questionable to return to Saturday's (Dec 19) game against the Seahawks.
+- Josh Jobe, CB, Seahawks — suspected MCL sprain during Saturday's (Dec 19) win over the Eagles.
+- Tyrice Knight, LB, Seahawks — ankle, questionable to return to Saturday's game against Philadelphia.
+
+**Removals:**
+- Micheal Clemons, DE, Colts — ready for his first game since Week 2 after fully recovering from the toe injury.
+- Jaydn Ott, RB, Chiefs — avoided being tagged with an injury designation for Monday's game.
+
+**Reconciliation:** snapshot fetched 2026-12-20T12:30:22Z (~40min old, current). Remaining active_now candidates (Marcus Jones, Tony Adams, Jevon Holland, Reed Blankenship, Adisa Isaac, Isaiah McGuire, Dre Greenlaw, Jared Verse, Josh Uche, John Franklin-Myers, DeForest Buckner, Maliek Collins, Tytus Howard, Kelvin Banks Jr., Spencer Burford, Quenton Nelson, Kyren Williams, Emanuel Wilson, Bhayshul Tuten, Alvin Kamara) kept unchanged — hedge/forward-looking/inference language only, still-managing-the-injury language, or blank/stat-recap comments with no explicit clearance. New snapshot candidates excluded: bare "Questionable"/"Out" status words with no injury description, Salvon Ahmed (coach's decision, non-injury), and Zach Charbonnet (listed as active Saturday — no new injury, already cleared/removed in the prior sweep); Chuck Clark excluded (suspension, non-injury). Circuit breaker: 2 removals / 483 prior rows = 0.4%, no anomaly.
