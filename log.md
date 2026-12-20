@@ -11090,3 +11090,18 @@ Snapshot health: initial pull of data/espn-injuries.json was fetched 2026-12-18T
 - Jon Gaines II, G, Cardinals — will finally be ready to suit up again in Week 15.
 
 **Reconciliation:** snapshot fetched 2026-12-19T14:16:05Z (~2h old, current). Remaining active_now candidates (Marcus Jones, Tony Adams, Jevon Holland, Reed Blankenship, Isaiah McGuire, Dre Greenlaw, Jared Verse, Josh Uche, John Franklin-Myers, DeForest Buckner, Maliek Collins, Tytus Howard, Kelvin Banks Jr., Spencer Burford, Quenton Nelson, Kyren Williams, Emanuel Wilson, Bhayshul Tuten, Alvin Kamara) kept unchanged — hedge/forward-looking/inference language only ("indicates," "appears," "on track," "looks like"), still-managing-the-injury language, or blank/stat-recap comments with no explicit clearance. 21 new snapshot candidates excluded: bare "Questionable"/"Out" status words with no injury description, except Chuck Clark (suspension, non-injury, excluded). Circuit breaker: 15 removals / 501 prior rows = 3.0%, no anomaly.
+
+## Dec 19, 2026, 8:15 PM ET
+
+**New injuries:**
+- Nolan Smith Jr., LB, Eagles — elbow, questionable to return to Saturday's game (Dec 19) against Seattle.
+
+**Removals:**
+- Jonathan Jones, CB, Eagles — given the green light by medical staff to return Saturday from a two-game absence.
+- Justin Walley, CB, Colts — Indianapolis removed his injury designation; clear to suit up Sunday.
+- Jarran Reed, DT, Seahawks — cleared by medical staff to return from a three-game absence.
+- Brian Robinson Jr., RB, Falcons — in the clear for Week 15 action, good to go as the No. 2 RB.
+- Rhamondre Stevenson, RB, Patriots — full Saturday practice was enough to avoid an injury tag.
+- Zach Charbonnet, RB, Seahawks — expected to play despite the knee issue, now confirmed.
+
+**Reconciliation:** snapshot fetched 2026-12-19T23:07:49Z (~1h old, current). Remaining active_now candidates (Marcus Jones, Tony Adams, Jevon Holland, Reed Blankenship, Micheal Clemons, Adisa Isaac, Isaiah McGuire, Dre Greenlaw, Jared Verse, Josh Uche, John Franklin-Myers, DeForest Buckner, Maliek Collins, Tytus Howard, Kelvin Banks Jr., Spencer Burford, Quenton Nelson, Kyren Williams, Emanuel Wilson, Bhayshul Tuten, Alvin Kamara, Jaydn Ott) kept unchanged — hedge/forward-looking/inference language only, still-managing-the-injury language, or blank/stat-recap comments with no explicit clearance. 19 new snapshot candidates excluded: bare "Questionable"/"Out" status words with no injury description, except Chuck Clark (suspension, non-injury, excluded). WebSearch for today's Saturday Week 15 games found no additional confirmed injuries beyond the snapshot. Circuit breaker: 6 removals / 488 prior rows = 1.2%, no anomaly.
