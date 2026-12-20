@@ -11124,3 +11124,31 @@ Snapshot health: initial pull of data/espn-injuries.json was fetched 2026-12-18T
 - Jaydn Ott, RB, Chiefs — avoided being tagged with an injury designation for Monday's game.
 
 **Reconciliation:** snapshot fetched 2026-12-20T12:30:22Z (~40min old, current). Remaining active_now candidates (Marcus Jones, Tony Adams, Jevon Holland, Reed Blankenship, Adisa Isaac, Isaiah McGuire, Dre Greenlaw, Jared Verse, Josh Uche, John Franklin-Myers, DeForest Buckner, Maliek Collins, Tytus Howard, Kelvin Banks Jr., Spencer Burford, Quenton Nelson, Kyren Williams, Emanuel Wilson, Bhayshul Tuten, Alvin Kamara) kept unchanged — hedge/forward-looking/inference language only, still-managing-the-injury language, or blank/stat-recap comments with no explicit clearance. New snapshot candidates excluded: bare "Questionable"/"Out" status words with no injury description, Salvon Ahmed (coach's decision, non-injury), and Zach Charbonnet (listed as active Saturday — no new injury, already cleared/removed in the prior sweep); Chuck Clark excluded (suspension, non-injury). Circuit breaker: 2 removals / 483 prior rows = 0.4%, no anomaly.
+
+## Dec 20, 2026, 4:05 PM ET
+
+**New injuries (1 PM ET slate inactives):**
+- Kaevon Merriweather, S, Jaguars — foot, inactive for Sunday's (Dec 20) game against the Texans.
+
+**Status and designation changes:**
+- Aaron Banks, G, Packers — elbow/shoulder; inactive for Sunday's (Dec 20) game against the Dolphins (prior entry referenced a since-passed Dec 6 game).
+- Jake Hansen, LB, Texans — back; inactive again for Sunday's (Dec 20) game against the Jaguars (prior entry referenced a since-passed Nov 29 game against the Ravens).
+- Dante Trader Jr., S, Dolphins — groin/quadriceps; inactive for Sunday's (Dec 20) game against the Packers, up from limited/non-participant practice status reported Dec 17.
+- Ollie Gordon II, RB, Dolphins — ankle; progressed from limited practice participant (reported Dec 8) to inactive for Sunday's (Dec 20) game against the Packers.
+
+**Removals:**
+- DeMarcco Hellams, S, Falcons — removed: active for Sunday's game against the Commanders, no longer a concern.
+- Mike Green, LB, Ravens — removed: active for Sunday's game against the Steelers.
+- Damien Lewis, G, Panthers — removed: active for Sunday's game against the Bengals.
+- Samaje Perine, RB, Bengals — removed: active for Sunday's game against the Panthers.
+- Christian Barmore, DT, Texans — removed: active for Sunday's game against the Jaguars.
+- Henry To'oTo'o, LB, Texans — removed: active for Sunday's game against the Jaguars.
+- Kaden Elliss, LB, Saints — removed: active for Sunday's game against the Buccaneers.
+- Alex Anzalone, LB, Buccaneers — removed: active for Sunday's game against the Saints.
+- Peter Skoronski, G, Titans — removed: activated off injured reserve and active for Sunday's game against the Colts.
+- Sam Cosmi, G, Commanders — removed: active for Sunday's game against the Falcons.
+- Adisa Isaac, LB, Ravens — removed: signed from the practice squad to the Ravens' active roster and active for Sunday's game against the Steelers.
+- Jam Miller, RB, Patriots — removed: stale entry; he left the Patriots on an injury settlement back in August and has since signed with and played for the Falcons (practice squad in October, promoted to the active roster since), making the old "season with the Patriots over" status inaccurate. No corresponding Falcons injury story — his appearance in today's snapshot there is a bare, uninformative inactive designation, out of scope.
+
+**Reconciliation:** snapshot fetched 2026-12-20T18:31:52Z (~40min old at run time, current; captured right at/after the 1 PM ET kickoffs). Cross-checked all tracked-position snapshot entries dated since the 11:15 AM sweep (73 entries) against existing rows: 11 confirmed active/cleared for today's games and 1 confirmed moved-on/stale were removed (see above); 4 existing rows got fresher status text (see above); numerous bare "inactive"/"Out" entries with no injury description (mostly coach's-decision healthy scratches — e.g., Von Miller, MarShawn Lloyd, Eli Heidenreich, Chandler Zavala, Adam Randall — plus bare-status entries for players already carrying a tracked injury with nothing new to report) were excluded from new-row consideration per the no-bare-status rule. WebSearch for in-game injuries from the 1 PM slate surfaced one apparent lead (a "Tyson Campbell ankle, won't return" item attributed to today's Browns-Giants game) that follow-up searches showed was a recycled/mismatched article about a different player and an earlier season — discarded per the stale-article caution; no legitimate new in-game injury at the six tracked positions was confirmed for this window. Circuit breaker: 12 removals / 490 prior rows = 2.4%, no anomaly.
+
