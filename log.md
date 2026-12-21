@@ -11191,3 +11191,18 @@ Snapshot health: initial pull of data/espn-injuries.json was fetched 2026-12-18T
 - Trent Brown, OT, Texans — quickly recovered from finger surgery, suited up.
 
 **Reconciliation:** snapshot fetched 2026-12-20T23:39:01Z (~40min old, current). Remaining active_now candidates (Marcus Jones, Tony Adams, Reed Blankenship, Isaiah McGuire, Dre Greenlaw, Jared Verse, Josh Uche, Josh Woods, DeForest Buckner, Maliek Collins, Aireontae Ersery, Kelvin Banks Jr., Spencer Burford, Quenton Nelson, Kyren Williams, Emanuel Wilson, Bhayshul Tuten, Alvin Kamara) kept unchanged — hedge/forward-looking/inference language only, still-managing-the-injury language, or blank/stat-recap comments with no explicit clearance. Josh Jacobs not added despite an "illness" tag — comment was a pure stat recap of a strong game with no injury-event description. Excluded: all bare "Out"/"inactive" status words with no injury description (the large Sunday-slate inactive-list batch), coach's-decision inactives (Adam Randall, MarShawn Lloyd, Von Miller, Eli Heidenreich, Chandler Zavala, Salvon Ahmed), Zach Charbonnet (already cleared, no new injury), and Chuck Clark (suspension, non-injury). Circuit breaker: 8 removals / 479 prior rows = 1.7%, no anomaly.
+
+## Dec 21, 2026, 11:15 AM ET
+
+**New injuries:**
+- Isaac Seumalo, G, Cardinals — shoulder, suffered during Sunday's 35-14 loss to the Jets.
+- Karson Sharar, LB, Cardinals — concussion, suffered during Sunday's 35-14 loss to the Jets.
+- L.J. Collier, DE, Cardinals — knee, ruled out for the remainder of Sunday's game against the Jets.
+- Cobie Durant, CB, Cowboys — concussion, ruled out for the remainder of Sunday's game against the Rams.
+- Christian Izien, S, Lions — quadriceps, questionable to return to Sunday night's game against the Vikings.
+- Bryce Cabeldue, G, Raiders — cramps, questionable to return to Sunday's game against the Broncos.
+
+**Removals:**
+- Bhayshul Tuten, RB, Jaguars — two strong games since returning from his lower-body injuries, no current injury concern in the report.
+
+**Reconciliation:** snapshot fetched 2026-12-21T15:39:00Z (~1.5h old, current). Remaining active_now candidates (Marcus Jones, Tony Adams, Reed Blankenship, Mike Ford Jr., Isaiah McGuire, Dre Greenlaw, Jared Verse, Josh Uche, Josh Woods, DeForest Buckner, Maliek Collins, Aireontae Ersery, Kelvin Banks Jr., Spencer Burford, Quenton Nelson, Kyren Williams, Emanuel Wilson, Alvin Kamara) kept unchanged — hedge/forward-looking/inference language only, still-managing-the-injury language, or blank/stat-recap comments with no explicit clearance. Josh Jacobs again excluded from addition (illness tag, pure stat recap of a strong game, no injury-event description). The large remaining batch of bare "Out"/"inactive" Sunday-slate entries and coach's-decision inactives (Adam Randall, Salvon Ahmed, MarShawn Lloyd, Von Miller, Eli Heidenreich, Chandler Zavala) stayed excluded; Chuck Clark excluded (suspension, non-injury); Zach Charbonnet excluded (already resolved, no new injury). Circuit breaker: 1 removal / 493 prior rows = 0.2%, no anomaly.
