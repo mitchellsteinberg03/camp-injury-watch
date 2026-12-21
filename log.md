@@ -11152,3 +11152,42 @@ Snapshot health: initial pull of data/espn-injuries.json was fetched 2026-12-18T
 
 **Reconciliation:** snapshot fetched 2026-12-20T18:31:52Z (~40min old at run time, current; captured right at/after the 1 PM ET kickoffs). Cross-checked all tracked-position snapshot entries dated since the 11:15 AM sweep (73 entries) against existing rows: 11 confirmed active/cleared for today's games and 1 confirmed moved-on/stale were removed (see above); 4 existing rows got fresher status text (see above); numerous bare "inactive"/"Out" entries with no injury description (mostly coach's-decision healthy scratches — e.g., Von Miller, MarShawn Lloyd, Eli Heidenreich, Chandler Zavala, Adam Randall — plus bare-status entries for players already carrying a tracked injury with nothing new to report) were excluded from new-row consideration per the no-bare-status rule. WebSearch for in-game injuries from the 1 PM slate surfaced one apparent lead (a "Tyson Campbell ankle, won't return" item attributed to today's Browns-Giants game) that follow-up searches showed was a recycled/mismatched article about a different player and an earlier season — discarded per the stale-article caution; no legitimate new in-game injury at the six tracked positions was confirmed for this window. Circuit breaker: 12 removals / 490 prior rows = 2.4%, no anomaly.
 
+
+## Dec 20, 2026, 8:15 PM ET
+
+**New injuries (Sunday Week 15 main slate, in-game):**
+- Deonte Banks, CB, Giants — concussion, ruled out for the remainder vs. the Browns.
+- Justin Walley, CB, Colts — concussion, ruled out for the remainder vs. the Titans.
+- Tyson Campbell, CB, Browns — ankle, ruled out for the remainder vs. the Giants.
+- Zayne Anderson, S, Dolphins — concussion evaluation, questionable to return vs. the Packers.
+- Jordan Battle, S, Bengals — neck, questionable to return vs. the Panthers.
+- Mike Ford Jr., CB, Falcons — back, will not return vs. the Commanders.
+- Swayze Bozeman, LB, Bengals — neck, ruled out for the remainder vs. the Panthers.
+- Alex Singleton, LB, Broncos — ankle, questionable to return vs. the Raiders.
+- Henry To'oTo'o, LB, Texans — shoulder, questionable to return vs. the Jaguars.
+- CJ Allen, LB, Colts — hamstring, ruled out for the remainder vs. the Titans.
+- Kaden Elliss, LB, Saints — knee, ruled out for the remainder vs. the Buccaneers.
+- Dominique Robinson, DE, Texans — knee, ruled out for the remainder vs. the Jaguars.
+- Logan Hall, DE, Texans — knee, inactive vs. the Jaguars.
+- Grover Stewart, DT, Colts — calf, ruled out for the remainder vs. the Titans.
+- JJ Pegues, DT, Raiders — elbow, inactive vs. the Broncos.
+- Mike McGlinchey, OT, Broncos — ankle, ruled out for the remainder vs. the Raiders.
+- Cole Van Lanen, OT, Jaguars — ankle, questionable to return vs. the Texans.
+- Daniel Faalele, G, Jaguars — ankle, ruled out for the remainder vs. the Texans.
+- Jonah Savaiinaea, G, Dolphins — ankle, questionable to return vs. the Packers.
+- Dylan Parham, G, Jets — knee, questionable to return vs. the Cardinals.
+- Bijan Robinson, RB, Falcons — knee-to-knee contact, exited the win over the Commanders.
+- Chase Brown, RB, Bengals — ankle, questionable to return vs. the Panthers, exited in the 4th quarter.
+- LeQuint Allen Jr., RB, Jaguars — shoulder, ruled out for the rest vs. the Texans.
+
+**Removals:**
+- Jevon Holland, S, Giants — returned to action in the second half of Sunday's game.
+- Jeremy Chinn, S, Raiders — overcame his back injury/illness to suit up.
+- Marcelino McCrary-Ball, LB, Jets — activated from IR, recovered from his ankle injury.
+- LaCale London, DE, Falcons — cleared by medical staff to return for Sunday's contest.
+- Myles Garrett, DE, Rams — active status is now official.
+- Max Mitchell, OT, Jets — activated from IR, set to return to the field.
+- JC Latham, OT, Titans — entered the weekend without an injury designation.
+- Trent Brown, OT, Texans — quickly recovered from finger surgery, suited up.
+
+**Reconciliation:** snapshot fetched 2026-12-20T23:39:01Z (~40min old, current). Remaining active_now candidates (Marcus Jones, Tony Adams, Reed Blankenship, Isaiah McGuire, Dre Greenlaw, Jared Verse, Josh Uche, Josh Woods, DeForest Buckner, Maliek Collins, Aireontae Ersery, Kelvin Banks Jr., Spencer Burford, Quenton Nelson, Kyren Williams, Emanuel Wilson, Bhayshul Tuten, Alvin Kamara) kept unchanged — hedge/forward-looking/inference language only, still-managing-the-injury language, or blank/stat-recap comments with no explicit clearance. Josh Jacobs not added despite an "illness" tag — comment was a pure stat recap of a strong game with no injury-event description. Excluded: all bare "Out"/"inactive" status words with no injury description (the large Sunday-slate inactive-list batch), coach's-decision inactives (Adam Randall, MarShawn Lloyd, Von Miller, Eli Heidenreich, Chandler Zavala, Salvon Ahmed), Zach Charbonnet (already cleared, no new injury), and Chuck Clark (suspension, non-injury). Circuit breaker: 8 removals / 479 prior rows = 1.7%, no anomaly.
