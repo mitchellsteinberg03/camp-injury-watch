@@ -11217,3 +11217,25 @@ Snapshot health: initial pull of data/espn-injuries.json was fetched 2026-12-18T
 **No removals this sweep.**
 
 **Reconciliation:** snapshot fetched 2026-12-21T23:04:11Z (~1h old, current). Remaining active_now candidates (Alijah Clark, Marcus Jones, Tony Adams, Reed Blankenship, Mike Ford Jr., Zayne Anderson, Isaiah McGuire, Dre Greenlaw, Jared Verse, Josh Uche, Josh Woods, DeForest Buckner, Maliek Collins, Aireontae Ersery, Kelvin Banks Jr., Spencer Burford, Quenton Nelson, Kyren Williams, Emanuel Wilson, Alvin Kamara) kept unchanged — hedge/forward-looking/inference language only ("appears," "indicates," "should," "looks like"), still-managing-the-injury language, or blank/stat-recap comments with no explicit clearance. New snapshot candidates excluded: bare "Questionable"/"Doubtful" status words with no injury description, Josh Jacobs (illness tag, pure stat recap, no injury-event description), Zach Charbonnet (already resolved, no new injury), and Chuck Clark (suspension, non-injury). WebSearch for tonight's Monday Night Football found no additional confirmed injuries beyond the snapshot. Circuit breaker: 0 removals, no anomaly.
+
+## Dec 22, 2026, 11:15 AM ET
+
+**New injuries (Monday Night Football + Monday fallout):**
+- Felix Anudike-Uzomah, DE, Chiefs — dislocated his elbow during Monday's loss to the Patriots. Mid.
+- Keeanu Benton, DT, Steelers — seen with a walking boot and crutches after Sunday's tie with the Ravens. Mid.
+- Roger Rosengarten, OT, Ravens — concussion, sustained during Sunday's game against the Steelers.
+- Shavon Revel Jr., CB, Cowboys — broken finger, may require surgery per head coach.
+- Maxx Crosby, DE, Raiders — shoulder, undergoing more imaging after Sunday's loss to the Broncos.
+- Kyle Van Noy, LB, Vikings — hamstring, suffered during Sunday night's loss to the Lions.
+- James Pierre, CB, Vikings — concussion protocol, following Sunday night's loss to the Lions.
+- Reggie Gilliam, FB, Patriots — wrist, questionable to return to Monday night's game against the Chiefs.
+- Jon Runyan, G, Giants — ankle, underwent testing Monday, considered day-to-day.
+- Jihaad Campbell, LB, Eagles — hip, estimated limited participant on Monday's injury report.
+- Jeremiah Trotter Jr., LB, Eagles — knee, estimated limited participant on Monday's injury report.
+- Quan Martin, S, Commanders — groin, unlikely to play in Week 16 versus the Vikings.
+
+**Removals:**
+- L'Jarius Sneed, CB, Chiefs — fully recovered from his knee injury, activated off IR.
+- Jeffrey Bassa, LB, Chiefs — cleared to play Monday.
+
+**Reconciliation:** snapshot fetched 2026-12-22T15:56:08Z (~50min old, current). Remaining active_now candidates (Alijah Clark, Marcus Jones, Mike Ford Jr., Zayne Anderson, Isaiah McGuire, Jake Hansen, Dre Greenlaw, Jared Verse, Josh Uche, Josh Woods, DeForest Buckner, Maliek Collins, Aireontae Ersery, Kelvin Banks Jr., Spencer Burford, Quenton Nelson, Kyren Williams, Emanuel Wilson, Sione Vaki, Alvin Kamara) kept unchanged — hedge/forward-looking/inference language only, or blank/stat-recap comments with no explicit clearance. New snapshot candidates excluded: bare "Questionable" status words with no injury description, Josh Jacobs (illness tag, stat recap only), Zach Charbonnet (already resolved). Circuit breaker: 2 removals / 501 prior rows = 0.4%, no anomaly.
