@@ -11206,3 +11206,14 @@ Snapshot health: initial pull of data/espn-injuries.json was fetched 2026-12-18T
 - Bhayshul Tuten, RB, Jaguars — two strong games since returning from his lower-body injuries, no current injury concern in the report.
 
 **Reconciliation:** snapshot fetched 2026-12-21T15:39:00Z (~1.5h old, current). Remaining active_now candidates (Marcus Jones, Tony Adams, Reed Blankenship, Mike Ford Jr., Isaiah McGuire, Dre Greenlaw, Jared Verse, Josh Uche, Josh Woods, DeForest Buckner, Maliek Collins, Aireontae Ersery, Kelvin Banks Jr., Spencer Burford, Quenton Nelson, Kyren Williams, Emanuel Wilson, Alvin Kamara) kept unchanged — hedge/forward-looking/inference language only, still-managing-the-injury language, or blank/stat-recap comments with no explicit clearance. Josh Jacobs again excluded from addition (illness tag, pure stat recap of a strong game, no injury-event description). The large remaining batch of bare "Out"/"inactive" Sunday-slate entries and coach's-decision inactives (Adam Randall, Salvon Ahmed, MarShawn Lloyd, Von Miller, Eli Heidenreich, Chandler Zavala) stayed excluded; Chuck Clark excluded (suspension, non-injury); Zach Charbonnet excluded (already resolved, no new injury). Circuit breaker: 1 removal / 493 prior rows = 0.2%, no anomaly.
+
+## Dec 21, 2026, 8:15 PM ET
+
+**New injuries:**
+- Quincy Williams, LB, Browns — concussion, head coach said Monday he is in concussion protocol.
+- Tristan Wirfs, OT, Buccaneers — knee, head coach said Monday he is "sore"; to be evaluated during the Week 16 practice week.
+- Jaylen Wright, RB, Dolphins — shoulder, sustained during Sunday's loss to the Packers; viewed as day-to-day.
+
+**No removals this sweep.**
+
+**Reconciliation:** snapshot fetched 2026-12-21T23:04:11Z (~1h old, current). Remaining active_now candidates (Alijah Clark, Marcus Jones, Tony Adams, Reed Blankenship, Mike Ford Jr., Zayne Anderson, Isaiah McGuire, Dre Greenlaw, Jared Verse, Josh Uche, Josh Woods, DeForest Buckner, Maliek Collins, Aireontae Ersery, Kelvin Banks Jr., Spencer Burford, Quenton Nelson, Kyren Williams, Emanuel Wilson, Alvin Kamara) kept unchanged — hedge/forward-looking/inference language only ("appears," "indicates," "should," "looks like"), still-managing-the-injury language, or blank/stat-recap comments with no explicit clearance. New snapshot candidates excluded: bare "Questionable"/"Doubtful" status words with no injury description, Josh Jacobs (illness tag, pure stat recap, no injury-event description), Zach Charbonnet (already resolved, no new injury), and Chuck Clark (suspension, non-injury). WebSearch for tonight's Monday Night Football found no additional confirmed injuries beyond the snapshot. Circuit breaker: 0 removals, no anomaly.
