@@ -11243,3 +11243,18 @@ Snapshot health: initial pull of data/espn-injuries.json was fetched 2026-12-18T
 ## Dec 22, 2026, 8:20 PM ET
 
 No new injuries or removals this sweep. Snapshot fetched 2026-12-22T21:30:49Z (~50min old, current). Remaining active_now candidates (Alijah Clark, Marcus Jones, Mike Ford Jr., Zayne Anderson, Isaiah McGuire, Jake Hansen, Dre Greenlaw, Jared Verse, Josh Uche, Josh Woods, DeForest Buckner, Maliek Collins, Aireontae Ersery, Kelvin Banks Jr., Spencer Burford, Quenton Nelson, Kyren Williams, Emanuel Wilson, Sione Vaki, Alvin Kamara) kept unchanged — hedge/forward-looking/inference language only, or blank/stat-recap comments with no explicit clearance. New snapshot candidates excluded: bare "Questionable"/"Out" status words with no injury description, Josh Jacobs (illness tag, stat recap only), and Zach Charbonnet (already resolved). WebSearch found no additional breaking news. 9 NEW badges aged off (24h+). Circuit breaker: 0 removals, no anomaly.
+
+## Dec 23, 2026, 11:15 AM ET
+
+**New injuries (Week 16 Tuesday practice reports):**
+- Cedric Johnson, DE, Bengals — shoulder, ruled out for Sunday's game against the Colts.
+- Byron Young, LB, Rams — thigh, estimated non-participant on Tuesday's injury report.
+- Myles Garrett, DE, Rams — knee, estimated non-participant on Tuesday's injury report.
+- Samaje Perine, RB, Bengals — hip, limited participant at Tuesday's practice walkthrough.
+- Josh Jacobs, RB, Packers — illness/finger, limited participant at Tuesday's walkthrough.
+- Aaron Jones Sr., RB, Vikings — knee, limited participant at Tuesday's practice estimate.
+- Zach Charbonnet, RB, Seahawks — concussion, non-participant at Tuesday's practice walkthrough.
+
+**No removals this sweep.**
+
+**Reconciliation:** snapshot fetched 2026-12-23T11:34:14Z (~27min old, current). Remaining active_now candidates (Alijah Clark, Marcus Jones, Nehemiah Pritchett, Ty Okada, Reed Blankenship, Mike Ford Jr., Jordan Battle, Zayne Anderson, Isaiah McGuire, Jake Hansen, Dre Greenlaw, DeMarcus Lawrence, Jared Verse, Josh Uche, Josh Woods, Tyrice Knight, Jeremiah Trotter Jr., DeForest Buckner, Maliek Collins, Kelvin Banks Jr., Aaron Banks, Spencer Burford, Kyren Williams, Emanuel Wilson, Sione Vaki, Alvin Kamara) kept unchanged — hedge/forward-looking/inference language only ("appears," "seems like," "on track," "doesn't look like it will have any impact," "should be good to go," "indicates"), or blank/stat-recap comments with no explicit clearance. Bare "Questionable" status-word-only snapshot entries excluded (large Week 16 Tuesday-report batch). Circuit breaker: 0 removals, no anomaly.
