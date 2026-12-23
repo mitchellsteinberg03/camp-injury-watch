@@ -11258,3 +11258,25 @@ No new injuries or removals this sweep. Snapshot fetched 2026-12-22T21:30:49Z (~
 **No removals this sweep.**
 
 **Reconciliation:** snapshot fetched 2026-12-23T11:34:14Z (~27min old, current). Remaining active_now candidates (Alijah Clark, Marcus Jones, Nehemiah Pritchett, Ty Okada, Reed Blankenship, Mike Ford Jr., Jordan Battle, Zayne Anderson, Isaiah McGuire, Jake Hansen, Dre Greenlaw, DeMarcus Lawrence, Jared Verse, Josh Uche, Josh Woods, Tyrice Knight, Jeremiah Trotter Jr., DeForest Buckner, Maliek Collins, Kelvin Banks Jr., Aaron Banks, Spencer Burford, Kyren Williams, Emanuel Wilson, Sione Vaki, Alvin Kamara) kept unchanged — hedge/forward-looking/inference language only ("appears," "seems like," "on track," "doesn't look like it will have any impact," "should be good to go," "indicates"), or blank/stat-recap comments with no explicit clearance. Bare "Questionable" status-word-only snapshot entries excluded (large Week 16 Tuesday-report batch). Circuit breaker: 0 removals, no anomaly.
+
+## Dec 23, 2026, 6:00 PM ET
+
+**New injuries (Wednesday official practice/injury reports, Week 16):**
+- Vita Vea, DT, Buccaneers — placed on injured reserve Wednesday; Tampa Bay is shutting him down for the final three games of the season after being eliminated from playoff contention. High.
+
+**Status/designation changes (Wednesday practice participation):**
+- Tristan Wirfs, OT, Buccaneers — placed on injured reserve Wednesday alongside Vea, same playoff-elimination shutdown; upgraded from "sore, to be evaluated" to season-ending IR. Low → High.
+- Jonah Savaiinaea, G, Dolphins — upgraded to Doubtful for Sunday's game against the Chargers (was Questionable).
+- Reggie Gilliam, FB, Patriots — upgraded to Doubtful for the Patriots' Week 16 game (was Questionable).
+- Bucky Irving, RB, Buccaneers — wasn't present for Wednesday's practice; coach Bowles says he's largely past the ankle sprain but remains away from the team for a personal matter; confirmed not among Tampa Bay's Dec 23 IR moves.
+- Bijan Robinson, RB, Falcons — wasn't present for Wednesday's practice; day-to-day, avoided structural damage on the knee; status uncertain for Sunday vs. the Buccaneers.
+- Chase Brown, RB, Bengals — in uniform for Wednesday's practice after being limited Tuesday, a positive sign for Saturday vs. the Colts.
+- Quinshon Judkins, RB, Browns — set to practice Wednesday for the first time in six sessions (concussion); coach Monken hopeful for Sunday vs. the Ravens.
+- Ollie Gordon II, RB, Dolphins — limited in Wednesday's practice for a third straight session (ankle).
+- Jaylen Wright, RB, Dolphins — limited in Wednesday's practice (shoulder); needs full practice by Friday to avoid a game designation.
+- Saquon Barkley, RB, Eagles — corrected stale entry; estimated non-participant on Monday's and Tuesday's reports (neck/stinger); status for Thursday's (Dec 24) game vs. the Texans in question.
+
+**Removals:**
+- Tyler Goodson, RB, Cowboys — no longer appears on the league-wide snapshot and no news indicates he remains out; removed (no longer on injury reports).
+
+**Reconciliation:** ran against snapshot fetched 2026-12-23T19:04:12Z (~1hr old, current). WebSearch surfaced the Buccaneers' Wirfs/Vea injured-reserve moves (confirmed directly in the snapshot's structured status field and long-form commentary), which the snapshot's raw comment text had understated as merely a "candidate." An initial search result claiming Saquon Barkley was "shut down for the season" could not be corroborated by any other source or by the snapshot (which shows him Questionable, not IR) and was discarded as a false lead. 8 NEW badges aged off (24h+); 1 new NEW badge (Vea). Circuit breaker: 1 removal / 518 prior rows = 0.2%, no anomaly.
