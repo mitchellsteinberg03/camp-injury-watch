@@ -11280,3 +11280,22 @@ No new injuries or removals this sweep. Snapshot fetched 2026-12-22T21:30:49Z (~
 - Tyler Goodson, RB, Cowboys — no longer appears on the league-wide snapshot and no news indicates he remains out; removed (no longer on injury reports).
 
 **Reconciliation:** ran against snapshot fetched 2026-12-23T19:04:12Z (~1hr old, current). WebSearch surfaced the Buccaneers' Wirfs/Vea injured-reserve moves (confirmed directly in the snapshot's structured status field and long-form commentary), which the snapshot's raw comment text had understated as merely a "candidate." An initial search result claiming Saquon Barkley was "shut down for the season" could not be corroborated by any other source or by the snapshot (which shows him Questionable, not IR) and was discarded as a false lead. 8 NEW badges aged off (24h+); 1 new NEW badge (Vea). Circuit breaker: 1 removal / 518 prior rows = 0.2%, no anomaly.
+
+## Dec 23, 2026, 8:15 PM ET
+
+**New injuries:**
+- Byron Young, DT, Eagles — pectoral, placed on IR Dec 23. Mid.
+- Tyler Goodson, RB, Cowboys — knee, designated to return from IR, 21-day practice window opened. Mid.
+- Marlon Humphrey, CB, Ravens — concussion, did not practice Wednesday.
+- Jalen Carter, DT, Eagles — neck, questionable for Thursday's game against Houston.
+- Boye Mafe, DE, Bengals — heel, limited during Wednesday's practice.
+- David Bailey, LB, Jets — hamstring, limited in practice Wednesday.
+- Chris Rodriguez Jr., RB, Jaguars — neck, limited participant in Wednesday's practice.
+- Bhayshul Tuten, RB, Jaguars — ankle/foot, limited participant in Wednesday's practice.
+- Rhamondre Stevenson, RB, Patriots — knee, limited participant in Wednesday's practice.
+
+**Removals:**
+- Nolan Smith Jr., LB, Eagles — his elbow injury won't be enough to keep him off the field in Week 16.
+- Jihaad Campbell, LB, Eagles — full participant Wednesday, doesn't carry an injury designation for Thursday's game.
+
+**Reconciliation:** snapshot fetched 2026-12-24T00:27:31Z (~1.7h old, current). Remaining active_now candidates (Kaevon Merriweather, Korie Black, Alijah Clark, Billy Bowman Jr., Darrell Luter Jr., Josh Wallace, Nehemiah Pritchett, Cam Lewis, Ty Okada, Reed Blankenship, Donte Jackson, Mike Ford Jr., Jordan Battle, Jake Hansen, Arden Key, Austin Booker, Dre Greenlaw, DeMarcus Lawrence, Josh Uche, Josh Woods, Tyrice Knight, Logan Hall, Jeremiah Trotter Jr., Byron Young/Rams, DeForest Buckner, JJ Pegues, Kelvin Banks Jr., Jaylon Moore, Aaron Banks, Spencer Burford, Bryce Cabeldue, Kyren Williams, Emanuel Wilson, Sione Vaki, Alvin Kamara) kept unchanged — hedge/forward-looking/inference language only ("appears," "could," "on track," "should," "indicates"), or blank/stat-recap comments with no explicit clearance. Large batch of bare "Questionable"/"Out" status-word-only snapshot entries excluded. Circuit breaker: 2 removals / 518 prior rows = 0.4%, no anomaly.
