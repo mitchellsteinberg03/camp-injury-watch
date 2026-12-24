@@ -11299,3 +11299,17 @@ No new injuries or removals this sweep. Snapshot fetched 2026-12-22T21:30:49Z (~
 - Jihaad Campbell, LB, Eagles — full participant Wednesday, doesn't carry an injury designation for Thursday's game.
 
 **Reconciliation:** snapshot fetched 2026-12-24T00:27:31Z (~1.7h old, current). Remaining active_now candidates (Kaevon Merriweather, Korie Black, Alijah Clark, Billy Bowman Jr., Darrell Luter Jr., Josh Wallace, Nehemiah Pritchett, Cam Lewis, Ty Okada, Reed Blankenship, Donte Jackson, Mike Ford Jr., Jordan Battle, Jake Hansen, Arden Key, Austin Booker, Dre Greenlaw, DeMarcus Lawrence, Josh Uche, Josh Woods, Tyrice Knight, Logan Hall, Jeremiah Trotter Jr., Byron Young/Rams, DeForest Buckner, JJ Pegues, Kelvin Banks Jr., Jaylon Moore, Aaron Banks, Spencer Burford, Bryce Cabeldue, Kyren Williams, Emanuel Wilson, Sione Vaki, Alvin Kamara) kept unchanged — hedge/forward-looking/inference language only ("appears," "could," "on track," "should," "indicates"), or blank/stat-recap comments with no explicit clearance. Large batch of bare "Questionable"/"Out" status-word-only snapshot entries excluded. Circuit breaker: 2 removals / 518 prior rows = 0.4%, no anomaly.
+
+## Dec 24, 2026, 11:15 AM ET
+
+**New injuries:**
+- Tommy Togiai, DT, Texans — hip, ruled out ahead of Thursday night's game against the Eagles.
+- Jonas Sanker, S, Saints — hamstring, limited participant at Wednesday's practice.
+
+**Removals:**
+- Kaevon Merriweather, S, Jaguars — healthy again after missing three consecutive games.
+- Korie Black, CB, Giants — activated, returned to the roster off IR.
+- Darrell Luter Jr., CB, Raiders — healthy again after missing the last three games.
+- JJ Pegues, DT, Raiders — entered Week 16 prep cleared of any designation.
+
+**Reconciliation:** snapshot fetched 2026-12-24T08:56:54Z (~2h old, current). Remaining active_now candidates (Alijah Clark, Billy Bowman Jr., Josh Wallace, Nehemiah Pritchett, Cam Lewis, Ty Okada, Reed Blankenship, Donte Jackson, Mike Ford Jr., Jordan Battle, Jake Hansen, Arden Key, Austin Booker, Dre Greenlaw, DeMarcus Lawrence, Josh Uche, Josh Woods, Tyrice Knight, Logan Hall, Jeremiah Trotter Jr., Byron Young/Rams, DeForest Buckner, Kelvin Banks Jr., Jaylon Moore, Aaron Banks, Spencer Burford, Bryce Cabeldue, Kyren Williams, Emanuel Wilson, Sione Vaki, Alvin Kamara) kept unchanged — hedge/forward-looking/inference language only ("appears," "seems to have," "should be," "all set to suit up," "indicates"), or blank/stat-recap comments with no explicit clearance. Large batch of bare "Questionable" status-word-only snapshot entries excluded. Circuit breaker: 4 removals / 525 prior rows = 0.8%, no anomaly.
