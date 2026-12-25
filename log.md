@@ -11377,3 +11377,32 @@ No new injuries or removals this sweep. Snapshot fetched 2026-12-22T21:30:49Z (~
 - Jalen Carter, DT, Eagles — cleared to play in each of the two games since his neck injury.
 
 **Reconciliation:** snapshot fetched 2026-12-25T15:47:02Z (~40min old, current). Remaining active_now candidates (Alijah Clark, Billy Bowman Jr., Ennis Rakestraw Jr., Josh Wallace, Nehemiah Pritchett, Cam Lewis, Ty Okada, Reed Blankenship, Mike Ford Jr., Jordan Battle, Jake Hansen, Arden Key, Austin Booker, Dre Greenlaw, DeMarcus Lawrence, Josh Uche, Josh Woods, Tyrice Knight, Kaden Elliss, Byron Young/Rams, DeForest Buckner, Francis Mauigoa, Jaylon Moore, Aaron Banks, Spencer Burford, Quenton Nelson, Isaac Seumalo, Bryce Cabeldue, Kyren Williams, Emanuel Wilson, Alvin Kamara, Chris Rodriguez Jr.) kept unchanged — hedge/forward-looking/inference language only, or blank/stat-recap comments with no explicit clearance. Large batch of bare "Questionable"/"Out" status-word-only snapshot entries excluded. WebSearch for today's Christmas Day games found no additional confirmed injuries beyond the snapshot. Circuit breaker: 3 removals / 520 prior rows = 0.6%, no anomaly.
+
+## Dec 25, 2026, 5:07 PM ET
+
+**New injuries:**
+- Mike Green, LB, Ravens — foot, ruled out for Sunday's (Dec 27) game against the Browns.
+- Kyle Hamilton, S, Ravens — groin, listed questionable for Sunday's (Dec 27) game against the Browns.
+- Kyle Monangai, RB, Bears — knee, won't return to Friday's game against the Packers.
+
+**Status/designation changes:**
+- Jeremiyah Love, RB, Cardinals — activated from injured reserve Dec 25; expected to play Sunday (Dec 27) against the Saints on a snap count.
+- Karson Sharar, LB, Cardinals — concussion; ruled out for Sunday's (Dec 27) game against the Saints (refreshed from a stale "suffered during" note).
+- Quincy Williams, LB, Browns — concussion; now listed questionable for Sunday's (Dec 27) game against the Ravens.
+- Tyson Campbell, CB, Browns — snapshot now lists the injury as knee (was tracked as ankle); ruled out for Sunday's (Dec 27) game against the Ravens (prior entry referenced an already-played Giants game).
+- Mike Hall Jr., DT, Browns — concussion; ruled out for Sunday's (Dec 27) game against the Ravens.
+- Nate Wiggins, CB, Ravens — concussion; now listed doubtful for Sunday's (Dec 27) game against the Browns (prior entry referenced an already-played Steelers game from Nov. 1).
+- Marlon Humphrey, CB, Ravens — concussion; now listed questionable for Sunday's (Dec 27) game against the Browns.
+- Bijan Robinson, RB, Falcons — knee; upgraded from "status uncertain" to ruled out for Sunday's (Dec 27) game against the Buccaneers.
+- Bucky Irving, RB, Buccaneers — ankle/personal; ruled out for Sunday's (Dec 27) game against the Falcons (prior entry's personal-matter wording was stale).
+- Kyler Gordon, CB, Bears — hamstring; ruled out for Friday's (Dec 25) game against the Packers, with next opportunity Week 17 (Sunday, Jan. 3) against the Lions (prior entry referenced an already-played Dec. 20 Bills game).
+
+**Removals:**
+- Jake Hansen, LB, Texans — removed: played actively (nine tackles) in Thursday's 17-13 win over the Eagles; no longer injured.
+- Reed Blankenship, S, Texans — removed: played actively (seven tackles, one PD) in Thursday's win over the Eagles; no longer injured.
+- Quinshon Judkins, RB, Browns — removed: no longer has an injury designation for Sunday's game against the Ravens; cleared.
+- Greg Rousseau, LB, Bills — removed: active for Friday's game against the Broncos; cleared.
+- Mike McGlinchey, OT, Broncos — removed: active for Friday's game against the Bills; cleared.
+- Warren Brinson, DT, Packers — removed: activated off the IR practice window and active for Friday's game against the Bears; cleared.
+
+**Reconciliation/snapshot health:** Reconciliation ran against the league-wide snapshot fetched 2026-12-25T21:20:56Z (~45min old at run start — current). This is the Wed/Thu/Fri 6 PM ET official-practice/game-status sweep; window covered was since the 11:15 AM ET sweep today. Filtered the snapshot to the six tracked positions and reviewed all entries dated in-window (46 raw entries), plus touched several stale pre-window rows (Kyler Gordon, Tyson Campbell, Nate Wiggins, Bijan Robinson, Bucky Irving) whose wording referenced games already played. Excluded a large batch of bare "inactive"/"Active" status-word-only entries with no injury description and several coach's-decision inactives (Kaleb Johnson, Salvon Ahmed, Travis Glover, Jordan van den Berg, Jalon Kilgore, Jude Bowry, Tyler Onyedim, Taylor Rapp, Kage Casey) per scope. Also excluded recap-only "Active" entries for players not previously tracked with no injury description (Andrew Mukuba, Cooper DeJean, Smael Mondon Jr., MarShawn Lloyd, Raheim Sanders, Dylan Sampson, Brian Robinson Jr., Sean Tucker, Tyler Allgeier) and a precedent-consistent no-action call on three rows whose only new snapshot entry was a blank-comment "Active" status (Roger Rosengarten, Maliek Collins, Myles Harden) — same standing policy as prior sweeps (blank/stat-recap comments are not treated as explicit clearance). Alex Singleton's new snapshot entry was a bare "inactive" with no new information; left unchanged (already updated Dec 20/24). WebSearch for Christmas Day breaking news (carted off, IR moves, settlements) returned nothing dated to this window beyond what the snapshot already carried. Circuit breaker: 6 removals / 518 prior rows = 1.2% — no anomaly.
