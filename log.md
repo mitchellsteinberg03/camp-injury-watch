@@ -11365,3 +11365,15 @@ No new injuries or removals this sweep. Snapshot fetched 2026-12-22T21:30:49Z (~
 - Josh Pitsenberger, RB, Texans — elevated for his first NFL regular-season action Thursday, contradicting the prior season-ending-IR status.
 
 **Reconciliation:** snapshot fetched 2026-12-24T23:01:20Z (~1h old, current). Remaining active_now candidates (Alijah Clark, Billy Bowman Jr., Ennis Rakestraw Jr., Josh Wallace, Nehemiah Pritchett, Cam Lewis, Ty Okada, Reed Blankenship, Mike Ford Jr., Jordan Battle, Jake Hansen, Arden Key, Austin Booker, Dre Greenlaw, DeMarcus Lawrence, Josh Uche, Josh Woods, Tyrice Knight, Kaden Elliss, Jeremiah Trotter Jr., Byron Young/Rams, DeForest Buckner, Francis Mauigoa, Jaylon Moore, Aaron Banks, Spencer Burford, Quenton Nelson, Isaac Seumalo, Bryce Cabeldue, Kyren Williams, Emanuel Wilson, Alvin Kamara, Chris Rodriguez Jr.) kept unchanged — hedge/forward-looking/inference language only ("indicates," "appears," "paves the way," "should"), or blank/stat-recap comments with no explicit clearance. Large batch of bare "Questionable" status-word-only snapshot entries excluded. Circuit breaker: 7 removals / 519 prior rows = 1.3%, no anomaly.
+
+## Dec 25, 2026, 11:15 AM ET
+
+**New injuries:**
+- Jonathan Jones, CB, Eagles — ankle, inactive for Thursday's game against Houston.
+
+**Removals:**
+- Kelee Ringo, CB, Eagles — cleared by medical staff to return from a two-game absence.
+- Dillon Thieneman, S, Bears — cleared the last step of the concussion protocol.
+- Jalen Carter, DT, Eagles — cleared to play in each of the two games since his neck injury.
+
+**Reconciliation:** snapshot fetched 2026-12-25T15:47:02Z (~40min old, current). Remaining active_now candidates (Alijah Clark, Billy Bowman Jr., Ennis Rakestraw Jr., Josh Wallace, Nehemiah Pritchett, Cam Lewis, Ty Okada, Reed Blankenship, Mike Ford Jr., Jordan Battle, Jake Hansen, Arden Key, Austin Booker, Dre Greenlaw, DeMarcus Lawrence, Josh Uche, Josh Woods, Tyrice Knight, Kaden Elliss, Byron Young/Rams, DeForest Buckner, Francis Mauigoa, Jaylon Moore, Aaron Banks, Spencer Burford, Quenton Nelson, Isaac Seumalo, Bryce Cabeldue, Kyren Williams, Emanuel Wilson, Alvin Kamara, Chris Rodriguez Jr.) kept unchanged — hedge/forward-looking/inference language only, or blank/stat-recap comments with no explicit clearance. Large batch of bare "Questionable"/"Out" status-word-only snapshot entries excluded. WebSearch for today's Christmas Day games found no additional confirmed injuries beyond the snapshot. Circuit breaker: 3 removals / 520 prior rows = 0.6%, no anomaly.
