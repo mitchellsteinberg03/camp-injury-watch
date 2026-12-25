@@ -11342,3 +11342,26 @@ No new injuries or removals this sweep. Snapshot fetched 2026-12-22T21:30:49Z (~
 - Kelvin Banks Jr., OT, Saints — snapshot explicitly states he carries no official injury designation; a clearance signal from Dec. 19 that prior sweeps had left unactioned, applied now for consistency with the same-wording Jihaad Campbell precedent.
 
 **Reconciliation/snapshot health:** Snapshot fetched 2026-12-24T17:19:08Z (~1h old at run start — current). This is the Wed/Thu/Fri 6 PM ET official-practice-report sweep; focus was the active_now candidate list plus any snapshot entries newly dated since the 11:15 AM sweep. Only one snapshot entry fell inside that narrow window (Alex Singleton, already handled above as a status update to an existing row — not a new addition). WebSearch for today's Wednesday practice reports and breaking IR/settlement news returned nothing additional dated to this window beyond what the snapshot already carried; a search specifically on Alex Singleton's ankle could not corroborate the surgery independently, but the snapshot's own structured injury fields (type, detail, return date) are being read directly as permitted, not fabricated. Remaining active_now candidates, left unchanged this run for lack of explicit clearance language (hedge/forward-looking/inference only, or blank/stat-recap comments): Alijah Clark, Reed Blankenship, Mike Ford Jr., Dre Greenlaw, Josh Uche, Josh Woods, DeForest Buckner, Aaron Banks, Spencer Burford, Bryce Cabeldue, Kyren Williams, Emanuel Wilson, Alvin Kamara. Byron Young/Rams, Jaylon Moore, Billy Bowman Jr., Josh Wallace, Nehemiah Pritchett, Ty Okada, Jordan Battle, Jake Hansen, Arden Key, DeMarcus Lawrence, Tyrice Knight, Jeremiah Trotter Jr., Austin Booker, and Cam Lewis get fresh practice-report wording above but remain active_now candidates pending an explicit clearance statement. CJ Allen, Grover Stewart, Alex Singleton, Logan Hall, Donte Jackson, Sione Vaki, and Kelvin Banks Jr. drop off the active_now list (resolved one way or the other this run). Circuit breaker: 4 explicit-evidence removals / 523 prior rows = 0.8% — no anomaly. (Note: a full name-by-name check of all 523 rows against the complete snapshot found 193 non-high-severity rows — 55% of non-high rows, well over the 25% circuit-breaker threshold — with no matching snapshot entry at all. This is the same long-standing absence-only backlog flagged repeatedly since Dec. 9 (most likely explanation: ESPN's league-wide injuries feed doesn't retain older low-severity/day-to-day entries indefinitely); per the circuit breaker and the standing deferral, no bulk absence-based removals were applied.)
+
+## Dec 24, 2026, 8:15 PM ET
+
+**New injuries:**
+- Greg Gaines, DT, Bills — ankle, placed on IR Dec 24. Mid.
+- Kyle Dugger, S, Bengals — ankle, ruled out for Saturday's game against the Colts.
+- Kamal Hadden, CB, Packers — hamstring, ruled out for Friday's game against the Bears.
+- Jeremy Chinn, S, Raiders — back, did not practice Thursday.
+- Kendal Daniels, LB, Falcons — Achilles, limited practice participant Thursday.
+- Buddy Johnson, LB, Bears — hamstring, ruled out for Friday's game against the Packers.
+- Alex Anzalone, LB, Buccaneers — ankle, did not participate in Thursday's practice.
+- Frankie Luvu, LB, Commanders — ankle, listed questionable for Saturday's game against the Vikings.
+
+**Removals:**
+- Jonas Sanker, S, Saints — full go Thursday, cleared to play Sunday.
+- Jack Sawyer, LB, Steelers — set to return from a three-game absence.
+- Boye Mafe, DE, Bengals — cleared to play Saturday.
+- Samaje Perine, RB, Bengals — full practice Thursday, avoided an injury designation.
+- Josh Jacobs, RB, Packers — injuries won't hinder his workhorse role in Week 16.
+- Aaron Jones Sr., RB, Vikings — Vikings removed his designation Thursday.
+- Josh Pitsenberger, RB, Texans — elevated for his first NFL regular-season action Thursday, contradicting the prior season-ending-IR status.
+
+**Reconciliation:** snapshot fetched 2026-12-24T23:01:20Z (~1h old, current). Remaining active_now candidates (Alijah Clark, Billy Bowman Jr., Ennis Rakestraw Jr., Josh Wallace, Nehemiah Pritchett, Cam Lewis, Ty Okada, Reed Blankenship, Mike Ford Jr., Jordan Battle, Jake Hansen, Arden Key, Austin Booker, Dre Greenlaw, DeMarcus Lawrence, Josh Uche, Josh Woods, Tyrice Knight, Kaden Elliss, Jeremiah Trotter Jr., Byron Young/Rams, DeForest Buckner, Francis Mauigoa, Jaylon Moore, Aaron Banks, Spencer Burford, Quenton Nelson, Isaac Seumalo, Bryce Cabeldue, Kyren Williams, Emanuel Wilson, Alvin Kamara, Chris Rodriguez Jr.) kept unchanged — hedge/forward-looking/inference language only ("indicates," "appears," "paves the way," "should"), or blank/stat-recap comments with no explicit clearance. Large batch of bare "Questionable" status-word-only snapshot entries excluded. Circuit breaker: 7 removals / 519 prior rows = 1.3%, no anomaly.
