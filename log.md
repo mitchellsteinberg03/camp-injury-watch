@@ -11415,3 +11415,30 @@ No new injuries or removals this sweep. Snapshot fetched 2026-12-22T21:30:49Z (~
 **No removals this sweep.**
 
 **Reconciliation:** snapshot fetched 2026-12-25T21:21:00Z (~2.7h old, current). Remaining active_now candidates (Alijah Clark, Billy Bowman Jr., Myles Harden, Ennis Rakestraw Jr., Josh Wallace, Nehemiah Pritchett, Cam Lewis, Ty Okada, Mike Ford Jr., Jordan Battle, Arden Key, Austin Booker, Dre Greenlaw, DeMarcus Lawrence, Jared Verse, Josh Uche, Josh Woods, Tyrice Knight, Kaden Elliss, Byron Young/Rams, DeForest Buckner, Maliek Collins, Francis Mauigoa, Jaylon Moore, Roger Rosengarten, Aaron Banks, Spencer Burford, Quenton Nelson, Isaac Seumalo, Bryce Cabeldue, Kyren Williams, Emanuel Wilson, Alvin Kamara, Chris Rodriguez Jr.) kept unchanged — hedge/forward-looking/inference language only, or blank/stat-recap comments with no explicit clearance. Large batch of bare "Questionable"/"Out" status-word-only snapshot entries and coach's-decision inactives (Salvon Ahmed, Kaleb Johnson) excluded. WebSearch for tonight's Christmas Day games (Lions-Vikings, Bears-Packers, Seahawks-Rams) found no confirmed injuries at the six tracked positions — only a WR injury (out of scope) and pre-game speculation. Circuit breaker: 0 removals, no anomaly.
+
+## Dec 26, 2026, 11:15 AM ET
+
+**New injuries:**
+- Riley Moss, CB, Broncos — migraine, questionable to return to Friday's game against the Bills.
+- Emmanuel Forbes Jr., CB, Rams — elbow, questionable to return to Friday's game against the Seahawks.
+- Anfernee Jennings, LB, Saints — hamstring, ruled out for Sunday's game against the Cardinals.
+- Kevin Zeitler, G, Packers — quadriceps, questionable to return to Friday's game against the Bears.
+- Dominick Puni, G, 49ers — knee, ruled out for Sunday's Week 16 game against Kansas City.
+
+**Removals:**
+- Dante Trader Jr., S, Dolphins — cleared to return from a one-game absence.
+- Cobie Durant, CB, Cowboys — green light to suit up for Sunday's game.
+- Shavon Revel Jr., CB, Cowboys — isn't going to miss any games due to the broken finger.
+- Akeem Davis-Gaither, LB, Colts — activated from IR.
+- Pete Werner, LB, Saints — full practice avoided an injury tag for Sunday's contest.
+- Devin Lloyd, LB, Panthers — cleared to return from a one-game absence.
+- Jalen McLeod, LB, Jaguars — cleared concussion protocol again, slated to play Sunday.
+- Myles Garrett, DE, Rams — knee injury won't stop him from suiting up for a seventh straight contest.
+- Kendal Daniels, LB, Falcons — cleared to suit up for Sunday's NFC South game.
+- Roger Rosengarten, OT, Ravens — officially cleared concussion protocol.
+- Jeremiyah Love, RB, Cardinals — in the clear for his first game action since Week 8.
+- Ollie Gordon II, RB, Dolphins — officially cleared to return Sunday.
+- Jaylen Wright, RB, Dolphins — officially cleared to play Sunday.
+- Bhayshul Tuten, RB, Jaguars — will be available for a third consecutive contest, no current injury concern.
+
+**Reconciliation:** snapshot fetched 2026-12-26T11:02:11Z (~5min old, current). Remaining active_now candidates (Alijah Clark, Myles Harden, Ennis Rakestraw Jr., Josh Wallace, Nehemiah Pritchett, Cam Lewis, Ty Okada, Mike Ford Jr., Jordan Battle, Arden Key, Austin Booker, DeMarcus Lawrence, Jared Verse, Josh Uche, Josh Woods, Tyrice Knight, Kaden Elliss, Byron Young/Rams, DeForest Buckner, Maliek Collins, Francis Mauigoa, Jaylon Moore, Aaron Banks, Spencer Burford, Quenton Nelson, Isaac Seumalo, Bryce Cabeldue, Kyren Williams, Emanuel Wilson, Alvin Kamara, Chris Rodriguez Jr.) kept unchanged — hedge/forward-looking/inference language only, or blank/stat-recap comments with no explicit clearance. Large batch of bare "Questionable"/"Out" status-word-only snapshot entries and coach's-decision inactives excluded. Circuit breaker: 14 removals / 516 prior rows = 2.7%, no anomaly.
