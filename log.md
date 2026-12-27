@@ -11468,3 +11468,22 @@ No new injuries or removals this sweep. Snapshot fetched 2026-12-22T21:30:49Z (~
 - Frankie Luvu, LB, Commanders — able to overcome the ankle issue and take the field.
 
 **Reconciliation:** snapshot fetched 2026-12-27T08:56:35Z (~2.2h old, current). Remaining active_now candidates (Alijah Clark, Myles Harden, Ennis Rakestraw Jr., Josh Wallace, Nehemiah Pritchett, Cam Lewis, Ty Okada, Mike Ford Jr., Jordan Battle, Arden Key, Austin Booker, DeMarcus Lawrence, Jared Verse, Tyrice Knight, Kaden Elliss, Byron Young/Rams, DeForest Buckner, Maliek Collins, Francis Mauigoa, Jaylon Moore, Aaron Banks, Spencer Burford, Quenton Nelson, Isaac Seumalo, Bryce Cabeldue, Velus Jones Jr., Kyren Williams, Emanuel Wilson, Alvin Kamara, Chris Rodriguez Jr.) kept unchanged — hedge/forward-looking/inference language only, or blank/stat-recap comments with no explicit clearance. Large batch of bare "Questionable"/"Out" status-word-only snapshot entries and coach's-decision inactives excluded. Circuit breaker: 2 removals / 507 prior rows = 0.4%, no anomaly.
+
+## Dec 27, 2026, 4:05 PM ET
+
+**New injuries:**
+- JuJu Brents, CB, Dolphins — knee, inactive for Sunday's (Dec 27) game against the Chargers; next chance to play is Week 17 vs. the Bills.
+
+**Status/designation changes:**
+- RJ Mickens, S, Chargers — now dealing with a separate shin injury (previously tracked for a fibula issue); inactive for Sunday's (Dec 27) game against the Dolphins.
+- Kyle Monangai, RB, Bears — follow-up testing confirmed a sprained MCL (ACL and meniscus intact) from the Dec 25 win over the Packers; upgraded low → mid, expected to miss 2-4 weeks and likely out for Chicago's final two regular-season games.
+- Penei Sewell, OT, Lions — his Dec 6 knee injury is more significant than the initial MCL-sprain diagnosis and will require surgery at some point; upgraded mid → high. Delaying the procedure in hopes of returning for the playoffs once Detroit's regular season ends.
+
+**Removals:**
+- Kyle Hamilton, S, Ravens — active and playing in Sunday's (Dec 27) game against the Browns; groin issue resolved.
+- Marlon Humphrey, CB, Ravens — cleared concussion protocol, active for Sunday's (Dec 27) game against the Browns.
+- Trey Moore, LB, Dolphins — activated from injured reserve and active for Sunday's (Dec 27) game against the Chargers, his NFL regular-season debut.
+- Kimani Vidal, RB, Chargers — active for Sunday's (Dec 27) game against the Dolphins after a three-game absence; MCL sprain resolved.
+- Rhamondre Stevenson, RB, Patriots — active and playing in Sunday's (Dec 27) game against the Jets; knee issue resolved.
+
+**Reconciliation:** ran against snapshot fetched 2026-12-27T16:59:08Z (~4h old, current). Cross-checked all six tracked positions for records dated between the prior sweep's snapshot (fetched 08:56:35Z) and this one; also checked all Injured Reserve/PUP/NFI-status records dated in the window. One snapshot item (Bucky Irving, RB, Buccaneers — "personal" reason, not injury-driven) excluded as a non-injury designation. WebSearch for Week 16 1 PM ET slate injury/inactive news returned mostly stale or unverifiable season-mismatched results (claims re: Damien Lewis/Panthers knee injury and Jacob Rodriguez/Jason Marshall Jr. for Dolphins could not be corroborated against the primary snapshot or more specific follow-up searches) and were not added — flagging per the recycled-article caution. NEW badges aged off (>24h since data-added): Riley Moss, Emmanuel Forbes Jr., Anfernee Jennings, Kevin Zeitler, Dominick Puni; stale relative-day wording fixed on those rows while touched. Circuit breaker: 5 removals / 507 prior rows = 1.0%, no anomaly.
