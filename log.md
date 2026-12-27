@@ -11442,3 +11442,13 @@ No new injuries or removals this sweep. Snapshot fetched 2026-12-22T21:30:49Z (~
 - Bhayshul Tuten, RB, Jaguars — will be available for a third consecutive contest, no current injury concern.
 
 **Reconciliation:** snapshot fetched 2026-12-26T11:02:11Z (~5min old, current). Remaining active_now candidates (Alijah Clark, Myles Harden, Ennis Rakestraw Jr., Josh Wallace, Nehemiah Pritchett, Cam Lewis, Ty Okada, Mike Ford Jr., Jordan Battle, Arden Key, Austin Booker, DeMarcus Lawrence, Jared Verse, Josh Uche, Josh Woods, Tyrice Knight, Kaden Elliss, Byron Young/Rams, DeForest Buckner, Maliek Collins, Francis Mauigoa, Jaylon Moore, Aaron Banks, Spencer Burford, Quenton Nelson, Isaac Seumalo, Bryce Cabeldue, Kyren Williams, Emanuel Wilson, Alvin Kamara, Chris Rodriguez Jr.) kept unchanged — hedge/forward-looking/inference language only, or blank/stat-recap comments with no explicit clearance. Large batch of bare "Questionable"/"Out" status-word-only snapshot entries and coach's-decision inactives excluded. Circuit breaker: 14 removals / 516 prior rows = 2.7%, no anomaly.
+
+## Dec 26, 2026, 8:15 PM ET
+
+**New injuries:**
+- Christian Gonzalez, CB, Patriots — illness, added to the injury report; questionable for Sunday's game against the Jets.
+
+**Removals:**
+- Oren Burks, LB, Bengals — activated from IR, cleared to play in his first game since Week 10.
+
+**Reconciliation:** snapshot fetched 2026-12-26T21:57:52Z (~2.2h old, current). Remaining active_now candidates (Alijah Clark, Myles Harden, Ennis Rakestraw Jr., Josh Wallace, Nehemiah Pritchett, Cam Lewis, Ty Okada, Mike Ford Jr., Jordan Battle, Arden Key, Austin Booker, DeMarcus Lawrence, Jared Verse, Josh Uche, Tyrice Knight, Kaden Elliss, Quincy Williams, Byron Young/Rams, DeForest Buckner, Maliek Collins, Francis Mauigoa, Jaylon Moore, Aaron Banks, Spencer Burford, Quenton Nelson, Isaac Seumalo, Bryce Cabeldue, Velus Jones Jr., Kyren Williams, Emanuel Wilson, Alvin Kamara, Chris Rodriguez Jr.) kept unchanged — hedge/forward-looking/inference language only, a pending concussion-protocol evaluation not yet cleared (Quincy Williams), or blank/stat-recap comments with no explicit clearance. Large batch of bare "Questionable"/"Out" status-word-only snapshot entries and coach's-decision inactives excluded. Circuit breaker: 1 removal / 507 prior rows = 0.2%, no anomaly.
