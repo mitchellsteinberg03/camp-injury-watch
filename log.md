@@ -11452,3 +11452,19 @@ No new injuries or removals this sweep. Snapshot fetched 2026-12-22T21:30:49Z (~
 - Oren Burks, LB, Bengals — activated from IR, cleared to play in his first game since Week 10.
 
 **Reconciliation:** snapshot fetched 2026-12-26T21:57:52Z (~2.2h old, current). Remaining active_now candidates (Alijah Clark, Myles Harden, Ennis Rakestraw Jr., Josh Wallace, Nehemiah Pritchett, Cam Lewis, Ty Okada, Mike Ford Jr., Jordan Battle, Arden Key, Austin Booker, DeMarcus Lawrence, Jared Verse, Josh Uche, Tyrice Knight, Kaden Elliss, Quincy Williams, Byron Young/Rams, DeForest Buckner, Maliek Collins, Francis Mauigoa, Jaylon Moore, Aaron Banks, Spencer Burford, Quenton Nelson, Isaac Seumalo, Bryce Cabeldue, Velus Jones Jr., Kyren Williams, Emanuel Wilson, Alvin Kamara, Chris Rodriguez Jr.) kept unchanged — hedge/forward-looking/inference language only, a pending concussion-protocol evaluation not yet cleared (Quincy Williams), or blank/stat-recap comments with no explicit clearance. Large batch of bare "Questionable"/"Out" status-word-only snapshot entries and coach's-decision inactives excluded. Circuit breaker: 1 removal / 507 prior rows = 0.2%, no anomaly.
+
+## Dec 27, 2026, 11:15 AM ET
+
+**New injuries (Saturday Week 16 games):**
+- Jaylinn Hawkins, S, Ravens — back, ruled out for Sunday's game against Cleveland.
+- Dax Hill, CB, Bengals — concussion/shoulder, ruled out for the rest of Saturday's game against the Colts.
+- Shemar Stewart, DE, Bengals — knee, ruled out for the remainder of Saturday's game against the Colts.
+- Bernhard Raimann, OT, Colts — hip, questionable to return to Saturday's game against the Bengals.
+- Percy Butler, S, Commanders — hamstring, questionable to return to Saturday's game against Minnesota.
+- Deatrich Wise Jr., DE, Commanders — shoulder, ruled out for the rest of Saturday's game against the Vikings.
+
+**Removals:**
+- Quincy Williams, LB, Browns — now cleared to play.
+- Frankie Luvu, LB, Commanders — able to overcome the ankle issue and take the field.
+
+**Reconciliation:** snapshot fetched 2026-12-27T08:56:35Z (~2.2h old, current). Remaining active_now candidates (Alijah Clark, Myles Harden, Ennis Rakestraw Jr., Josh Wallace, Nehemiah Pritchett, Cam Lewis, Ty Okada, Mike Ford Jr., Jordan Battle, Arden Key, Austin Booker, DeMarcus Lawrence, Jared Verse, Tyrice Knight, Kaden Elliss, Byron Young/Rams, DeForest Buckner, Maliek Collins, Francis Mauigoa, Jaylon Moore, Aaron Banks, Spencer Burford, Quenton Nelson, Isaac Seumalo, Bryce Cabeldue, Velus Jones Jr., Kyren Williams, Emanuel Wilson, Alvin Kamara, Chris Rodriguez Jr.) kept unchanged — hedge/forward-looking/inference language only, or blank/stat-recap comments with no explicit clearance. Large batch of bare "Questionable"/"Out" status-word-only snapshot entries and coach's-decision inactives excluded. Circuit breaker: 2 removals / 507 prior rows = 0.4%, no anomaly.
