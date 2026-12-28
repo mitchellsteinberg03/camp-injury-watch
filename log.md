@@ -11523,3 +11523,20 @@ No new injuries or removals this sweep. Snapshot fetched 2026-12-22T21:30:49Z (~
 - Tytus Howard, OT, Browns — cleared to play, will wear a knee brace.
 
 **Reconciliation:** snapshot fetched 2026-12-27T22:24:01Z (~1.6h old, current). Remaining active_now candidates (Alijah Clark, Myles Harden, Ennis Rakestraw Jr., Josh Wallace, Nehemiah Pritchett, Cam Lewis, Ty Okada, Jordan Battle, Arden Key, Austin Booker, DeMarcus Lawrence, Jared Verse, Tyrice Knight, Kaden Elliss, Byron Young/Rams, David Bailey, DeForest Buckner, Francis Mauigoa, Jaylon Moore, Aaron Banks, Spencer Burford, Quenton Nelson, Isaac Seumalo, Bryce Cabeldue, Velus Jones Jr., Kyren Williams, Emanuel Wilson, Alvin Kamara, Chris Rodriguez Jr.) kept unchanged — hedge/forward-looking/inference language only, or blank/stat-recap comments with no explicit clearance. Massive batch of bare "Questionable"/"Out" status-word-only snapshot entries and coach's-decision inactives excluded (the full Sunday-slate inactive list). Circuit breaker: 6 removals / 507 prior rows = 1.2%, no anomaly.
+
+## Dec 28, 2026, 11:15 AM ET
+
+**New injuries (Sunday Night Football + Sunday fallout):**
+- Jessie Bates III, S, Jaguars — concussion, will not return to Sunday night's game against the Cowboys.
+- Shavon Revel Jr., CB, Cowboys — ankle, ruled out for the remainder of Sunday night's game against the Jaguars.
+- Malik Hooker, S, Cowboys — back, inactive for Sunday night's game against the Jaguars.
+- Otito Ogbonnia, DT, Cowboys — ankle, inactive for Sunday night's game against the Jaguars.
+- Dennis Gardeck, LB, Jaguars — biceps, ruled out for the remainder of Sunday night's game against the Cowboys.
+- Jadon Canady, CB, Chiefs — separated shoulder, suffered during Sunday's win over the 49ers.
+- Alontae Taylor, CB, Titans — concussion, ruled out ahead of Sunday's game against the Raiders.
+- Mike Washington Jr., RB, Raiders — concussion, ruled out for the rest of Sunday's game against the Titans.
+
+**Removals:**
+- Tyler Goodson, RB, Cowboys — activated from IR, cleared for his first game action since Week 9.
+
+**Reconciliation:** snapshot fetched 2026-12-28T06:50:09Z (~4.3h old, current). Remaining active_now candidates (Alijah Clark, Myles Harden, Ennis Rakestraw Jr., Josh Wallace, Nehemiah Pritchett, Cam Lewis, Ty Okada, Jordan Battle, Arden Key, Austin Booker, DeMarcus Lawrence, Jared Verse, Tyrice Knight, Kaden Elliss, Byron Young/Rams, David Bailey, DeForest Buckner, Francis Mauigoa, Jaylon Moore, Aaron Banks, Quenton Nelson, Isaac Seumalo, Bryce Cabeldue, Velus Jones Jr., Kyren Williams, Emanuel Wilson, Alvin Kamara, Chris Rodriguez Jr.) kept unchanged — hedge/forward-looking/inference language only, or blank/stat-recap comments with no explicit clearance. Large batch of bare "Questionable"/"Out" status-word-only snapshot entries and coach's-decision inactives excluded. Circuit breaker: 1 removal / 523 prior rows = 0.2%, no anomaly.
