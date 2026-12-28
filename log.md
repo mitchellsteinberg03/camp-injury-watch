@@ -11487,3 +11487,39 @@ No new injuries or removals this sweep. Snapshot fetched 2026-12-22T21:30:49Z (~
 - Rhamondre Stevenson, RB, Patriots — active and playing in Sunday's (Dec 27) game against the Jets; knee issue resolved.
 
 **Reconciliation:** ran against snapshot fetched 2026-12-27T16:59:08Z (~4h old, current). Cross-checked all six tracked positions for records dated between the prior sweep's snapshot (fetched 08:56:35Z) and this one; also checked all Injured Reserve/PUP/NFI-status records dated in the window. One snapshot item (Bucky Irving, RB, Buccaneers — "personal" reason, not injury-driven) excluded as a non-injury designation. WebSearch for Week 16 1 PM ET slate injury/inactive news returned mostly stale or unverifiable season-mismatched results (claims re: Damien Lewis/Panthers knee injury and Jacob Rodriguez/Jason Marshall Jr. for Dolphins could not be corroborated against the primary snapshot or more specific follow-up searches) and were not added — flagging per the recycled-article caution. NEW badges aged off (>24h since data-added): Riley Moss, Emmanuel Forbes Jr., Anfernee Jennings, Kevin Zeitler, Dominick Puni; stale relative-day wording fixed on those rows while touched. Circuit breaker: 5 removals / 507 prior rows = 1.0%, no anomaly.
+
+## Dec 27, 2026, 8:15 PM ET
+
+**New injuries (Sunday Week 16 main slate, in-game):**
+- Kyle Hamilton, S, Ravens — groin, ruled out for the rest of the game against the Browns.
+- Major Burns, S, Dolphins — concussion, ruled out for the rest of the game against the Chargers.
+- Jamel Dean, CB, Steelers — quadriceps, ruled out for the remainder of the game against the Panthers.
+- C.J. Henderson, CB, Falcons — ankle, inactive against the Buccaneers.
+- Taron Johnson, CB, Raiders — concussion evaluation, questionable to return vs. the Titans.
+- Cor'Dale Flott, CB, Titans — potential concussion, questionable to return vs. the Raiders.
+- Jammie Robinson, S, Falcons — wrist, questionable to return vs. the Buccaneers.
+- Jaylin Simpson, S, Dolphins — knee, questionable to return vs. the Chargers.
+- Josh Sweat, LB, Cardinals — foot, ruled out for the remainder vs. the Saints.
+- Jared Harrison-Hunte, DE, Cardinals — hamstring, ruled out for the remainder vs. the Saints.
+- Kaimon Rucker, LB, Ravens — concussion evaluation, questionable to return vs. the Browns.
+- Darius Muasau, LB, Patriots — shoulder, ruled out for the remainder vs. the Jets.
+- Christian Elliss, LB, Patriots — head, ruled out for the rest vs. the Jets.
+- Josiah Trotter, LB, Buccaneers — knee, ruled out for the remainder vs. the Falcons.
+- David Walker, LB, Buccaneers — neck, questionable to return vs. the Falcons.
+- Jacob Rodriguez, LB, Dolphins — quadriceps, questionable to return vs. the Chargers.
+- Teair Tart, DT, Chargers — hamstring, questionable to return vs. the Dolphins.
+- Cory Durden, DT, Patriots — chest, questionable to return vs. the Jets.
+- Ronnie Stanley, OT, Ravens — ankle, questionable to return vs. Cleveland.
+- Jarrett Kingston, OT, Dolphins — knee, did not return vs. the Chargers.
+- Jon Gaines II, G, Cardinals — ankle, ruled out for the remainder vs. the Saints.
+- Damien Lewis, G, Panthers — knee, ruled out for the rest vs. the Steelers.
+
+**Removals:**
+- Andrew Wingard, S, Cardinals — activated from IR, officially cleared to return.
+- Christian Gonzalez, CB, Patriots — overcame the illness quickly, all set to suit up.
+- Dre Greenlaw, LB, 49ers — once again cleared to play through the neck injury.
+- Alex Anzalone, LB, Buccaneers — cleared by medical staff to play through the ankle injury.
+- Justin Skule, OT, Buccaneers — cleared to suit up after going through pregame warmups.
+- Tytus Howard, OT, Browns — cleared to play, will wear a knee brace.
+
+**Reconciliation:** snapshot fetched 2026-12-27T22:24:01Z (~1.6h old, current). Remaining active_now candidates (Alijah Clark, Myles Harden, Ennis Rakestraw Jr., Josh Wallace, Nehemiah Pritchett, Cam Lewis, Ty Okada, Jordan Battle, Arden Key, Austin Booker, DeMarcus Lawrence, Jared Verse, Tyrice Knight, Kaden Elliss, Byron Young/Rams, David Bailey, DeForest Buckner, Francis Mauigoa, Jaylon Moore, Aaron Banks, Spencer Burford, Quenton Nelson, Isaac Seumalo, Bryce Cabeldue, Velus Jones Jr., Kyren Williams, Emanuel Wilson, Alvin Kamara, Chris Rodriguez Jr.) kept unchanged — hedge/forward-looking/inference language only, or blank/stat-recap comments with no explicit clearance. Massive batch of bare "Questionable"/"Out" status-word-only snapshot entries and coach's-decision inactives excluded (the full Sunday-slate inactive list). Circuit breaker: 6 removals / 507 prior rows = 1.2%, no anomaly.
