@@ -11544,3 +11544,22 @@ No new injuries or removals this sweep. Snapshot fetched 2026-12-22T21:30:49Z (~
 ## Dec 28, 2026, 8:15 PM ET
 
 No new injuries or removals this sweep. Snapshot fetched 2026-12-28T19:09:58Z (~1h old, current). All active_now candidates kept unchanged — hedge/forward-looking/inference language only, or blank/stat-recap comments with no explicit clearance (no change from the prior sweep). Lone new snapshot candidate (Trevor Nowaske) excluded as a bare "Questionable" status word with no injury description. WebSearch for tonight's Monday Night Football found no confirmed injuries beyond the snapshot. 7 NEW badges aged off (24h+). Circuit breaker: 0 removals, no anomaly.
+
+## Dec 29, 2026, 11:15 AM ET
+
+**New injuries (Monday Night Football + Monday fallout):**
+- John Jenkins, DT, Ravens — undisclosed, placed on IR Dec 29. Mid.
+- Romello Height, DE, 49ers — MCL sprain, will miss the final two games of the regular season. Mid.
+- Marlon Humphrey, CB, Ravens — neck, did not participate in Monday's walkthrough.
+- Brian Branch, S, Lions — in concussion protocol; doctors running studies on torso/back injuries.
+- Ji'Ayir Brown, S, 49ers — groin, considered day-to-day per head coach.
+- Mykel Williams, DE, 49ers — entered concussion protocol Monday.
+- David Quessenberry, OT, Rams — shin contusion, suffered during Friday's loss to the Seahawks.
+- Chris Hubbard, G, Lions — knee, will get an MRI Tuesday.
+- Samaje Perine, RB, Bengals — knee, limited at Monday's walkthrough.
+- Jahmyr Gibbs, RB, Lions — hip contusion, per head coach after Monday's win.
+
+**Removals:**
+- Christian Izien, S, Lions — cleared to play in Monday night's game after three full practices.
+
+**Reconciliation:** snapshot fetched 2026-12-29T12:42:19Z (~25min old, current). Remaining active_now candidates (Bilhal Kone, Alijah Clark, Myles Harden, Ennis Rakestraw Jr., Josh Wallace, Nehemiah Pritchett, Cam Lewis, Ty Okada, Jordan Battle, Zaire Franklin, Kenny Dyson Jr., Arden Key, DeMarcus Lawrence, Jared Verse, Tyrice Knight, Kaden Elliss, Byron Young/Rams, David Bailey, Francis Mauigoa, Jaylon Moore, Aaron Banks, Quenton Nelson, Isaac Seumalo, Bryce Cabeldue, Velus Jones Jr., Kyren Williams, Emanuel Wilson, Alvin Kamara, Chase Brown, Chris Rodriguez Jr.) kept unchanged — hedge/forward-looking/inference language only, or blank/stat-recap comments with no explicit clearance. Bare "Questionable" status-word-only snapshot entries excluded. Circuit breaker: 1 removal / 530 prior rows = 0.2%, no anomaly.
