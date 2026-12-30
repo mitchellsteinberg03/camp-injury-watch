@@ -11576,3 +11576,27 @@ No new injuries or removals this sweep. Snapshot fetched 2026-12-29T21:15:56Z (~
 **No removals this sweep.**
 
 **Reconciliation:** snapshot fetched 2026-12-30T11:57:14Z (~10min old, current). All other active_now candidates kept unchanged — hedge/forward-looking/inference language only, or blank/stat-recap comments with no explicit clearance. New snapshot candidates excluded as bare "Questionable" status words with no injury description. Circuit breaker: 0 removals, no anomaly.
+
+## Dec 30, 2026, 5:10 PM ET
+
+**ANOMALY:** This sweep ran a full dashboard cross-check (all 540 rows, not just the usual active_now candidate list) against today's ESPN snapshot (fetched 2026-12-30T19:39:40Z, ~1.5h old, current — 443 tracked-position entries across all 32 teams, a normal-looking total). That check found 185 of 540 rows (34%) absent from the snapshot, well above the 25% circuit-breaker threshold. The snapshot itself looks healthy, so this isn't a fetch failure; it's an accumulated backlog of old single-game/day-to-day designations (many dated August–November) that the recent sweeps' narrower active_now spot-checks haven't been working through. Per the circuit breaker, no rows were deleted this run, and no WebSearch verification was attempted on the backlog given its size. Flagging for the owner to decide whether a dedicated cleanup pass against this backlog is warranted, run deliberately rather than inside a single automated sweep.
+
+**New injuries:** none this window.
+
+**Status/designation changes (Wednesday practice and injury reports, since the 11:15 AM ET sweep):**
+- Antoine Winfield Jr., S, Buccaneers — placed on injured reserve Dec 30 (ankle); out for the remainder of the season. Severity raised mid → high.
+- Josiah Trotter, LB, Buccaneers — placed on injured reserve Dec 30 for a torn ACL suffered in the Dec 27 loss to the Falcons; out for the remainder of the season. Severity raised low → high.
+- Jon Gaines II, G, Cardinals — placed on injured reserve Dec 30 after being carted off in an air cast during the Dec 27 loss to the Saints (ankle); out for the remainder of the season. Severity raised low → high.
+- Jeremiah Trotter Jr., LB, Eagles — diagnosed with a torn ACL suffered in the Dec 24 loss to the Texans, per NFL Network's Mike Garafolo (Dec 28 report that an earlier sweep missed); out for the remainder of the season. Severity raised low → high.
+- George Holani, RB, Seahawks — designated to return from injured reserve this week (knee), opening a 21-day practice window. Severity raised low → mid.
+- Jacob Rodriguez, LB, Dolphins — limited participant in Wednesday's practice (quadriceps); head coach Jeff Hafley said he's "feeling good." Severity unchanged (low).
+- Bijan Robinson, RB, Falcons — said Wednesday he feels "ready to go" for Sunday's game against the Saints (knee). Severity unchanged (low).
+- Kyler Gordon, CB, Bears — won't practice Wednesday; head coach Ben Johnson said he'll be out longer than fellow DBs Coby Bryant and Clark Phillips (hamstring). Severity unchanged (low).
+- Tyson Campbell, CB, Browns — won't practice Wednesday; head coach Todd Monken said he doesn't expect him to play Sunday against the Colts (knee). Severity unchanged (low).
+- TreVeyon Henderson, RB, Patriots — did not practice Wednesday (illness), per head coach Mike Vrabel; has been on and off the injury report with the illness since returning off injured reserve in December. Severity unchanged (mid).
+
+**Removals:** none this sweep (circuit breaker tripped — see ANOMALY above).
+
+**Badge aging:** 10 NEW badges aged off (24h+): Marlon Humphrey, Brian Branch, Ji'Ayir Brown, Mykel Williams, Romello Height, John Jenkins, David Quessenberry, Chris Hubbard, Samaje Perine, Jahmyr Gibbs. Amik Robertson's NEW badge remains (added Dec 30, 11:15 AM ET; under 24h).
+
+Four Vikings Wednesday practice-report entries (Jalen Redmond DT, Caleb Banks DT, Ryan Van Demark OT, Zemaiah Vaughn CB — all listed "Questionable") excluded as bare status words with no injury description.
