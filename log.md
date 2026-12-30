@@ -11567,3 +11567,12 @@ No new injuries or removals this sweep. Snapshot fetched 2026-12-28T19:09:58Z (~
 ## Dec 29, 2026, 8:15 PM ET
 
 No new injuries or removals this sweep. Snapshot fetched 2026-12-29T21:15:56Z (~50min old, current) was unchanged from the noon sweep's data. All active_now candidates kept unchanged — hedge/forward-looking/inference language only, or blank/stat-recap comments with no explicit clearance (no change from the prior sweep). New snapshot candidates (Keondre Jackson, Chidobe Awuzie, Dalton Risner, Joe Giles-Harris) excluded as bare "Questionable" status words with no injury description. WebSearch found no additional 2026-dated breaking news. 8 NEW badges aged off (24h+). Circuit breaker: 0 removals, no anomaly.
+
+## Dec 30, 2026, 11:15 AM ET
+
+**New injuries:**
+- Amik Robertson, CB, Commanders — ankle, limited in Tuesday's practice, playing through an ongoing issue.
+
+**No removals this sweep.**
+
+**Reconciliation:** snapshot fetched 2026-12-30T11:57:14Z (~10min old, current). All other active_now candidates kept unchanged — hedge/forward-looking/inference language only, or blank/stat-recap comments with no explicit clearance. New snapshot candidates excluded as bare "Questionable" status words with no injury description. Circuit breaker: 0 removals, no anomaly.
