@@ -11600,3 +11600,28 @@ No new injuries or removals this sweep. Snapshot fetched 2026-12-29T21:15:56Z (~
 **Badge aging:** 10 NEW badges aged off (24h+): Marlon Humphrey, Brian Branch, Ji'Ayir Brown, Mykel Williams, Romello Height, John Jenkins, David Quessenberry, Chris Hubbard, Samaje Perine, Jahmyr Gibbs. Amik Robertson's NEW badge remains (added Dec 30, 11:15 AM ET; under 24h).
 
 Four Vikings Wednesday practice-report entries (Jalen Redmond DT, Caleb Banks DT, Ryan Van Demark OT, Zemaiah Vaughn CB — all listed "Questionable") excluded as bare status words with no injury description.
+
+## Dec 30, 2026, 8:15 PM ET
+
+**New injuries (Week 17 Wednesday practice reports):**
+- Chidobe Awuzie, CB, Ravens — neck, ruled out ahead of Thursday night's game against the Bengals.
+- Dalton Risner, G, Bengals — knee/illness, ruled out for Thursday's game against Baltimore.
+- Andrew Wingard, S, Cardinals — back/elbow, limited participant Wednesday.
+- DeMarcco Hellams, S, Falcons — foot, limited in practice Wednesday.
+- Jihaad Campbell, LB, Eagles — neck/hand, limited participant Wednesday.
+- Myles Garrett, DE, Rams — knee, estimated non-participant for Wednesday's walkthrough.
+- Quinnen Williams, DT, Cowboys — ribs, limited for Wednesday's walkthrough.
+- Jalen Carter, DT, Eagles — neck/hand, did not participate Wednesday.
+- Tyler Goodson, RB, Cowboys — knee, limited participant for Wednesday's walkthrough.
+- Sione Vaki, RB, Lions — ribs, did not participate in Wednesday's walkthrough.
+- Ollie Gordon II, RB, Dolphins — ankle, limited participant Wednesday.
+- Rhamondre Stevenson, RB, Patriots — knee, officially listed as a limited participant Wednesday.
+- Audric Estime, RB, Saints — illness, did not take part in Wednesday's walkthrough.
+
+**Removals:**
+- Nate Wiggins, CB, Ravens — cleared to return to game action after three full practices.
+- Chase Brown, RB, Bengals — will be ready to play Thursday.
+- Samaje Perine, RB, Bengals — full participation cleared up any concern about his availability for Thursday.
+- Jahmyr Gibbs, RB, Lions — in the clear for Sunday's game.
+
+**Reconciliation:** snapshot fetched 2026-12-31T01:05:45Z (~1min old, current). Remaining active_now candidates (Bilhal Kone, Ennis Rakestraw Jr., Josh Wallace, Nehemiah Pritchett, Keyon Martin, Jordan Battle, Riley Moss, Jammie Robinson, C.J. Henderson, Zaire Franklin, Collin Oliver, Kenny Dyson Jr., Arden Key, Kaden Elliss, Byron Young/Rams, David Bailey, Kaimon Rucker, David Walker, Cory Durden, Ikem Ekwonu, Jaylon Moore, Anez Cooper, Bryce Cabeldue, Jon Runyan, Velus Jones Jr., Kyren Williams, Isiah Pacheco, Alvin Kamara, Bijan Robinson, Chris Rodriguez Jr.) kept unchanged — hedge/forward-looking/inference language only ("indicates," "clears the way," "trending," "suggests," "on track"), or blank/stat-recap comments with no explicit clearance. Large batch of bare "Questionable" status-word-only snapshot entries excluded. Circuit breaker: 4 removals / 540 prior rows = 0.7%, no anomaly.
