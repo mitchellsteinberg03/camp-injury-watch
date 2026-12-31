@@ -11636,3 +11636,17 @@ Four Vikings Wednesday practice-report entries (Jalen Redmond DT, Caleb Banks DT
 - Anez Cooper, G, Jets — activated from IR, ready to make his regular-season debut Sunday.
 
 **Reconciliation:** snapshot fetched 2026-12-31T09:31:44Z (~1.6h old, current). Remaining active_now candidates (Bilhal Kone, Montaric Brown, Ennis Rakestraw Jr., Josh Wallace, Keyon Martin, Ty Okada, Jordan Battle, Riley Moss, Jammie Robinson, C.J. Henderson, Zaire Franklin, Kenny Dyson Jr., Nick Bolton, Arden Key, Kaden Elliss, Byron Young/Rams, David Bailey, Kaimon Rucker, David Walker, Cory Durden, Jon Runyan, Velus Jones Jr., Kyren Williams, Isiah Pacheco, Alvin Kamara, Bijan Robinson, Chris Rodriguez Jr.) kept unchanged — hedge/forward-looking/inference language only ("indicates," "clears the way," "paves the way," "suggests," "trending," "on track"), or blank/stat-recap comments with no explicit clearance. Large batch of bare "Questionable" status-word-only snapshot entries excluded. Circuit breaker: 3 removals / 549 prior rows = 0.5%, no anomaly.
+
+## Dec 31, 2026, 5:08 PM ET
+
+**No new injuries this sweep.**
+
+**Status/designation changes (since the 11:15 AM ET sweep):**
+- Aaron Banks, G, Packers — placed on injured reserve Wednesday (Dec 30) for a knee injury; head coach Matt LaFleur said it isn't severe enough to require surgery. Out for the final two regular-season games and at least the first two playoff games if the Packers qualify. Severity raised low → mid.
+- Bucky Irving, RB, Buccaneers — absent from Thursday's (Dec 31) practice (personal/ankle); on track to miss a third straight game Sunday against the Rams, though the team hasn't closed the door on a 2026 return. Severity unchanged (low).
+
+**Removals:** none this sweep.
+
+**Badge aging:** 1 NEW badge aged off (24h+): Amik Robertson. 13 rows retain NEW badges added within the last 24h (Dec 30, 8:15 PM ET batch).
+
+**Reconciliation:** snapshot fetched 2026-12-31T17:56:19Z (~1.2h old at run time, current). Narrow reconciliation only, per the established pattern — re-checked the active_now candidate list already evaluated at the 11:15 AM ET sweep (Bilhal Kone, Montaric Brown, Ennis Rakestraw Jr., Josh Wallace, Keyon Martin, Ty Okada, Jordan Battle, Riley Moss, Jammie Robinson, C.J. Henderson, Zaire Franklin, Kenny Dyson Jr., Nick Bolton, Arden Key, Kaden Elliss, Byron Young, David Bailey, Kaimon Rucker, David Walker, Cory Durden, Jon Runyan, Velus Jones Jr., Kyren Williams, Isiah Pacheco, Alvin Kamara, Bijan Robinson, Chris Rodriguez Jr.); all snapshot comments for these are dated before this window's start and were already weighed in the prior entry — no new clearance evidence since, so no changes made. No full 550+ row rescan attempted this run (a dedicated cleanup pass against the Dec 30 backlog anomaly remains a pending item for the owner, not repeated here). Circuit breaker not triggered (0 removals).
