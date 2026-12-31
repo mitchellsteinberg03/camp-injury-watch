@@ -11625,3 +11625,14 @@ Four Vikings Wednesday practice-report entries (Jalen Redmond DT, Caleb Banks DT
 - Jahmyr Gibbs, RB, Lions — in the clear for Sunday's game.
 
 **Reconciliation:** snapshot fetched 2026-12-31T01:05:45Z (~1min old, current). Remaining active_now candidates (Bilhal Kone, Ennis Rakestraw Jr., Josh Wallace, Nehemiah Pritchett, Keyon Martin, Jordan Battle, Riley Moss, Jammie Robinson, C.J. Henderson, Zaire Franklin, Collin Oliver, Kenny Dyson Jr., Arden Key, Kaden Elliss, Byron Young/Rams, David Bailey, Kaimon Rucker, David Walker, Cory Durden, Ikem Ekwonu, Jaylon Moore, Anez Cooper, Bryce Cabeldue, Jon Runyan, Velus Jones Jr., Kyren Williams, Isiah Pacheco, Alvin Kamara, Bijan Robinson, Chris Rodriguez Jr.) kept unchanged — hedge/forward-looking/inference language only ("indicates," "clears the way," "trending," "suggests," "on track"), or blank/stat-recap comments with no explicit clearance. Large batch of bare "Questionable" status-word-only snapshot entries excluded. Circuit breaker: 4 removals / 540 prior rows = 0.7%, no anomaly.
+
+## Dec 31, 2026, 11:15 AM ET
+
+**No new injuries this sweep.**
+
+**Removals:**
+- Collin Oliver, DE, Packers — activation at the end of his 21-day IR window allows him to play starting Week 17.
+- Ikem Ekwonu, OT, Panthers — not listed on Wednesday's injury report; shifting to left guard for Week 17.
+- Anez Cooper, G, Jets — activated from IR, ready to make his regular-season debut Sunday.
+
+**Reconciliation:** snapshot fetched 2026-12-31T09:31:44Z (~1.6h old, current). Remaining active_now candidates (Bilhal Kone, Montaric Brown, Ennis Rakestraw Jr., Josh Wallace, Keyon Martin, Ty Okada, Jordan Battle, Riley Moss, Jammie Robinson, C.J. Henderson, Zaire Franklin, Kenny Dyson Jr., Nick Bolton, Arden Key, Kaden Elliss, Byron Young/Rams, David Bailey, Kaimon Rucker, David Walker, Cory Durden, Jon Runyan, Velus Jones Jr., Kyren Williams, Isiah Pacheco, Alvin Kamara, Bijan Robinson, Chris Rodriguez Jr.) kept unchanged — hedge/forward-looking/inference language only ("indicates," "clears the way," "paves the way," "suggests," "trending," "on track"), or blank/stat-recap comments with no explicit clearance. Large batch of bare "Questionable" status-word-only snapshot entries excluded. Circuit breaker: 3 removals / 549 prior rows = 0.5%, no anomaly.
