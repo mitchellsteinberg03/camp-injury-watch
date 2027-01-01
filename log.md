@@ -11666,3 +11666,20 @@ Four Vikings Wednesday practice-report entries (Jalen Redmond DT, Caleb Banks DT
 **Count correction:** the summary tiles inherited from the prior (5:08 PM ET) sweep were found to be off by +2 on high/mid/low and +6 on the all-players tile versus the rows actually present in that commit (real counts were 180/109/257/546 vs. the displayed 182/111/259/552). Recomputed from scratch this run against the live rows; current tiles (181/110/259/550/17) are exact.
 
 **Reconciliation:** snapshot fetched 2026-12-31T23:40:44Z (~0.4h old at run time, current). WebSearch for New Year's Eve evening breaking news at the six positions returned no dated, on-point results beyond what the snapshot already carried. 1 NEW badge batch (Dec 30, 8:15 PM ET) checked against the 24h cutoff — not yet aged off (23h51m old).
+
+## Jan 1, 2027, 11:06 AM ET
+
+**New injuries:**
+- Nate Wiggins, CB, Ravens — knee, hurt in overtime, did not return; expected to undergo imaging.
+- Dillon Thieneman, S, Bears — hamstring, second straight limited practice; availability for Sunday uncertain.
+- Bryan Cook, S, Bengals — head, hit his head on the turf; walked to the locker room under his own power.
+- Ventrell Miller, LB, Jaguars — knee, limited in practice all week; status uncertain for Saturday.
+- Nolan Smith Jr., LB, Eagles — elbow, limited to begin Week 17 practice; played through the same injury Week 16.
+- Wyatt Milum, G, Jaguars — ankle, did not practice all week; ruled out, Mekari/Christian in line to start.
+
+**Status/designation changes:** none this sweep.
+
+**Removals:**
+- Amik Robertson, CB, Commanders — full practice Thursday led to him avoiding an injury designation for Week 17.
+
+**Reconciliation:** snapshot fetched 2027-01-01T07:06:30Z (~4h old at run time, current). WebSearch for Jan 1 breaking news at the six positions returned no dated, on-point results (search results were stale/off-year); relied on the snapshot as primary source, consistent with established pattern. Remaining active_now candidates (Bilhal Kone, Montaric Brown, Ennis Rakestraw Jr., Riq Woolen, Josh Wallace, Ty Okada, RJ Mickens, JuJu Brents, Jordan Battle, Zayne Anderson, Riley Moss, Jammie Robinson, C.J. Henderson, Zaire Franklin, Kenny Dyson Jr., Nick Bolton, Arden Key, Byron Young, David Bailey, Anfernee Jennings, David Walker, Jacob Rodriguez, Jihaad Campbell, Blake Miller, Devin Cochran, David Quessenberry, Daniel Faalele, Jonah Savaiinaea, Velus Jones Jr., Kyren Williams, Emanuel Wilson, Isiah Pacheco, Alvin Kamara, Bijan Robinson, Chris Rodriguez Jr., Ollie Gordon II) kept unchanged — hedge/forward-looking/inference-only language ("bodes well," "seems set," "clears him/the way to play," "paves the way," "trending," "on track," "suggests," "looks like," "doesn't seem") or blank/stat-recap comments with no explicit clearance. Large batch of bare "Questionable"/"Out" status-word-only snapshot entries excluded. Josh Jacobs and Woody Marks excluded again — forward-looking designation talk only, no current limiting injury. Badge aging: the Dec 30, 8:15 PM ET batch (8 rows) aged off (>24h); the Dec 31, 8:06 PM ET and this sweep's new batch (10 rows total) retain NEW badges. Circuit breaker: 1 removal / 550 prior rows = 0.2%, no anomaly.
