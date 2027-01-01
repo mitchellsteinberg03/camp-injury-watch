@@ -11650,3 +11650,19 @@ Four Vikings Wednesday practice-report entries (Jalen Redmond DT, Caleb Banks DT
 **Badge aging:** 1 NEW badge aged off (24h+): Amik Robertson. 13 rows retain NEW badges added within the last 24h (Dec 30, 8:15 PM ET batch).
 
 **Reconciliation:** snapshot fetched 2026-12-31T17:56:19Z (~1.2h old at run time, current). Narrow reconciliation only, per the established pattern — re-checked the active_now candidate list already evaluated at the 11:15 AM ET sweep (Bilhal Kone, Montaric Brown, Ennis Rakestraw Jr., Josh Wallace, Keyon Martin, Ty Okada, Jordan Battle, Riley Moss, Jammie Robinson, C.J. Henderson, Zaire Franklin, Kenny Dyson Jr., Nick Bolton, Arden Key, Kaden Elliss, Byron Young, David Bailey, Kaimon Rucker, David Walker, Cory Durden, Jon Runyan, Velus Jones Jr., Kyren Williams, Isiah Pacheco, Alvin Kamara, Bijan Robinson, Chris Rodriguez Jr.); all snapshot comments for these are dated before this window's start and were already weighed in the prior entry — no new clearance evidence since, so no changes made. No full 550+ row rescan attempted this run (a dedicated cleanup pass against the Dec 30 backlog anomaly remains a pending item for the owner, not repeated here). Circuit breaker not triggered (0 removals).
+
+## Dec 31, 2026, 8:06 PM ET
+
+**New injuries:**
+- Marcus Epps, S, Eagles — shoulder, placed on injured reserve Dec 31 (suffered during the Week 16 loss to the Texans); out for the final two games of the 2026 regular season.
+- Christian McCaffrey, RB, 49ers — kidney issue; non-participant Thursday, undergoing further tests, doubtful for Sunday.
+- Jahmyr Gibbs, RB, Lions — ankle; listed on the Lions' first Week 17 injury report, day-to-day.
+- Kendal Daniels, LB, Falcons — Achilles; playing through an injury dating to late October, no game-status change.
+
+**Status/designation changes:** none this sweep.
+
+**Removals:** none this sweep. Active_now candidates re-checked against the current snapshot (Bilhal Kone, Montaric Brown, Ennis Rakestraw Jr., Josh Wallace, Keyon Martin, Ty Okada, RJ Mickens, JuJu Brents, Jordan Battle, Riley Moss, Jammie Robinson, C.J. Henderson, Zaire Franklin, Kenny Dyson Jr., Nick Bolton, Arden Key, Byron Young, David Bailey, Kaimon Rucker, David Walker, Jacob Rodriguez, Jihaad Campbell, Velus Jones Jr., Kyren Williams, Isiah Pacheco, Alvin Kamara, Bijan Robinson, Chris Rodriguez Jr., Ollie Gordon II, and others) kept unchanged — hedge/forward-looking/inference-only language ("indicates," "clears the way/him to play," "paves the way," "suggests," "appears," "should be all set," "trending," "on track"), or blank/stat-recap comments with no explicit clearance. Large batch of bare "Questionable"/"Out" status-word-only snapshot entries excluded (e.g. Wyatt Milum). Josh Jacobs and Woody Marks excluded — designation talk is forward-looking ("potentially tag him," "two more chances to prove health"), no current limiting injury. Circuit breaker not triggered (0 removals).
+
+**Count correction:** the summary tiles inherited from the prior (5:08 PM ET) sweep were found to be off by +2 on high/mid/low and +6 on the all-players tile versus the rows actually present in that commit (real counts were 180/109/257/546 vs. the displayed 182/111/259/552). Recomputed from scratch this run against the live rows; current tiles (181/110/259/550/17) are exact.
+
+**Reconciliation:** snapshot fetched 2026-12-31T23:40:44Z (~0.4h old at run time, current). WebSearch for New Year's Eve evening breaking news at the six positions returned no dated, on-point results beyond what the snapshot already carried. 1 NEW badge batch (Dec 30, 8:15 PM ET) checked against the 24h cutoff — not yet aged off (23h51m old).
